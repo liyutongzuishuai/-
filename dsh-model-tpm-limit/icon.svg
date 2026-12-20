@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <rect x="6" y="9" width="24" height="18" rx="4" fill="url(#tpm-gauge)" />
+  <circle cx="9.5" cy="13" r="1.35" fill="#FFFFFF" />
+  <circle cx="13.5" cy="13" r="1.35" fill="#FFFFFF" />
+  <circle cx="17.5" cy="13" r="1.35" fill="#FFFFFF" fill-opacity="0.55" />
+  <rect x="9.5" y="18.5" width="2.6" height="8" rx="1.3" fill="#FFFFFF" />
+  <rect x="14.1" y="18.5" width="2.6" height="5.4" rx="1.3" fill="#FFFFFF" fill-opacity="0.85" />
+  <rect x="18.7" y="18.5" width="2.6" height="3.4" rx="1.3" fill="#FFFFFF" fill-opacity="0.6" />
+  <path d="M24 22.5H27.5" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="tpm-gauge" x1="7" y1="9" x2="27" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FB2EE" />
+      <stop offset="1" stop-color="#3E58D6" />
+    </linearGradient>
+  </defs>
+</svg>

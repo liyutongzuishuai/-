@@ -1,0 +1,11 @@
+- insert:
+    - id: model-tpm-limit
+      name: '@local/dsh-model-tpm-limit'
+      config:
+        defaultLimit:
+          tpm: 0
+          rpm: 0
+          windowMs: 60000
+          maxWaitMs: 300000
+        includeCacheRead: false
+        rules: []

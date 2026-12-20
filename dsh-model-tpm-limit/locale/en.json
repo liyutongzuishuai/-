@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Per-model TPM limits",
+    "description": "Paces model requests so each model stays inside its own tokens-per-minute budget, waiting for room instead of letting the provider reject them. Open Settings > Per-model TPM limits, pick a model from the list, and give it a budget; models you do not list fall back to the defaults at the top of the page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
