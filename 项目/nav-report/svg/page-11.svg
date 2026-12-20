@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">风险、局限、后续建议与来源清单</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：三处数据缺口与四类风险，决定了本报告的结论边界。</text>
+
+  <!-- 风险网格 2×3 -->
+  <rect x="48" y="108" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="60" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">① 数据缺口：</text>
+  <text x="60" y="140" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">四家均无 App 级崩溃率、卡顿率、耗电与内存绝对值</text>
+  <text x="60" y="156" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">→ 相关格统一写「暂无公开可靠数据」。</text>
+
+  <rect x="488" y="108" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="500" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">② 口径风险：</text>
+  <text x="500" y="140" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">月活有 3 种口径（去重全景生态 / 单 App / DAU），</text>
+  <text x="500" y="156" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">禁止跨口径比较或求平均。</text>
+
+  <rect x="48" y="166" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="60" y="182" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">③ 来源风险：</text>
+  <text x="60" y="198" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">多篇 2026 年「实测横评」引用的「信通院测评」实为手机</text>
+  <text x="60" y="214" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">语音助手测试，无法支撑道路准确率数字，已全部排除（D 级）。</text>
+
+  <rect x="488" y="166" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="500" y="182" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">④ 可量化性风险：</text>
+  <text x="500" y="198" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">广告为灰度投放 + 概率触发，媒体实测样本小且结论矛盾</text>
+  <text x="500" y="214" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">（2026-06 清零 vs 2026-08 回流），频率只作定性。</text>
+
+  <rect x="48" y="224" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="60" y="240" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">⑤ 可比性风险：</text>
+  <text x="60" y="256" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">花瓣地图官方定位为出境地图，国内无离线包；本报告国内</text>
+  <text x="60" y="272" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">评分仅代表「中国大陆日常导航」前提。</text>
+
+  <rect x="488" y="224" width="424" height="52" rx="6" fill="#FDECEC"/>
+  <text x="500" y="240" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">⑥ 语境风险：</text>
+  <text x="500" y="256" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">台湾数发部检测与《报导者》实测在台湾法规与地缘语境下</text>
+  <text x="500" y="272" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">作出，不能外推为大陆用户日常体验评价。</text>
+
+  <!-- 后续建议 4 列 -->
+  <rect x="48" y="288" width="210" height="68" rx="6" fill="#F2F5FA"/>
+  <text x="60" y="306" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#2F6BFF">建议① 补数据：</text>
+  <text x="60" y="320" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="60" y="320">采购 QuestMobile / 月狐的单产品查询，</tspan>
+    <tspan x="60" y="333">补上腾讯地图与花瓣地图的国内月活。</tspan>
+  </text>
+
+  <rect x="266" y="288" width="210" height="68" rx="6" fill="#F2F5FA"/>
+  <text x="278" y="306" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#2F6BFF">建议② 补实测：</text>
+  <text x="278" y="320" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="278" y="320">自建统一机型与路线的隧道、立交、偏航重算</tspan>
+    <tspan x="278" y="333">对照实测，补上当前完全缺失的性能数值。</tspan>
+  </text>
+
+  <rect x="484" y="288" width="210" height="68" rx="6" fill="#F2F5FA"/>
+  <text x="496" y="306" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#2F6BFF">建议③ 补口碑：</text>
+  <text x="496" y="320" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="496" y="320">抓取应用商店评论做差评率分布，替代目前</tspan>
+    <tspan x="496" y="333">基于媒体报道的负面偏差样本。</tspan>
+  </text>
+
+  <rect x="702" y="288" width="210" height="68" rx="6" fill="#F2F5FA"/>
+  <text x="714" y="306" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#2F6BFF">建议④ 补广告：</text>
+  <text x="714" y="320" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="714" y="320">以固定机型 + 固定账号 + 多时段采样记录开屏与</tspan>
+    <tspan x="714" y="333">导航广告触发率，把定性判断升级为可复现指标。</tspan>
+  </text>
+
+  <!-- 来源清单 5 列 -->
+  <rect x="48" y="368" width="165" height="96" rx="6" fill="#F2F5FA"/>
+  <text x="58" y="390" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#16233A">广告与商业化调研：</text>
+  <text x="58" y="406" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="58" y="406">41 条 URL</tspan>
+    <tspan x="58" y="420">（官方 8 / 媒体 19 /</tspan>
+    <tspan x="58" y="434">用户与教程 14）</tspan>
+  </text>
+
+  <rect x="222" y="368" width="165" height="96" rx="6" fill="#F2F5FA"/>
+  <text x="232" y="390" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#16233A">稳定性与性能调研：</text>
+  <text x="232" y="406" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="232" y="406">65 条 URL</tspan>
+    <tspan x="232" y="420">（A 级 30 / B 级 18 /</tspan>
+    <tspan x="232" y="434">C 级 5 / D 级已排除 7）</tspan>
+  </text>
+
+  <rect x="396" y="368" width="165" height="96" rx="6" fill="#F2F5FA"/>
+  <text x="406" y="390" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#16233A">功能生态与市场调研：</text>
+  <text x="406" y="406" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="406" y="406">79 条 URL</tspan>
+    <tspan x="406" y="420">（官方一手 22 / 主流媒体</tspan>
+    <tspan x="406" y="434">34 / 机构 14 / 社区 9）</tspan>
+  </text>
+
+  <rect x="570" y="368" width="165" height="96" rx="6" fill="#F2F5FA"/>
+  <text x="580" y="390" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#16233A">合计：</text>
+  <text x="580" y="406" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="580" y="406">185 条 URL 记录</tspan>
+    <tspan x="580" y="420">（未跨报告去重）</tspan>
+  </text>
+
+  <rect x="744" y="368" width="165" height="96" rx="6" fill="#F2F5FA"/>
+  <text x="754" y="390" font-family="Noto Sans SC" font-size="8" font-weight="700" fill="#16233A">主要一手来源：</text>
+  <text x="754" y="406" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="754" y="406">QuestMobile、艾媒咨询、</tspan>
+    <tspan x="754" y="420">Bugly 2025 质量报告、厂商</tspan>
+    <tspan x="754" y="434">官网与开放平台、Apple App</tspan>
+    <tspan x="754" y="448">Store 中国区</tspan>
+  </text>
+
+  <!-- 声明条 -->
+  <rect x="48" y="472" width="864" height="20" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="486" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">本报告不含任何自建实测数据；所有数字均来自上述可回溯来源；凡无法核实处一律写「暂无公开可靠数据」。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">11</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

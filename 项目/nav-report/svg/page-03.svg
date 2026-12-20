@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">对比对象、方法与局限</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：本报告全部结论来自公开资料，无自建实测；口径不一致处已显式标注。</text>
+
+  <!-- 第 1 栏 -->
+  <rect x="48" y="112" width="280" height="220" rx="8" fill="#F2F5FA"/>
+  <text x="60" y="136" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">对比对象</text>
+  <text x="60" y="164" font-family="Noto Sans SC" font-size="11" font-weight="400" fill="#5B6B84">
+    <tspan x="60" y="164">高德地图（阿里）</tspan>
+    <tspan x="60" y="179">百度地图（百度）</tspan>
+    <tspan x="60" y="194">腾讯地图（腾讯）</tspan>
+    <tspan x="60" y="209">华为花瓣地图 Petal Maps（华为）</tspan>
+    <tspan x="60" y="232" fill="#16233A" font-weight="700">参照对象：Apple 地图（中国大陆）</tspan>
+    <tspan x="60" y="247">仅用于广告维度的「最低干扰」参照，不参与评分。</tspan>
+  </text>
+
+  <!-- 第 2 栏 -->
+  <rect x="340" y="112" width="280" height="220" rx="8" fill="#F2F5FA"/>
+  <text x="352" y="136" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">对比维度（8 项）</text>
+  <text x="352" y="164" font-family="Noto Sans SC" font-size="11" font-weight="400" fill="#5B6B84">
+    <tspan x="352" y="164">① 广告与商业化</tspan>
+    <tspan x="352" y="179">② 稳定性与性能</tspan>
+    <tspan x="352" y="194">③ 导航准确性与数据鲜度</tspan>
+    <tspan x="352" y="209">④ 功能生态与生活服务</tspan>
+    <tspan x="352" y="224">⑤ 跨端覆盖（车机 / 手表 / 平板）</tspan>
+    <tspan x="352" y="239">⑥ 市场份额与用户规模</tspan>
+    <tspan x="352" y="254">⑦ 用户口碑与差评集中点</tspan>
+    <tspan x="352" y="269">⑧ 隐私、权限与迁移成本</tspan>
+  </text>
+
+  <!-- 第 3 栏 -->
+  <rect x="632" y="112" width="280" height="220" rx="8" fill="#F2F5FA"/>
+  <text x="644" y="136" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">数据来源与时间范围</text>
+  <text x="644" y="160" font-family="Noto Sans SC" font-size="9.5" font-weight="400" fill="#5B6B84">
+    <tspan x="644" y="160">资料窗口：2024-01 ～ 2026-10</tspan>
+    <tspan x="644" y="174">检索与抓取完成：2026-10-04</tspan>
+    <tspan x="644" y="188">三份专项调研合计 185 条 URL 记录</tspan>
+    <tspan x="644" y="202">（广告 41 / 性能 65 / 生态 79，未跨报告去重）</tspan>
+    <tspan x="644" y="223">来源分级：A 官方一手 ｜ B 主流媒体</tspan>
+    <tspan x="644" y="237">C 用户口碑 ｜ D 已排除（数值不采信）</tspan>
+    <tspan x="644" y="258">主要一手来源：厂商官网与开放平台、隐私政策、</tspan>
+    <tspan x="644" y="272">Apple App Store 中国区、QuestMobile、艾媒咨询、</tspan>
+    <tspan x="644" y="286">Bugly《2025 移动应用质量报告》</tspan>
+  </text>
+
+  <!-- 底部局限条 -->
+  <rect x="48" y="348" width="864" height="132" rx="8" fill="#FDECEC"/>
+  <text x="60" y="368" font-family="Noto Sans SC" font-size="10" font-weight="700" fill="#16233A">局限说明（5 条）</text>
+
+  <text x="60" y="384" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">局限①</text>
+  <text x="102" y="384" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">无自建实车实测：全部结论来自公开资料，不含本报告自行采集的性能或准确率数据。</text>
+
+  <text x="60" y="399" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">局限②</text>
+  <text x="102" y="399" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">四家均未公开 App 级崩溃率、卡顿率、耗电与内存绝对值 → 相关格统一标注「暂无公开可靠数据」。</text>
+
+  <text x="60" y="414" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">局限③</text>
+  <text x="102" y="414" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">广告为灰度投放 + 概率触发，媒体实测样本小且结论互相矛盾 → 广告频率只作定性描述，禁止用于定量评分。</text>
+
+  <text x="60" y="429" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">局限④</text>
+  <text x="102" y="429" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">月活存在多口径（去重全景生态 / 单 App / DAU），禁止跨口径比较或求平均。</text>
+
+  <text x="60" y="444" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#E5484D">局限⑤</text>
+  <text x="102" y="444" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">花瓣地图官方定位为「为中国大陆用户出境准备的地图应用」，与其余三家不同尺；</text>
+  <text x="102" y="458" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#16233A">本报告国内评分均以「中国大陆日常导航」为前提。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">3</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

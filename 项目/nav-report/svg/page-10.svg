@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">选型建议：按场景给出首选与备选</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：没有全能选手——先定设备生态与容忍度，再选地图。</text>
+
+  <!-- 根节点 -->
+  <rect x="48" y="108" width="864" height="40" rx="6" fill="#2F6BFF"/>
+  <text x="480" y="133" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">第一步：先确定你的硬约束 —— 设备生态、广告容忍度、是否出境</text>
+
+  <!-- 分支 1 城市日常通勤 -->
+  <rect x="48" y="160" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="170" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="189" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#1E4FD6" text-anchor="middle">城市日常通勤</text>
+  <text x="212" y="189" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">首选：高德地图</text>
+  <text x="416" y="182" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：场景渗透率 46.14% 第一，实时路况与动态重规划口碑领先。｜</text>
+  <text x="416" y="197" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：接受导航语音广告风险，可在「辅助功能→驾车播报推荐」关闭。</text>
+
+  <!-- 分支 2 长途自驾 / 跨城 -->
+  <rect x="48" y="213" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="223" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="242" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#1E4FD6" text-anchor="middle">长途自驾 / 跨城</text>
+  <text x="212" y="242" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">首选：高德地图</text>
+  <text x="416" y="235" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：全域车道级 + 近 50 万路口红绿灯读秒；乡村小路覆盖口碑较好。｜</text>
+  <text x="416" y="250" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：路线偏效率优先，可能穿村过巷。</text>
+
+  <!-- 分支 3 省电 / 低配机 / 长辈 -->
+  <rect x="48" y="266" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="276" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="295" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#0B7A3D" text-anchor="middle">省电 / 低配机 / 长辈</text>
+  <text x="212" y="295" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">首选：腾讯地图（关怀版）</text>
+  <text x="416" y="288" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：广告干扰最少、功能更轻；关怀版实测无诱导类广告与弹窗。｜</text>
+  <text x="416" y="303" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：导航数据更新与室内步行导航口碑落后。</text>
+
+  <!-- 分支 4 厌恶广告 -->
+  <rect x="48" y="319" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="329" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="348" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#96590A" text-anchor="middle">厌恶广告</text>
+  <text x="212" y="348" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">首选：华为花瓣地图；次选：腾讯地图</text>
+  <text x="416" y="341" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：花瓣广告最少且无打车/团购重导流。｜</text>
+  <text x="416" y="356" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：花瓣国内无离线地图、功能生态最弱，不建议作为国内唯一导航。</text>
+
+  <!-- 分支 5 车机 / 跨端 -->
+  <rect x="48" y="372" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="382" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="401" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#1E4FD6" text-anchor="middle">车机 / 跨端</text>
+  <text x="212" y="401" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">车机首选：高德地图；手表首选：百度地图</text>
+  <text x="416" y="394" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：高德车机版 V9.5 + 车镜版最成熟；百度手表覆盖 95%+ 厂商、5000 万+ 设备。｜</text>
+  <text x="416" y="409" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：花瓣多端流转最彻底，但锁死华为设备。</text>
+
+  <!-- 分支 6 出境 / 隐私敏感 -->
+  <rect x="48" y="425" width="864" height="49" rx="4" fill="#F2F5FA"/>
+  <rect x="48" y="435" width="140" height="28" rx="14" fill="#E8F0FF"/>
+  <text x="118" y="454" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#96590A" text-anchor="middle">出境 / 隐私敏感</text>
+  <text x="212" y="454" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">首选：华为花瓣地图</text>
+  <text x="416" y="447" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">理由：覆盖 160+ 国家/地区、支持 70+ 种语言导航；未检索到同级隐私争议。｜</text>
+  <text x="416" y="462" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">提醒：隐私项属「未检索到争议」，不等于「无问题」。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">10</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

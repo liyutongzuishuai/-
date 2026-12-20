@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">市场数据与用户口碑：高份额与高争议并存</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：高德各口径均领先，但高评分与高广告争议可以并存。</text>
+
+  <!-- 左面板 -->
+  <rect x="48" y="112" width="480" height="380" rx="8" fill="#F2F5FA"/>
+  <text x="60" y="134" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">市场份额：各口径均领先</text>
+  <text x="60" y="154" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">2025 年「开车导航时使用的手机地图 App」渗透率（艾媒咨询，2025-10-28）</text>
+  <text x="60" y="168" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB" xml:space="preserve">颜色对应：<tspan fill="#1E4FD6">高德蓝</tspan>&#160;｜&#160;<tspan fill="#C0272D">百度红</tspan>&#160;｜&#160;<tspan fill="#0B7A3D">腾讯绿</tspan>&#160;｜&#160;<tspan fill="#8A97AB">花瓣灰（虚线框，不绘制长度）</tspan></text>
+
+  <!-- 条形图 4 条 -->
+  <text x="60" y="198" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">高德地图</text>
+  <rect x="164" y="186" width="300" height="14" rx="2" fill="#E8F0FF"/>
+  <rect x="164" y="186" width="277" height="14" rx="2" fill="#2F6BFF"/>
+  <text x="468" y="198" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A" text-anchor="end">46.14%</text>
+
+  <text x="60" y="224" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">百度地图</text>
+  <rect x="164" y="212" width="300" height="14" rx="2" fill="#E8F0FF"/>
+  <rect x="164" y="212" width="189" height="14" rx="2" fill="#E5484D"/>
+  <text x="468" y="224" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A" text-anchor="end">31.42%</text>
+
+  <text x="60" y="250" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">腾讯地图</text>
+  <rect x="164" y="238" width="300" height="14" rx="2" fill="#E8F0FF"/>
+  <rect x="164" y="238" width="139" height="14" rx="2" fill="#12A150"/>
+  <text x="468" y="250" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A" text-anchor="end">23.16%</text>
+
+  <text x="60" y="276" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">华为花瓣地图</text>
+  <rect x="164" y="264" width="300" height="14" rx="2" fill="none" stroke="#C7D0DE" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="176" y="276" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">未单列（不绘制长度）</text>
+  <text x="468" y="276" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#8A97AB" text-anchor="end">—</text>
+
+  <!-- 口径清单 5 行 -->
+  <text x="60" y="312" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">去重月活 2025-08：高德 9.62 亿 ｜ 百度 5.94 亿（QuestMobile）</text>
+  <text x="60" y="332" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">APP 月活 2026-06：高德 9.13 亿（QuestMobile，全网第 5）</text>
+  <text x="60" y="352" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">月活 2025-10：高德 9.96 亿 ｜ 百度约 6 亿（DoNews）</text>
+  <text x="60" y="372" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">DAU 2026-10-01：高德近 3.7 亿（高德官方口径）</text>
+  <text x="60" y="392" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#E5484D">腾讯地图单 App 月活：暂无公开可靠数据（TOP30 未入榜）</text>
+
+  <!-- 面板注 -->
+  <text x="60" y="424" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">三个高德月活数字为不同口径（去重全景生态 / 单 App / DAU），禁止跨口径比较或求平均。</text>
+
+  <!-- 右面板 -->
+  <rect x="544" y="112" width="368" height="380" fill="#FFFFFF"/>
+  <rect x="544" y="112" width="3" height="380" fill="#DCE3EF"/>
+  <text x="560" y="134" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">口碑：高分与高争议并存</text>
+
+  <text x="560" y="162" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="560" y="162">① App Store 中国区（2026-10-04 抓取）：高德 4.9 / 2746</tspan>
+    <tspan x="560" y="176">万评分。</tspan>
+  </text>
+  <text x="560" y="206" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="560" y="206">② 百度 4.8 / 852 万评分；腾讯 4.5 / 13 万评分；花瓣地图</tspan>
+    <tspan x="560" y="220">未上架中国区。</tspan>
+  </text>
+  <text x="560" y="250" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="560" y="250">③ 高德差评集中：导航途中语音广告；路线推荐「倔强」</tspan>
+    <tspan x="560" y="264">（2025-02）。</tspan>
+  </text>
+  <text x="560" y="294" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="560" y="294">④ 百度差评集中：车道级路面广告；打车弹窗关闭键隐蔽</tspan>
+    <tspan x="560" y="308">（官方称与报道不符）。</tspan>
+  </text>
+  <text x="560" y="338" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="560" y="338">⑤ 腾讯差评集中：聚合打车重复收费与数据滞后投诉</tspan>
+    <tspan x="560" y="352">（2026-04，鲁网）。</tspan>
+  </text>
+
+  <!-- 洞察条 -->
+  <rect x="560" y="368" width="336" height="84" rx="6" fill="#E8F0FF"/>
+  <text x="572" y="394" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">
+    <tspan x="572" y="394">评分基数差异巨大（2746 万 vs 13 万），且</tspan>
+    <tspan x="572" y="412">高德与百度正是广告争议主角 —— 高评分与</tspan>
+    <tspan x="572" y="430">高广告侵入可以并存，二者是两个独立维度。</tspan>
+  </text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">8</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

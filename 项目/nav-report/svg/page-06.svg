@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">导航核心能力：五个场景的差异化</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：隧道与立交漂移是物理问题四家同构，差距在补偿手段与覆盖口径。</text>
+
+  <!-- 泳道 1 定位与隧道 -->
+  <rect x="48" y="104" width="864" height="60" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="139" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">定位与隧道</text>
+  <text x="168" y="126" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="168" y="126">VDR 惯导增强；2023-03</tspan>
+    <tspan x="168" y="140">国内首个手机端完整</tspan>
+    <tspan x="168" y="154">隧道导航方案</tspan>
+  </text>
+  <text x="354" y="126" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="354" y="126">智能定位 VDR：AI 惯导 +</tspan>
+    <tspan x="354" y="140">位置大数据，支持隧道与</tspan>
+    <tspan x="354" y="154">全丢星持续导航</tspan>
+  </text>
+  <text x="540" y="133" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="540" y="133">未检索到独立隧道方案</tspan>
+    <tspan x="540" y="147">公开说明</tspan>
+  </text>
+  <text x="726" y="126" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="726" y="126">支持主辅路、桥上桥下平行</tspan>
+    <tspan x="726" y="140">路手动切换，点击后刷新</tspan>
+    <tspan x="726" y="154">路线</tspan>
+  </text>
+
+  <!-- 泳道 2 路线规划 -->
+  <rect x="48" y="168" width="864" height="60" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="203" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">路线规划</text>
+  <text x="168" y="190" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="168" y="190">效率优先，更愿走小路；单次</tspan>
+    <tspan x="168" y="204">媒体实测称同路线可省 33 元</tspan>
+    <tspan x="168" y="218">过路费</tspan>
+  </text>
+  <text x="354" y="190" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="354" y="190">稳妥优先，倾向主干道；全景</tspan>
+    <tspan x="354" y="204">街景覆盖是传统强项</tspan>
+  </text>
+  <text x="540" y="190" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="540" y="190">无公开对比结论；有评测称</tspan>
+    <tspan x="540" y="204">个别主辅路/高架入口提示</tspan>
+    <tspan x="540" y="218">不足</tspan>
+  </text>
+  <text x="726" y="197" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">无公开对比结论</text>
+
+  <!-- 泳道 3 车道级导航 -->
+  <rect x="48" y="232" width="864" height="60" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="267" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">车道级导航</text>
+  <text x="168" y="254" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="168" y="254">官方口径：全国 99% 以上</tspan>
+    <tspan x="168" y="268">城市和乡镇道路（2024-12）</tspan>
+  </text>
+  <text x="354" y="254" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="354" y="254">官方口径：360 万公里 /</tspan>
+    <tspan x="354" y="268">41000+ 城乡镇（2024-09）</tspan>
+  </text>
+  <text x="540" y="254" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="540" y="254">官方口径：上线全国 360+</tspan>
+    <tspan x="540" y="268">城市（2024-09）</tspan>
+  </text>
+  <text x="726" y="254" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="726" y="254">官方仅称支持车道级引导；</tspan>
+    <tspan x="726" y="268">实际覆盖未公开</tspan>
+  </text>
+
+  <!-- 泳道 4 红绿灯读秒 -->
+  <rect x="48" y="296" width="864" height="60" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="331" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">红绿灯读秒</text>
+  <text x="168" y="318" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="168" y="318">官方口径：中国大陆及港澳台</tspan>
+    <tspan x="168" y="332">近 50 万个路口（2025-05）；</tspan>
+    <tspan x="168" y="346">用用户启停轨迹推算</tspan>
+  </text>
+  <text x="354" y="318" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="354" y="318">官方口径：覆盖全国近 3000</tspan>
+    <tspan x="354" y="332">个区县（2026-03）；大数据 +</tspan>
+    <tspan x="354" y="346">官方接入</tspan>
+  </text>
+  <text x="540" y="318" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="540" y="318">仅杭州「车路云一体化」单</tspan>
+    <tspan x="540" y="332">城市：完整性与准确性 99%、</tspan>
+    <tspan x="540" y="346">毫秒级时延</tspan>
+  </text>
+  <text x="726" y="318" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="726" y="318">仅支持直行及左转路口的</tspan>
+    <tspan x="726" y="332">红/绿灯倒计时，右转无</tspan>
+    <tspan x="726" y="346">倒计时</tspan>
+  </text>
+
+  <!-- 泳道 5 AR 步行导航 -->
+  <rect x="48" y="360" width="864" height="60" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="395" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#16233A">AR 步行导航</text>
+  <text x="168" y="385" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="168" y="385">2021 年 V10.76 上线</tspan>
+    <tspan x="168" y="399">「真 AR 步行导航」</tspan>
+  </text>
+  <text x="354" y="385" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="354" y="385">Android SDK v4.4.0 起</tspan>
+    <tspan x="354" y="399">支持步行 AR 导航</tspan>
+  </text>
+  <text x="540" y="392" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">未检索到公开说明</text>
+  <text x="726" y="392" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">未检索到公开说明</text>
+
+  <!-- 注释 -->
+  <text x="48" y="440" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">① 车道级与红绿灯的官方口径互不相同（覆盖率 / 里程 / 城市数 / 区县数），禁止直接比大小，只能并列呈现原文。</text>
+  <text x="48" y="456" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">② 偏航重算速度：四家均暂无公开可靠数据，禁止编造秒数。</text>
+  <text x="48" y="472" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">③ 立交桥下定位漂移的根因：北斗三号首席总设计师林宝军（2025-10）解释为桥面桥墩遮挡 + 多径反射，不是北斗</text>
+  <text x="48" y="486" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">不准，对四款 App 同构。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">6</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

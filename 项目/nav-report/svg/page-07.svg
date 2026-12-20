@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">功能生态与体验：四种生态位</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：四家差异不在功能有无，而在生态位；花瓣地图是出境产品。</text>
+
+  <!-- 产品头带 -->
+  <rect x="48" y="104" width="216" height="36" fill="#F2F5FA"/>
+  <rect x="264" y="104" width="216" height="36" fill="#F2F5FA"/>
+  <rect x="480" y="104" width="216" height="36" fill="#F2F5FA"/>
+  <rect x="696" y="104" width="216" height="36" fill="#F2F5FA"/>
+  <rect x="48" y="137" width="216" height="3" fill="#2F6BFF"/>
+  <rect x="264" y="137" width="216" height="3" fill="#E5484D"/>
+  <rect x="480" y="137" width="216" height="3" fill="#12A150"/>
+  <rect x="696" y="137" width="216" height="3" fill="#F5A524"/>
+
+  <text x="60" y="127" font-family="Noto Sans SC" font-size="10" font-weight="700" fill="#1E4FD6">高德地图 ｜ App Store 4.9（2746 万评分）</text>
+  <text x="276" y="127" font-family="Noto Sans SC" font-size="10" font-weight="700" fill="#C0272D">百度地图 ｜ App Store 4.8（852 万评分）</text>
+  <text x="492" y="127" font-family="Noto Sans SC" font-size="10" font-weight="700" fill="#0B7A3D">腾讯地图 ｜ App Store 4.5（13 万评分）</text>
+  <text x="708" y="119" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#96590A">华为花瓣地图 ｜ 未上架中国区 App Store；</text>
+  <text x="708" y="134" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#96590A">鸿蒙 NEXT 安装量 1007 万（2025-07）</text>
+
+  <!-- 第 1 行 生态位 -->
+  <text x="48" y="158" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="158" font-weight="700" fill="#1E4FD6">生态位</tspan>
+    <tspan>｜阿里本地生活入口，已有交易核销</tspan>
+  </text>
+  <text x="264" y="158" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="158" font-weight="700" fill="#C0272D">生态位</tspan>
+    <tspan>｜缺交易闭环的防御者</tspan>
+  </text>
+  <text x="480" y="158" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="158" font-weight="700" fill="#0B7A3D">生态位</tspan>
+    <tspan>｜社交关系链的地图化延伸</tspan>
+  </text>
+  <text x="696" y="158" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="158" font-weight="700" fill="#96590A">生态位</tspan>
+    <tspan>｜华为鸿蒙生态的出境工具（华为官网口径）</tspan>
+  </text>
+
+  <!-- 第 2 行 生活服务 -->
+  <text x="48" y="210" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="210" font-weight="700" fill="#1E4FD6">生活服务</tspan>
+    <tspan>｜扫街榜覆盖 300+ 地级市、160 万+ 商户；</tspan>
+    <tspan x="48" y="223">淘宝闪购 + 饿了么团购闭环</tspan>
+  </text>
+  <text x="264" y="210" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="210" font-weight="700" fill="#C0272D">生活服务</tspan>
+    <tspan>｜AI去·榜中榜（2025-09-21）整合点评/</tspan>
+    <tspan x="264" y="223">携程榜，跳转美团/携程</tspan>
+  </text>
+  <text x="480" y="210" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="210" font-weight="700" fill="#0B7A3D">生活服务</tspan>
+    <tspan>｜「绿色出行」公交门户（2024-11）整合</tspan>
+    <tspan x="480" y="223">乘车码/实时公交/共享单车</tspan>
+  </text>
+  <text x="696" y="210" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="210" font-weight="700" fill="#96590A">生活服务</tspan>
+    <tspan>｜首页「探索」四大主题；无打车/团购重导流</tspan>
+  </text>
+
+  <!-- 第 3 行 公交步行 -->
+  <text x="48" y="262" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="262" font-weight="700" fill="#1E4FD6">公交步行</tspan>
+    <tspan>｜公交地铁齐全；第三方实测步行体验领先</tspan>
+  </text>
+  <text x="264" y="262" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="262" font-weight="700" fill="#C0272D">公交步行</tspan>
+    <tspan>｜公交到站提醒；市区步行找店口碑较好</tspan>
+  </text>
+  <text x="480" y="262" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="262" font-weight="700" fill="#0B7A3D">公交步行</tspan>
+    <tspan>｜2025-11 第三方实测：小区与商场内部</tspan>
+    <tspan x="480" y="275">导航差距明显</tspan>
+  </text>
+  <text x="696" y="262" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="262" font-weight="700" fill="#96590A">公交步行</tspan>
+    <tspan>｜公交地铁覆盖 370+ 城市（含港澳）；</tspan>
+    <tspan x="696" y="275">骑行仅自行车</tspan>
+  </text>
+
+  <!-- 第 4 行 组队共享 -->
+  <text x="48" y="314" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="314" font-weight="700" fill="#1E4FD6">组队共享</tspan>
+    <tspan>｜组队出行 + 家人地图（需「始终」定位权限）</tspan>
+  </text>
+  <text x="264" y="314" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="314" font-weight="700" fill="#C0272D">组队共享</tspan>
+    <tspan>｜组队出行 /「一路同行」，独立口令建群</tspan>
+  </text>
+  <text x="480" y="314" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="314" font-weight="700" fill="#0B7A3D">组队共享</tspan>
+    <tspan>｜「计划」入口 + 实时共享 + 集合点通知，</tspan>
+    <tspan x="480" y="327">深度绑定微信</tspan>
+  </text>
+  <text x="696" y="314" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="314" font-weight="700" fill="#96590A">组队共享</tspan>
+    <tspan>｜无独立组队产品；HarmonyOS 5 起支持</tspan>
+    <tspan x="696" y="327">微信位置拉起</tspan>
+  </text>
+
+  <!-- 第 5 行 跨端最强 -->
+  <text x="48" y="366" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="366" font-weight="700" fill="#1E4FD6">跨端最强</tspan>
+    <tspan>｜车机版 V9.5（2026-07-23）、车镜版、手车互联</tspan>
+  </text>
+  <text x="264" y="366" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="366" font-weight="700" fill="#C0272D">跨端最强</tspan>
+    <tspan>｜手表：覆盖 95%+ 手表厂商、5000 万+ 设备</tspan>
+  </text>
+  <text x="480" y="366" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="366" font-weight="700" fill="#0B7A3D">跨端最强</tspan>
+    <tspan>｜手车互联、收藏同步；车机版 9.0（2026-05）</tspan>
+  </text>
+  <text x="696" y="366" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="366" font-weight="700" fill="#96590A">跨端最强</tspan>
+    <tspan>｜鸿蒙多端流转：手表独立导航 + 协同导航；</tspan>
+    <tspan x="696" y="379">锁死华为设备</tspan>
+  </text>
+
+  <!-- 第 6 行 迁移成本 -->
+  <text x="48" y="418" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="418" font-weight="700" fill="#1E4FD6">迁移成本</tspan>
+    <tspan>｜中；无官方收藏夹导出</tspan>
+  </text>
+  <text x="264" y="418" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="264" y="418" font-weight="700" fill="#C0272D">迁移成本</tspan>
+    <tspan>｜中高；同步开关分散，无官方导出</tspan>
+  </text>
+  <text x="480" y="418" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="418" font-weight="700" fill="#0B7A3D">迁移成本</tspan>
+    <tspan>｜高；社交关系绑死微信生态</tspan>
+  </text>
+  <text x="696" y="418" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">
+    <tspan x="696" y="418" font-weight="700" fill="#96590A">迁移成本</tspan>
+    <tspan>｜极高；主战场在境外，国内属降级迁移</tspan>
+  </text>
+
+  <!-- 注释 -->
+  <text x="48" y="474" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">① 花瓣地图安装包口径不一致（用户口碑称 32–33MB vs 2024-01 上架国区时 IT之家记录 79.9MB），时点与口径不同，不做同尺度比较。</text>
+  <text x="48" y="489" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">② 「跨端最强」为本报告基于公开能力的归纳，非厂商自称；各家的差评集中点见第 8 页。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">7</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

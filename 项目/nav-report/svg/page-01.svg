@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#101A2E"/>
+
+  <rect x="80" y="150" width="6" height="96" fill="#2F6BFF"/>
+
+  <text x="100" y="182" font-family="Noto Sans SC" font-size="40" font-weight="700" fill="#FFFFFF">国内主流导航软件对比工作报告</text>
+
+  <text x="100" y="265" font-family="Noto Sans SC" font-size="15" font-weight="400" fill="#B9C6DE">对比对象：高德地图 · 百度地图 · 腾讯地图 · 华为花瓣地图（Petal Maps）</text>
+  <text x="100" y="292" font-family="Noto Sans SC" font-size="15" font-weight="400" fill="#B9C6DE">数据窗口：2024-01 ～ 2026-10 ｜ 报告日期：2026-10-04</text>
+
+  <rect x="100" y="336" width="760" height="1" fill="#DCE3EF"/>
+
+  <text x="100" y="364" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">证据分级：A 官方一手 / B 主流媒体实测 / C 用户口碑 / D 已排除</text>
+  <text x="100" y="380" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">本报告不含任何自建实测数据；无法核实的数据一律标注「暂无公开可靠数据」。</text>
+
+  <text x="100" y="488" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">数据窗口 2024-01～2026-10 ｜ 检索与抓取完成于 2026-10-04 ｜ 全部结论来自公开资料，无自建实测</text>
+</svg>

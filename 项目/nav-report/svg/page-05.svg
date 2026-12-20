@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">稳定性与性能：行业基线 vs 公开事故</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：四家均未公开 App 级性能数据，差异主要出现在服务端故障。</text>
+
+  <!-- 基线数据带 5 格 -->
+  <rect x="48" y="104" width="168" height="68" rx="4" fill="#F2F5FA"/>
+  <rect x="222" y="104" width="168" height="68" rx="4" fill="#F2F5FA"/>
+  <rect x="396" y="104" width="168" height="68" rx="4" fill="#F2F5FA"/>
+  <rect x="570" y="104" width="168" height="68" rx="4" fill="#F2F5FA"/>
+  <rect x="744" y="104" width="168" height="68" rx="4" fill="#F2F5FA"/>
+
+  <text x="60" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">崩溃率（行业）</text>
+  <text x="60" y="142" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P50 ≈ 0.1% ｜ Android</text>
+  <text x="60" y="156" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P90 = 0.74%</text>
+
+  <text x="234" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">ANR 率（行业）</text>
+  <text x="234" y="142" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P50 ≈ 0.1% ｜ Android</text>
+  <text x="234" y="156" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P90 = 0.71%</text>
+
+  <text x="408" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">启动耗时（行业）</text>
+  <text x="408" y="142" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P50 ≈ 1s ｜ P90 ＞ 2.5s</text>
+
+  <text x="582" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">挂起率（行业）</text>
+  <text x="582" y="142" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">P50 ≈ 20s/h</text>
+
+  <text x="756" y="124" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#16233A">崩溃根因·内存问题</text>
+  <text x="756" y="142" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">Android 54% ｜ iOS 58%</text>
+
+  <text x="48" y="182" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">数据来源：Bugly《2025 移动应用质量报告》——全行业基线，非地图 App 专属</text>
+
+  <!-- 横向时间线 -->
+  <line x1="48" y1="238" x2="906" y2="238" stroke="#2F6BFF" stroke-width="2"/>
+
+  <!-- 节点 1 -->
+  <line x1="48" y1="228" x2="48" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="48" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="48" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2020-04</text>
+  <text x="48" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="48" y="286" font-weight="700" fill="#16233A">高德启动优化（厂商自述）</tspan>
+    <tspan x="48" y="316">双端启动耗时降低 65% 以上</tspan>
+    <tspan x="48" y="346">iPhone 7 上做到 400ms 以内</tspan>
+    <tspan x="48" y="376">机型与系统均已过时</tspan>
+  </text>
+
+  <!-- 节点 2 -->
+  <line x1="192" y1="228" x2="192" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="192" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="192" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2021-01</text>
+  <text x="192" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="192" y="286" font-weight="700" fill="#16233A">高德内存治理（厂商自述）</tspan>
+    <tspan x="192" y="316">前后台导航场景内存均 50% 收益</tspan>
+    <tspan x="192" y="346">Abort 率收益 10%~20%</tspan>
+    <tspan x="192" y="376">无绝对值</tspan>
+  </text>
+
+  <!-- 节点 3 -->
+  <line x1="336" y1="228" x2="336" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="336" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="336" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2023-03</text>
+  <text x="336" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="336" y="286" font-weight="700" fill="#16233A">高德推出国内首个</tspan>
+    <tspan x="336" y="316">基于手机端的完整隧道导航方案</tspan>
+    <tspan x="336" y="346">基于自研 VDR 惯性导航增强定位</tspan>
+  </text>
+
+  <!-- 节点 4 -->
+  <line x1="480" y1="228" x2="480" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="480" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="480" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2025-12-17</text>
+  <text x="480" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="480" y="286" font-weight="700" fill="#16233A">南京多款导航 App 同时定位漂移</tspan>
+    <tspan x="480" y="316">高德回应：外部信号干扰源导致</tspan>
+    <tspan x="480" y="346">属共性外部风险，非 App 缺陷</tspan>
+  </text>
+
+  <!-- 节点 5 -->
+  <line x1="624" y1="228" x2="624" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="624" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="624" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2026-06-16</text>
+  <text x="624" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="624" y="286" font-weight="700" fill="#16233A">高德大面积服务异常</tspan>
+    <tspan x="624" y="316">底图 / 搜索 / 路线详情均不可用</tspan>
+    <tspan x="624" y="346">客服回应「多刷新」引发用户不满</tspan>
+  </text>
+
+  <!-- 节点 6 -->
+  <line x1="768" y1="228" x2="768" y2="248" stroke="#2F6BFF" stroke-width="2"/>
+  <circle cx="768" cy="238" r="4" fill="#2F6BFF"/>
+  <text x="768" y="226" font-family="Noto Sans SC" font-size="13" font-weight="700" fill="#2F6BFF">2026-10 至今</text>
+  <text x="768" y="286" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">
+    <tspan x="768" y="286" font-weight="700" fill="#16233A">仍然缺失</tspan>
+    <tspan x="768" y="316">四家 App 级崩溃率、卡顿率</tspan>
+    <tspan x="768" y="346">长时间导航耗电与内存绝对值</tspan>
+    <tspan x="768" y="376">偏航重算速度：暂无公开可靠数据</tspan>
+  </text>
+
+  <!-- 注释 -->
+  <text x="48" y="420" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">① 崩溃率 &gt; 0.5% 的业务，新用户 30 天卸载率 83%；启动每慢 1 秒，流失率 +15%（Bugly 引用业内研究）。</text>
+  <text x="48" y="436" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">② 长时间导航耗电/发热：唯一相关的「五款地图耗电实测」实为 2011 年前后旧文重发，已排除，四家均无可用数值。</text>
+  <text x="48" y="452" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">③ 2025-12-17 南京事件与 2026-06-16 高德故障均为公开报道个案；腾讯、花瓣未检索到同类事件，更可能是报道覆盖差异，</text>
+  <text x="48" y="468" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">不能反推「谁更稳定」。</text>
+  <text x="48" y="484" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">④ 隧道实测差异主要来自机型（iPhone 15 Plus 进隧道直接失去定位，vivo X200 Pro 保持较好精度），而非 App 差异。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">5</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>

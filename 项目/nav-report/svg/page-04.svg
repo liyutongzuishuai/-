@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF"/>
+
+  <rect x="48" y="40" width="4" height="26" fill="#2F6BFF"/>
+  <text x="60" y="60" font-family="Noto Sans SC" font-size="24" font-weight="700" fill="#16233A">广告与商业化：强度排序与关闭成本</text>
+
+  <rect x="48" y="76" width="864" height="24" rx="4" fill="#E8F0FF"/>
+  <text x="60" y="92" font-family="Noto Sans SC" font-size="13" font-weight="400" fill="#16233A">核心信息：广告强度 百度≈高德＞腾讯＞花瓣，且四家均无「付费去广告」。</text>
+
+  <!-- 强度排序条 -->
+  <rect x="48" y="108" width="864" height="34" rx="4" fill="#F2F5FA"/>
+  <text x="60" y="123" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">广告侵入强度（广告位数量 × 侵入性）：</text>
+  <text x="228" y="123" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#C0272D">百度地图</text>
+  <text x="266" y="123" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">≈</text>
+  <text x="276" y="123" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#1E4FD6">高德地图</text>
+  <text x="316" y="123" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">＞</text>
+  <text x="330" y="123" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#0B7A3D">腾讯地图</text>
+  <text x="370" y="123" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">＞</text>
+  <text x="384" y="123" font-family="Noto Sans SC" font-size="9" font-weight="700" fill="#96590A">华为花瓣地图</text>
+  <text x="60" y="137" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#8A97AB">参照：Apple 地图（中国大陆）—— 最低干扰</text>
+
+  <!-- 表格底与网格线 -->
+  <rect x="48" y="150" width="864" height="278" fill="#FFFFFF"/>
+  <rect x="48" y="150" width="864" height="32" fill="#F2F5FA"/>
+  <line x1="192" y1="150" x2="192" y2="428" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="372" y1="150" x2="372" y2="428" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="552" y1="150" x2="552" y2="428" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="732" y1="150" x2="732" y2="428" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="182" x2="912" y2="182" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="223" x2="912" y2="223" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="264" x2="912" y2="264" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="305" x2="912" y2="305" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="346" x2="912" y2="346" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="387" x2="912" y2="387" stroke="#DCE3EF" stroke-width="1"/>
+  <rect x="48" y="150" width="864" height="278" fill="none" stroke="#DCE3EF" stroke-width="1"/>
+  <line x1="48" y1="428" x2="912" y2="428" stroke="#DCE3EF" stroke-width="1"/>
+
+  <!-- 表头 -->
+  <text x="56" y="171" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">广告位</text>
+  <text x="200" y="171" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#1E4FD6">高德地图</text>
+  <text x="380" y="171" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#C0272D">百度地图</text>
+  <text x="560" y="171" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#0B7A3D">腾讯地图</text>
+  <text x="740" y="171" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#96590A">华为花瓣地图</text>
+
+  <!-- 行 1 开屏广告 -->
+  <text x="56" y="207" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">开屏广告</text>
+  <text x="200" y="207" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">泛滥→清零→回流，2~5 秒；无一键关闭</text>
+  <text x="380" y="207" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">2026-08 再度上线约 4 秒；有屏蔽设置项</text>
+  <text x="560" y="207" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">实测未出现；2026-08 未复测</text>
+  <text x="740" y="207" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">未见报道（推断无，非证实）</text>
+
+  <!-- 行 2 首页 / 搜索 -->
+  <text x="56" y="248" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">首页 / 搜索</text>
+  <text x="200" y="248" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">首页横幅；搜索排序受个性化影响</text>
+  <text x="380" y="248" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">首页悬浮窗，比高德更显眼</text>
+  <text x="560" y="248" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">未检索到实测报道</text>
+  <text x="740" y="248" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">上滑搜索栏瀑布流</text>
+
+  <!-- 行 3 导航中广告 -->
+  <text x="56" y="289" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">导航中广告</text>
+  <text x="200" y="289" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">2025-10 首句语音广告；可关</text>
+  <text x="380" y="289" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">2025-05 车道级「路面广告」</text>
+  <text x="560" y="289" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">未见报道</text>
+  <text x="740" y="289" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">未见报道</text>
+
+  <!-- 行 4 打车 / 酒店导流 -->
+  <text x="56" y="330" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">打车 / 酒店导流</text>
+  <text x="200" y="330" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">弹窗+横幅+悬浮窗，另有借钱广告</text>
+  <text x="380" y="330" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">打车弹窗，关闭键偏隐蔽</text>
+  <text x="560" y="330" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">导流位存在，无强推弹窗报道</text>
+  <text x="740" y="330" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">无打车/团购重导流业务</text>
+
+  <!-- 行 5 长辈 / 车机模式 -->
+  <text x="56" y="371" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">长辈 / 车机模式</text>
+  <text x="200" y="371" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">长辈版无广告；入口在三级页面</text>
+  <text x="380" y="371" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">关怀版无广告；需单独下载 App</text>
+  <text x="560" y="371" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">关怀版无广告（独立 App）</text>
+  <text x="740" y="371" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">未检索到专项信息</text>
+
+  <!-- 行 6 付费去广告 -->
+  <text x="56" y="412" font-family="Noto Sans SC" font-size="11" font-weight="700" fill="#16233A">付费去广告</text>
+  <text x="200" y="412" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">无此商品；付费点为车标与语音包</text>
+  <text x="380" y="412" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">无此商品；商家推广 1999/3999 元</text>
+  <text x="560" y="412" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">会员是否免广告无官方证实</text>
+  <text x="740" y="412" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#5B6B84">无此商品；Petal One 不含免广告</text>
+  <!-- 注释 -->
+  <text x="48" y="451" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">① 高德语音广告报价 195 元/千次曝光、2 万元起投；可关路径「辅助功能→驾车播报推荐」。</text>
+  <text x="48" y="466" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">② 百度关闭路径「我的→设置→广告屏蔽管理」；腾讯会员 12 元/月、88 元/年（仅第三方教程，官方未证实）。</text>
+  <text x="48" y="481" font-family="Noto Sans SC" font-size="9" font-weight="400" fill="#5B6B84">③ 频率为灰度投放 + 概率触发，样本小且结论矛盾（2026-06 清零 vs 2026-08 回流），只作定性判断，禁止用于定量评分。</text>
+
+  <text x="48" y="512" font-family="Noto Sans SC" font-size="8" font-weight="400" fill="#8A97AB">国内主流导航软件对比工作报告 ｜ 第 <tspan font-weight="700" fill="#2F6BFF">4</tspan> 页 / 共 11 页 ｜ 数据窗口 2024-01～2026-10 ｜ 数据口径与时间点见页面标注</text>
+</svg>
