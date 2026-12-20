@@ -1,0 +1,10 @@
+# 浏览器登录态、令牌与本地工具缓存不入库
+**/.chrome-agent/
+**/profile/
+:memory:.ses
+__pycache__/
+*.pyc
+node_modules/
+.gradle/
+build/
+.DS_Store
