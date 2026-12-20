@@ -1,0 +1,104 @@
+Qualcomm Sahara / Firehose Client V3.62 (c) B.Kerler 2018-2025.
+main - Using loader /home/lancetfish/ido/ido_xhdpi_images_V8.5.2.0_LAICNED_20170703.0000.00_5.1_cn/images/prog_emmc_firehose_8936.mbn ...
+main - Waiting for the device
+main - Device detected :)
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x30[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 305, in run\n    conninfo = self.doconnect(loop)\n', '  File "/home/lancetfish/edl/edl.py", line 232, in doconnect\n    resp = self.sahara.connect()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 118, in connect\n    v = self.cdc.read(length=0xC * 0x4, timeout=1)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:010000003000000002000000010000000004000000000000000000000000000000000000000000000000000000000000[0m
+sahara - Protocol version: 2, Version supported: 1
+main - Mode detected: sahara
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 260, in cmd_info\n    if self.enter_command_mode(version=version):\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 162, in enter_command_mode\n    if not self.cmd_hello(sahara_mode_t.SAHARA_MODE_COMMAND, version=version):\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:020000003000000002000000010000000000000003000000010000000200000003000000040000000500000006000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x8[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 260, in cmd_info\n    if self.enter_command_mode(version=version):\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 164, in enter_command_mode\n    res = self.get_rsp()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 71, in get_rsp\n    data = self.cdc.read()\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:0b00000008000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 261, in cmd_info\n    self.serial = self.cmdexec_get_serial_num()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 180, in cmdexec_get_serial_num\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_SERIAL_NUM_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0d0000000c00000001000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x10[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 261, in cmd_info\n    self.serial = self.cmdexec_get_serial_num()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 180, in cmdexec_get_serial_num\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_SERIAL_NUM_READ)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 759, in cmd_exec\n    res = self.get_rsp()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 71, in get_rsp\n    data = self.cdc.read()\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:0e000000100000000100000004000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 261, in cmd_info\n    self.serial = self.cmdexec_get_serial_num()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 180, in cmdexec_get_serial_num\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_SERIAL_NUM_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0f0000000c00000001000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mcmd_exec:0x4[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 261, in cmd_info\n    self.serial = self.cmdexec_get_serial_num()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 180, in cmdexec_get_serial_num\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_SERIAL_NUM_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:af966242[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 264, in cmd_info\n    self.hwid = self.cmdexec_get_msm_hwid()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 184, in cmdexec_get_msm_hwid\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_MSM_HW_ID_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0d0000000c00000002000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x10[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 264, in cmd_info\n    self.hwid = self.cmdexec_get_msm_hwid()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 184, in cmdexec_get_msm_hwid\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_MSM_HW_ID_READ)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 759, in cmd_exec\n    res = self.get_rsp()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 71, in get_rsp\n    data = self.cdc.read()\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:0e000000100000000200000018000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 264, in cmd_info\n    self.hwid = self.cmdexec_get_msm_hwid()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 184, in cmdexec_get_msm_hwid\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_MSM_HW_ID_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0f0000000c00000002000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mcmd_exec:0x18[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 264, in cmd_info\n    self.hwid = self.cmdexec_get_msm_hwid()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 184, in cmdexec_get_msm_hwid\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_MSM_HW_ID_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:00000000e1a0090000000000e1a0090000000000e1a00900[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 265, in cmd_info\n    self.pkhash = self.cmdexec_get_pkhash()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 191, in cmdexec_get_pkhash\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_OEM_PK_HASH_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0d0000000c00000003000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x10[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 265, in cmd_info\n    self.pkhash = self.cmdexec_get_pkhash()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 191, in cmdexec_get_pkhash\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_OEM_PK_HASH_READ)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 759, in cmd_exec\n    res = self.get_rsp()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 71, in get_rsp\n    data = self.cdc.read()\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:0e000000100000000300000060000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 265, in cmd_info\n    self.pkhash = self.cmdexec_get_pkhash()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 191, in cmdexec_get_pkhash\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_OEM_PK_HASH_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0f0000000c00000003000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mcmd_exec:0x60[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 265, in cmd_info\n    self.pkhash = self.cmdexec_get_pkhash()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 191, in cmdexec_get_pkhash\n    res = self.cmd_exec(exec_cmd_t.SAHARA_EXEC_CMD_OEM_PK_HASH_READ)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:2440693284962ae0dc5f8534d2e131c3252c1c42f8e89019b9f1b4188731ca6f2440693284962ae0dc5f8534d2e131c3252c1c42f8e89019b9f1b4188731ca6f2440693284962ae0dc5f8534d2e131c3252c1c42f8e89019b9f1b4188731ca6f[0m
+sahara - 
+Version 0x2
+------------------------
+HWID:              0x0009a0e100000000 (MSM_ID:0x0009a0e1,OEM_ID:0x0000,MODEL_ID:0x0000)
+CPU detected:      "SDM450"
+PK_HASH:           0x2440693284962ae0dc5f8534d2e131c3252c1c42f8e89019b9f1b4188731ca6f
+Serial:            0x426296af
+
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 349, in run\n    sahara_info = self.sahara.cmd_info(version=version)\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 440, in cmd_info\n    self.cmd_modeswitch(sahara_mode_t.SAHARA_MODE_COMMAND)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mTX:0c0000000c00000003000000[0m
+DeviceClass
+DeviceClass - [LIB]: [95mread:0x30[0m
+DeviceClass
+DeviceClass - [LIB]: [95m['  File "/home/lancetfish/edl/edl.py", line 419, in <module>\n    run()\n', '  File "/home/lancetfish/edl/edl.py", line 412, in run\n    base.run()\n', '  File "/home/lancetfish/edl/edl.py", line 351, in run\n    resp = self.sahara.connect()\n', '  File "/home/lancetfish/edl/edlclient/Library/sahara.py", line 118, in connect\n    v = self.cdc.read(length=0xC * 0x4, timeout=1)\n'][0m
+DeviceClass
+DeviceClass - [LIB]: [95mRX:010000003000000002000000010000000004000003000000000000000000000000000000000000000000000000000000[0m
+sahara - Protocol version: 2, Version supported: 1
+sahara - Uploading loader /home/lancetfish/ido/ido_xhdpi_images_V8.5.2.0_LAICNED_20170703.0000.00_5.1_cn/images/prog_emmc_firehose_8936.mbn ...
+sahara
+sahara - [LIB]: [31m[Errno 2] No such file or directory: '/home/lancetfish/ido/ido_xhdpi_images_V8.5.2.0_LAICNED_20170703.0000.00_5.1_cn/images/prog_emmc_firehose_8936.mbn'[0m
