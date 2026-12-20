@@ -1,0 +1,72 @@
+[
+  {
+    "label": "content: envelope text block first",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "content: exactly two blocks (text + image)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "content: image block carries a plain reference",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "content: reference is not nested inside another block",
+    "ok": true,
+    "detail": "{\"attachmentId\":\"sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"mediaType\":\"image/png\",\"bytes"
+  },
+  {
+    "label": "content: reference passes the harness rule",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "content: survives the session-log JSON round trip",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "content: metadata preserved (mediaType/bytes/width/height/name)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "value: imageRefFromValue returns a plain reference",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "value: a nested block is unwrapped, never re-nested",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "value: downscaling metadata is carried through",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "value: no reference means no image block",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "value: unusable references are refused",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "harness: readImage() accepts the block the plugin emits",
+    "ok": true,
+    "detail": "113294 bytes verified"
+  },
+  {
+    "label": "harness: the old nested shape is still rejected",
+    "ok": true,
+    "detail": "Attachment reference is invalid."
+  }
+]

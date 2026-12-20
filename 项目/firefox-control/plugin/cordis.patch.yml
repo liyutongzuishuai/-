@@ -1,0 +1,4 @@
+- insert:
+    - id: firefox-control
+      name: '@local/firefox-control'
+      config: {}

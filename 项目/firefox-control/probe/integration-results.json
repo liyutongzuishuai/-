@@ -1,0 +1,102 @@
+[
+  {
+    "label": "launch: Firefox started",
+    "ok": true,
+    "detail": "pid 1583214 in 1032 ms"
+  },
+  {
+    "label": "launch: executable resolved to real binary",
+    "ok": true,
+    "detail": "/usr/lib64/firefox/firefox"
+  },
+  {
+    "label": "launch: marionette port open",
+    "ok": true,
+    "detail": "port 2829"
+  },
+  {
+    "label": "session: NewSession established",
+    "ok": true,
+    "detail": "6b8ee907-4cba-4756-9ba8-37599f5314d8"
+  },
+  {
+    "label": "navigate: title read back",
+    "ok": true,
+    "detail": "\"Example Domain\""
+  },
+  {
+    "label": "navigate: url read back",
+    "ok": true,
+    "detail": "https://example.com/"
+  },
+  {
+    "label": "screenshot: valid PNG bytes",
+    "ok": true,
+    "detail": "930x883, 113294 bytes"
+  },
+  {
+    "label": "element: FindElement returns a reference",
+    "ok": true,
+    "detail": "602fe123-8a0e-4c5a-a660-c9e56538e0c9"
+  },
+  {
+    "label": "element: GetElementText",
+    "ok": true,
+    "detail": "\"This domain is for use in documentation examples without nee\""
+  },
+  {
+    "label": "script: ExecuteScript returns JSON",
+    "ok": true,
+    "detail": "{\"href\":\"https://example.com/\",\"links\":1}"
+  },
+  {
+    "label": "keys: PerformActions accepted (Ctrl+L, Escape)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "tabs: NewWindow opened a tab",
+    "ok": true,
+    "detail": "1 -> 2"
+  },
+  {
+    "label": "tabs: SwitchToWindow restored the first tab",
+    "ok": true,
+    "detail": "\"Example Domain\""
+  },
+  {
+    "label": "form: ElementSendKeys typed into a real input",
+    "ok": true,
+    "detail": "\"Firefox\""
+  },
+  {
+    "label": "form: second screenshot captured",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "persist: port still open after client disconnect",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "persist: reattach sees the same page",
+    "ok": true,
+    "detail": "https://www.wikipedia.org/"
+  },
+  {
+    "label": "persist: tabs survived the disconnect",
+    "ok": true,
+    "detail": "2 tabs"
+  },
+  {
+    "label": "persist: Firefox process alive",
+    "ok": true,
+    "detail": "pid 1583214"
+  },
+  {
+    "label": "persist: marker written",
+    "ok": true,
+    "detail": "\"2026-10-11T07:00:03.400Z\""
+  }
+]

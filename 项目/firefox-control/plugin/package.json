@@ -1,0 +1,38 @@
+{
+  "name": "@local/firefox-control",
+  "version": "1.0.5",
+  "private": true,
+  "type": "module",
+  "description": "Persistent Firefox control for DeepSeek Harness: drive a real, visible Firefox over its native Marionette protocol and leave it running.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "meta": {
+    "title": "Firefox Control",
+    "description": "Control a real, visible Firefox that stays open — never closed after the task."
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "firefox",
+    "marionette",
+    "browser",
+    "automation"
+  ]
+}

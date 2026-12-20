@@ -1,0 +1,77 @@
+[
+  {
+    "label": "live case: image (881,124) converts into the viewport",
+    "ok": true,
+    "detail": "→ (704.8, 99.3) CSS px"
+  },
+  {
+    "label": "live case: conversion divides by the device-pixel scale",
+    "ok": true,
+    "detail": "scale 1.250x / 1.249y"
+  },
+  {
+    "label": "live case: the raw image point would have been out of bounds",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "1:1 display: point passes through unchanged",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "space=viewport: never scaled even with a screenshot",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "space=image: scaled on request",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "no screenshot yet: treated as viewport pixels",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "auto prefers image pixels once a screenshot exists",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "downscaled attachment: coordinates stay in the sent image’s pixels",
+    "ok": true,
+    "detail": "→ (704.0, 99.4)"
+  },
+  {
+    "label": "non-finite input is refused",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "a zero/absent scale cannot divide by zero",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "envelope: a scaled capture never claims a 1:1 mapping",
+    "ok": true,
+    "detail": "The image is 930x883 px while the viewport is 744x707 CSS px (scale 1.250x / 1.249y). fire"
+  },
+  {
+    "label": "envelope: a scaled capture states the image and viewport sizes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "envelope: a genuine 1:1 capture says so",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "label": "envelope: a full-page capture is declared non-clickable",
+    "ok": true,
+    "detail": ""
+  }
+]
