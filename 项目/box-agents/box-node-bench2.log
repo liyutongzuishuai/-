@@ -1,0 +1,118 @@
+## TCP CONNECT LATENCY (6 samples each)
+  [shell wall 931 ms, http 200, isError=False]
+  1.1.1.1          ok=0/6  min=- med=- max=- ms
+  8.8.8.8          ok=0/6  min=- med=- max=- ms
+  223.5.5.5        ok=0/6  min=- med=- max=- ms
+  140.82.112.3     ok=0/6  min=- med=- max=- ms
+  104.18.18.109    ok=0/6  min=- med=- max=- ms
+  [exit status 0]
+
+## DNS RESOLUTION (4 samples each)
+  [shell wall 718 ms, http 200, isError=False]
+  cloudflare.com     min=0.1 med=0.2 max=7.7 ms
+  google.com         min=0.0 med=0.0 max=0.3 ms
+  github.com         min=0.0 med=0.0 max=0.4 ms
+  baidu.com          min=0.0 med=0.0 max=0.1 ms
+  example.com        min=0.0 med=0.0 max=1.5 ms
+  resolvers: nameserver 8.8.8.8 | nameserver 8.8.4.4
+  [exit status 0]
+
+## HTTP TTFB JITTER (3 samples each)
+  [shell wall 5396 ms, http 200, isError=False]
+  https://www.cloudflare.com     ttfb med=64 ms  range=63-85  total med=180 ms  codes=200,200,200
+  https://www.google.com         ttfb med=82 ms  range=75-89  total med=82 ms  codes=200,200,200
+  https://github.com             ttfb med=89 ms  range=88-95  total med=214 ms  codes=200,200,200
+  https://www.baidu.com          ttfb med=834 ms  range=823-1203  total med=834 ms  codes=200,200,200
+  https://example.com            ttfb med=59 ms  range=54-60  total med=59 ms  codes=200,200,200
+  [exit status 0]
+
+## EGRESS IDENTITY / ASN / PROXY
+  [shell wall 1768 ms, http 200, isError=False]
+  --- ipify v4 ---
+  136.71.23.57
+  --- ifconfig.me ---
+  {"ip_addr":"136.71.23.57","user_agent":"curl/8.5.0","port":"39818","method":"GET","mime":"*/*","via":"1.1 google","forwarded":"136.71.23.57,34.160.111.145"}
+  --- ip-api ASN ---
+  {"continent":"North America","country":"United States","regionName":"Iowa","city":"Council Bluffs","lat":41.2619,"lon":-95.8608,"timezone":"America/Chicago","isp":"Google LLC","org":"Google Cloud (us-central1)","as":"AS396982 Google LLC","mobile":false,"proxy":false,"hosting":true}
+  --- cloudflare colo (repeat x3) ---
+  ip=136.71.23.57 colo=ORD loc=US warp=off gateway=off 
+  ip=136.71.23.57 colo=ORD loc=US warp=off gateway=off 
+  ip=136.71.23.57 colo=ORD loc=US warp=off gateway=off 
+  --- proxy env ---
+  no_proxy=localhost,127.0.0.1,::1
+  NODE_USE_ENV_PROXY=1
+  https_proxy=http://127.0.0.1:3128
+  NO_PROXY=localhost,127.0.0.1,::1
+  HTTPS_PROXY=http://127.0.0.1:3128
+  HTTP_PROXY=http://127.0.0.1:3128
+  http_proxy=http://127.0.0.1:3128
+  --- interfaces ---
+  lo               UNKNOWN        127.0.0.1/8 ::1/128 
+  cbonline         UNKNOWN        169.254.1.1/32 fe80::28b4:a0ff:fea5:5231/64 
+  --- route ---
+  [exit status 0]
+
+## BANDWIDTH (1/5/10 MB, cache-busted)
+  [shell wall 1345 ms, http 200, isError=False]
+  bytes=1000000 got=1000000 time=0.149823s speed=6674542B/s
+  bytes=5000000 got=5000000 time=0.195712s speed=25547743B/s
+  bytes=10000000 got=10000000 time=0.343739s speed=29091840B/s
+  [exit status 0]
+
+## CDP / BROWSER TOOLING DIAGNOSIS
+  [shell wall 941 ms, http 200, isError=False]
+  --- cdp port ---
+  {
+     "Browser": "Chrome/157.0.8103.38",
+     "File-Path-Style": "posix",
+     "Protocol-Version": "1.3",
+     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+     "V8-Version": "15.7.112.23",
+     "WebKit-Version": "537.36 (@a733b5afbb3ba618844ff8876b89ad1a774b2f18)",
+     "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/browser/79ec391d-c357-4bdf-a95e-f1054d68f232"
+  }
+  
+  --- listening ---
+  State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                           
+  LISTEN 0      5          127.0.0.1:5900      0.0.0.0:*                                     
+  LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*                                     
+  LISTEN 0      128        127.0.0.1:1080      0.0.0.0:*                                     
+  LISTEN 0      128        127.0.0.1:3128      0.0.0.0:*                                     
+  LISTEN 0      10         127.0.0.1:9222      0.0.0.0:*    users:(("chrome",pid=2556,fd=87))
+  LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*                                     
+  LISTEN 0      128        127.0.0.1:7443      0.0.0.0:*                                     
+  LISTEN 0      5              [::1]:5900         [::]:*                                     
+  --- chrome procs ---
+     2556 /opt/google/chrome/chrome --remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 --user-data-dir=/home/user/.config/cocoonbox-chrome --force-renderer-accessibility --gtk-version=4 --no-first-run --no-default-browser-check --disable-session-crashed-bubble --hide-crash-restore-bubble --password-store=basic --start-maximized --restore-last-session
+     2563 /opt/google/chrome/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=4,65568 --database=/home/user/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Ubuntu 24.04.5 LTS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=157.0.8103.38 --initial-client-fd=7 --shared-client-connection
+     2565 /opt/google/chrome/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/user/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Ubuntu 24.04.5 LTS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=157.0.8103.38 --initial-client-fd=4 --shared-client-connection
+     2571 /opt/google/chrome/chrome --type=zygote --no-zygote-sandbox --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable
+     2572 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable
+     2574 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable
+     2610 /opt/google/chrome/chrome --type=gpu-process --gpu-recent-crash-count=0 --ozone-platform=x11 --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --gpu-preferences=YAAAAAAAAACgAAACAAAAAAAAAAAAAGAASAAAAAAAAAABAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAwAAAAAAAAAAEAAAAAAAAACAAAAAAAAAAMAAAAAQAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --metrics-shmem-handle=4,i,3443837570003555628,3158592063134475468,262144 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708988185955192
+     2613 /opt/google/chrome/chrome --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17737266505102583792,6117650754157442643,524288 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708989122997041
+     2615 /opt/google/chrome/chrome --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13837637959286248200,9541309461985876692,524288 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708990060038890
+     2639 /opt/google/chrome/chrome --type=renderer --top-chrome-webui --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --remote-debugging-port=9222 --ozone-platform=x11 --lang=en-US --num-raster-threads=1 --renderer-client-id=5 --launch-time-ticks=69141557561 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12486954154178917256,16340329755209938943,1572864 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708990997080739
+     2670 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --remote-debugging-port=9222 --ozone-platform=x11 --lang=en-US --num-raster-threads=1 --renderer-client-id=7 --launch-time-ticks=69143487081 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8668107765240748838,4011194363731012626,1572864 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708992871164437
+     2671 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --remote-debugging-port=9222 --ozone-platform=x11 --lang=en-US --num-raster-threads=1 --renderer-client-id=6 --launch-time-ticks=69143654528 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,2368934734531187031,2173306834081563877,1572864 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708991934122588
+     2708 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable --remote-debugging-port=9222 --ozone-platform=x11 --disable-gpu-compositing --lang=en-US --num-raster-threads=1 --renderer-client-id=9 --launch-time-ticks=69149684583 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12457411344621456204,4137800706757997440,1572864 --field-trial-handle=3,i,9483561877836346536,9780739769376890133,262144 --variations-seed-version=20261109-170052.810000-production --pseudonymization-salt-handle=7,i,14324935843445753892,960478373899916680,4 --trace-process-track-uuid=3190708994745248135
+  --- chrome cmdlines ---
+  [2556]
+  /opt/google/chrome/chrome --remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 --user-data-dir=/home/user/.config/cocoonbox-chrome --force-renderer-accessibility --gtk-version=4 --no-first-run --no-default-browser-check --disable-session-crashed-bubble --hide-crash-restore-bubble --password-store=basic --start-maximized --restore-last-session 
+  
+  [2563]
+  /opt/google/chrome/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=4,65568 --database=/home/user/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Ubuntu 24.04.5 LTS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=157.0.8103.38 --initial-
+  
+  [2565]
+  /opt/google/chrome/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/user/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Ubuntu 24.04.5 LTS --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=157.0.8103.38 --initial-client-fd=4 --shared-cli
+  
+  [2571]
+  /opt/google/chrome/chrome --type=zygote --no-zygote-sandbox --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable 
+  
+  [2572]
+  /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=2563 --enable-crash-reporter=, --user-data-dir=/home/user/.config/cocoonbox-chrome --change-stack-guard-on-fork=enable 
+  [exit status 0]
+
+## MCP TRANSPORT (20 lightweight calls)
+  n=20 min=584 med=613 mean=665 max=1193 stdev=148 ms
+  samples: 624, 592, 590, 615, 584, 593, 618, 821, 611, 630, 620, 606, 585, 942, 600, 1193, 639, 591, 643, 598

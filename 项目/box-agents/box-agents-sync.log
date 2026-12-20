@@ -1,0 +1,26 @@
+syncing 5 files to box:/workspace/box-agents
+  AGENTS.md                  -> /workspace/box-agents/AGENTS.md               http=200 isError=False  wrote 5769 bytes to /workspace/box-agents/AGENTS.md
+  browser/AGENTS.md          -> /workspace/box-agents/browser/AGENTS.md       http=200 isError=False  wrote 4186 bytes to /workspace/box-agents/browser/AGENTS.md
+  desktop/AGENTS.md          -> /workspace/box-agents/desktop/AGENTS.md       http=200 isError=False  wrote 3699 bytes to /workspace/box-agents/desktop/AGENTS.md
+  network/AGENTS.md          -> /workspace/box-agents/network/AGENTS.md       http=200 isError=False  wrote 4234 bytes to /workspace/box-agents/network/AGENTS.md
+  tasks/AGENTS.md            -> /workspace/box-agents/tasks/AGENTS.md         http=200 isError=False  wrote 3967 bytes to /workspace/box-agents/tasks/AGENTS.md
+
+list_dir isError=False:
+/workspace/box-agents:
+AGENTS.md  (5769 bytes)
+browser/
+desktop/
+network/
+tasks/
+
+shell verify (isError=False):
+AGENTS.md 5769 bytes
+browser/AGENTS.md 4186 bytes
+desktop/AGENTS.md 3699 bytes
+network/AGENTS.md 4234 bytes
+tasks/AGENTS.md 3967 bytes
+---
+# AGENTS.md — box by Simular 云桌面操作总纲
+
+> 适用对象：通过 `mcp__box__*` 工具（或等价 MCP 客户端）驱动本 box 的 AI agent。
+[exit status 0]

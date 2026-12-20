@@ -1,0 +1,60 @@
+## PROXY / EGRESS LATENCY (the real path)
+  [wall 2194 ms, isError=False]
+  --- TCP to local proxy 3128 ---
+  ok=8/8 min=0.02 med=0.17 max=10.89 ms
+  --- CONNECT tunnel + TLS via proxy (curl, 8x) ---
+  n=8 connect med=0 ms  ttfb med=70 ms (range 55-199)  total med=71 ms
+  [exit status 0]
+
+## CDP / LOGIN STATE
+  [wall 871 ms, isError=False]
+  --- CDP tabs ---
+  page | New Tab | chrome://newtab/
+  iframe | chrome-untrusted://new-tab-page/one-google-bar?paramsencoded | chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=
+  browser_ui | Omnibox Popup | chrome://omnibox-popup.top-chrome/
+  --- chrome profile cookies count ---
+  /home/user/.config/cocoonbox-chrome/Default/Cookies 20480 bytes
+  /home/user/.config/cocoonbox-chrome/Default/Login Data 40960 bytes
+  --- proxy process ---
+  [exit status 0]
+
+## BROWSER TOOL CHAIN (retry, same session)
+  browser_tabs         wall=   740 ms  http=200  isError=False
+      Tabs the user has open; pass an id, or "active" for the one in front, as tab:
+      - tab E0ADA5FF0E8BA4680918A4FFD0272B9D "New Tab" (chrome://new-tab-page/) [in front]
+
+  browser_fetch        wall=  2839 ms  http=200  isError=False
+      Page: Example Domain (https://example.com/)
+      
+      This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.
+      
+      هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.
+      
+      该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。
+      
+      L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable. Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.
+      
+      Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.
+      
+      Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.
+      
+
+  browser_navigate     wall=  2158 ms  http=200  isError=False
+      Page:  (https://httpbin.org/forms/post)
+      (this page has no headings)
+            - textbox "Customer name:" [ref=e1]
+            - textbox "Telephone:" [ref=e2]
+            - textbox "E-mail address:" [ref=e3]
+          - text "Pizza Size"
+              - radio "Small" [ref=e4] value="small"
+              - radio "Medium" [ref=e5] value="medium"
+              - radio "Large" [ref=e6] value="large"
+          - text "Pizza Toppings"
+              - checkbox "Bacon" [ref=e7] value="bacon"
+              - checkbox "Extra Cheese" [ref=e8] value="cheese"
+              - checkbox "Onion" [ref=e9] value="onion"
+              - checkbox "Mushroom" [ref=e10] value="mushroom"
+
+  browser_snapshot     wall=   717 ms  http=200  isError=True
+      you have no Chrome window open: open one with browser_navigate; each session has its own window, which closes when the session ends
+

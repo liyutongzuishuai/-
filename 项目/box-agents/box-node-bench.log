@@ -1,0 +1,110 @@
+## MCP handshake / first call
+  http=200 wall=7202.9 ms isError=False
+
+## HOST
+  [shell wall 4414 ms, http 200, isError=False]
+  --- os/kernel ---
+  Linux 6.8.0-142-generic
+  Ubuntu 24.04.5 LTS
+  --- cpu ---
+  cores=2
+  INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz
+  2100.000
+  --- load/uptime ---
+  0.81 1.94 1.24 2/197 2502
+  up 19 hours, 11 minutes
+  --- memory (kB) ---
+  MemTotal:        3976924 kB
+  MemAvailable:    2421544 kB
+  SwapTotal:             0 kB
+  SwapFree:              0 kB
+  --- disk ---
+  Filesystem Size Used Avail Use% Mounted on
+  overlay 20G 214M 20G 2% /
+  overlay 20G 214M 20G 2% /
+  --- virt ---
+  kvm
+  --- limits ---
+  1024
+  --- tools ---
+  curl=/usr/bin/curl ping=/usr/bin/ping dig=no traceroute=no mtr=no python3=/usr/bin/python3 node=/usr/local/bin/node 
+  [exit status 0]
+
+## EGRESS / IDENTITY
+  [shell wall 5250 ms, http 200, isError=False]
+  --- cloudflare trace ---
+  fl=398f401
+  h=www.cloudflare.com
+  ip=136.71.23.57
+  ts=1794282966.000
+  visit_scheme=https
+  uag=curl/8.5.0
+  colo=ORD
+  sliver=none
+  http=http/2
+  loc=US
+  tls=TLSv1.3
+  sni=plaintext
+  warp=off
+  gateway=off
+  rbi=off
+  kex=X25519
+  --- ipinfo ---
+  {
+    "status": 429,
+    "error": {
+      "title": "Rate limit hit",
+      "message": "Sign up at ipinfo.io"
+    }
+  }
+  --- route/mtu ---
+  lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+  cbonline         UNKNOWN        2a:b4:a0:a5:52:31 <BROADCAST,NOARP,UP,LOWER_UP> 
+  --- ipv6 ---
+  curl: (7) Couldn't connect to server
+  [exit status 0]
+
+## LATENCY / LOSS
+  [shell wall 2314 ms, http 200, isError=False]
+  --- ping 1.1.1.1 ---
+  ping: socktype: SOCK_RAW
+  ping: socket: Operation not permitted
+  ping: => missing cap_net_raw+p capability or setuid?
+  --- ping 8.8.8.8 ---
+  ping: socktype: SOCK_RAW
+  ping: socket: Operation not permitted
+  ping: => missing cap_net_raw+p capability or setuid?
+  --- ping 223.5.5.5 ---
+  ping: socktype: SOCK_RAW
+  ping: socket: Operation not permitted
+  ping: => missing cap_net_raw+p capability or setuid?
+  [exit status 0]
+
+## HTTP TIMING
+  [shell wall 4363 ms, http 200, isError=False]
+  https://www.cloudflare.com       dns=0.000033s tcp=0.003194s tls=0.216033s ttfb=0.236264s total=0.459134s code=200 bytes=1334522
+  https://www.google.com           dns=0.000052s tcp=0.007373s tls=0.103226s ttfb=0.165228s total=0.165338s code=200 bytes=86296
+  https://github.com               dns=0.000029s tcp=0.000713s tls=0.173144s ttfb=0.205099s total=0.333087s code=200 bytes=524847
+  https://www.baidu.com            dns=0.000033s tcp=0.001142s tls=1.078546s ttfb=1.291627s total=1.292029s code=200 bytes=2443
+  [exit status 0]
+
+## DNS
+  [shell wall 1780 ms, http 200, isError=False]
+  cloudflare.com       /tmp/cocoonbox-shell/mcp-4a511ddb4231465caf58b5fd0e7a9390.sh: line 1: /usr/bin/time: No such file or directory
+  google.com           /tmp/cocoonbox-shell/mcp-4a511ddb4231465caf58b5fd0e7a9390.sh: line 1: /usr/bin/time: No such file or directory
+  github.com           /tmp/cocoonbox-shell/mcp-4a511ddb4231465caf58b5fd0e7a9390.sh: line 1: /usr/bin/time: No such file or directory
+  baidu.com            /tmp/cocoonbox-shell/mcp-4a511ddb4231465caf58b5fd0e7a9390.sh: line 1: /usr/bin/time: No such file or directory
+  [exit status 0]
+
+## BANDWIDTH (5 MB sample)
+  [shell wall 1077 ms, http 200, isError=False]
+  downloaded=5000000 bytes in 0.333245s  speed=15003976 B/s  connect=0.000711s  ttfb=0.192012s
+  [exit status 0]
+
+## MCP ROUND-TRIP (tools/call shell 'date', n=8)
+  min=695 ms  median=815 ms  mean=806 ms  max=901 ms  stdev=72 ms
+  samples: 846, 815, 695, 752, 901, 901, 815, 726
+
+## BROWSER PATH
+  wall=54708 ms  http=200  isError=True
+  get http://127.0.0.1:9222/json/version: error sending request for url (http://127.0.0.1:9222/json/version)
