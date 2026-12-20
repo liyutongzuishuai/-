@@ -1,0 +1,23 @@
+add device 1: /dev/input/event1
+  name:     "input_mt_wrapper"
+add device 2: /dev/input/event2
+  name:     "huawei,ts_pen"
+add device 3: /dev/input/event0
+  name:     "soundtrigger_input_dev"
+add device 4: /dev/input/event3
+  name:     "huawei,ts_extra_key"
+add device 5: /dev/input/event4
+  name:     "fingerprint"
+add device 6: /dev/input/event5
+  name:     "ponkey_on"
+add device 7: /dev/input/event6
+  name:     "da_combine_v5_machine_card Headset Jack"
+could not get driver version for /dev/input/mouse0, Inappropriate ioctl for device
+could not get driver version for /dev/input/mouse1, Inappropriate ioctl for device
+could not get driver version for /dev/input/mice, Inappropriate ioctl for device
+[  227297.711774] /dev/input/event1: EV_SYN       SYN_MT_REPORT        00000000            
+[  227297.711774] /dev/input/event1: EV_SYN       SYN_REPORT           00000000            
+[  227310.699381] /dev/input/event1: EV_SYN       SYN_MT_REPORT        00000000            
+[  227310.699381] /dev/input/event1: EV_SYN       SYN_REPORT           00000000            
+[  227323.661120] /dev/input/event1: EV_SYN       SYN_MT_REPORT        00000000            
+[  227323.661120] /dev/input/event1: EV_SYN       SYN_REPORT           00000000            
