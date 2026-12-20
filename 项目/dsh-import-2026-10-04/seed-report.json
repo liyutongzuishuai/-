@@ -1,0 +1,2429 @@
+[
+  {
+    "id": "1752b6d2-10f8-4253-8835-bc6596c5b3c1",
+    "status": "seeded",
+    "existed": false,
+    "title": "在目录 /home/lancetfish/deepseek-harn",
+    "blank": false,
+    "lastPromptAt": 1787548041406,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787548041357,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "5fed9d75-d4d9-455e-9ec0-4973f12fed05",
+    "status": "seeded",
+    "existed": false,
+    "title": "在目录 /home/lancetfish 中启动 Nod",
+    "blank": false,
+    "lastPromptAt": 1787547986801,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787547986730,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "74d4bc1b-8d76-4631-9500-d65798216790",
+    "status": "seeded",
+    "existed": false,
+    "title": "你的任务：评估一批来自 Claude",
+    "blank": false,
+    "lastPromptAt": 1791007047926,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791007047638,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "911b79bc-65f5-438d-b5a0-10829097fd16",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1787981846422,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787981846356,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "981c0fc8-0e73-4537-b9d3-4a26a3a205e8",
+    "status": "seeded",
+    "existed": false,
+    "title": "在目录 /home/lancetfish 中启动 Nod",
+    "blank": false,
+    "lastPromptAt": 1787548043447,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787548043390,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "9bab75fe-9867-4875-9b34-af1aac8d1821",
+    "status": "seeded",
+    "existed": false,
+    "title": "你的任务：评估 OpenCode 侧安装",
+    "blank": false,
+    "lastPromptAt": 1791007047909,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791007047652,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "cf1cc4d9-5f50-409b-9dd2-aab67e62cf8f",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1787982319982,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787981846336,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "d62dfd44-2bea-4a5c-ae99-bc05abeececf",
+    "status": "seeded",
+    "existed": false,
+    "title": "你的任务：评估一批来自 Claude",
+    "blank": false,
+    "lastPromptAt": 1791007047941,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791007047647,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "d77ea687-e787-4fff-b85f-01602e6507b3",
+    "status": "seeded",
+    "existed": false,
+    "title": "在目录 /home/lancetfish/deepseek-harn",
+    "blank": false,
+    "lastPromptAt": 1787547970320,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787547970259,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "f037ee0f-30d7-4583-a94e-4616198d47a2",
+    "status": "seeded",
+    "existed": false,
+    "title": "在目录 /home/lancetfish 中启动 Nod",
+    "blank": false,
+    "lastPromptAt": 1787548128617,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787548128569,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-00a7fde9-b82b-4ca9-9067-5c61f697bde8",
+    "status": "seeded",
+    "existed": false,
+    "title": "查看最近AI界新闻",
+    "blank": false,
+    "lastPromptAt": 1787488990108,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787488865320,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-011c64af-4967-4f32-a9c7-437b0aae3a05",
+    "status": "seeded",
+    "existed": false,
+    "title": "Review dsh-browser GitHub repository",
+    "blank": false,
+    "lastPromptAt": 1787818150431,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787816932905,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 30
+  },
+  {
+    "id": "session-03d595cc-1859-48ba-852c-c7250647fff0",
+    "status": "seeded",
+    "existed": false,
+    "title": "AI助手角色扮演规则设定",
+    "blank": false,
+    "lastPromptAt": 1787583523399,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787553671568,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-06982f87-f58e-4300-92be-240e1b5f94a4",
+    "status": "seeded",
+    "existed": false,
+    "title": "SSH连接OPPO A5设备状态",
+    "blank": false,
+    "lastPromptAt": 1787970366787,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787823908478,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 16
+  },
+  {
+    "id": "session-09568439-d82f-4834-96c3-6ec1fa1a554b",
+    "status": "seeded",
+    "existed": false,
+    "title": "AI资源分配效率与道德",
+    "blank": false,
+    "lastPromptAt": 1787818934520,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787818929846,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-14c6debd-4db0-4907-bebd-f404f333442f",
+    "status": "seeded",
+    "existed": false,
+    "title": "安卓开发环境配置一半完成",
+    "blank": false,
+    "lastPromptAt": 1787546061552,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787490688760,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 18
+  },
+  {
+    "id": "session-22396091-d1de-453d-8cf2-a8d92dfca6a8",
+    "status": "seeded",
+    "existed": false,
+    "title": "搜索最近的科技新闻",
+    "blank": false,
+    "lastPromptAt": 1787487624210,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787486640701,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-3031fb30-1226-4f93-aca6-435fd2025216",
+    "status": "seeded",
+    "existed": false,
+    "title": "梁神模式介绍",
+    "blank": false,
+    "lastPromptAt": 1790381752554,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790381627229,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 14
+  },
+  {
+    "id": "session-38d95255-56ec-4af8-94f6-67f12fe2001e",
+    "status": "seeded",
+    "existed": false,
+    "title": "任务背景： 我在 Fedora Linux (x86",
+    "blank": false,
+    "lastPromptAt": 1790430335357,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790422729499,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-3e0c34ae-b851-42a2-8754-7351a13b3a11",
+    "status": "seeded",
+    "existed": false,
+    "title": "AI助手角色扮演规则设定 (1)",
+    "blank": false,
+    "lastPromptAt": 1787568718648,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787554058121,
+      "cwd": "/home/lancetfish",
+      "isSeeded": true,
+      "inheritedEventCount": 58
+    },
+    "seq": 59
+  },
+  {
+    "id": "session-3fd14c09-d7c1-4d55-a254-a91f0a0e567b",
+    "status": "seeded",
+    "existed": false,
+    "title": "冰箱牛奶过期时间查询",
+    "blank": false,
+    "lastPromptAt": 1787724126889,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787724106742,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-466ec173-f20e-459b-9670-ad99a6bd9a45",
+    "status": "seeded",
+    "existed": false,
+    "title": "freellmapi里有1.8b token能用多久",
+    "blank": false,
+    "lastPromptAt": 1787807047000,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787728812482,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-46ccaab7-28cf-4f2d-979b-1c64b3f79c30",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来看看我的电脑还有哪些方",
+    "blank": false,
+    "lastPromptAt": 1790946041790,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790941701859,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 18
+  },
+  {
+    "id": "session-47e854cc-f4b6-4f8f-97a3-b8270456aa36",
+    "status": "seeded",
+    "existed": false,
+    "title": "越狱iOS设备包管理器推荐",
+    "blank": false,
+    "lastPromptAt": 1787582735923,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787581479610,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-498d9ffb-d244-4cce-b991-90d709719e86",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来看一下claude和opencode有没",
+    "blank": false,
+    "lastPromptAt": 1791010932172,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790946157449,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-4d494416-7949-4a78-bd33-afb994bf072e",
+    "status": "seeded",
+    "existed": false,
+    "title": "我现在不再我的电脑旁边 你来",
+    "blank": false,
+    "lastPromptAt": 1787834932189,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787834784939,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-5621a09c-002e-4976-a443-d4648f904d0a",
+    "status": "seeded",
+    "existed": false,
+    "title": "5mb/s要多长时间才能上传完11.21",
+    "blank": false,
+    "lastPromptAt": 1789819337060,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789819336937,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-5730f07b-5235-413f-af99-07bf1cc49230",
+    "status": "seeded",
+    "existed": false,
+    "title": "介绍一下dsh的梁神模式",
+    "blank": false,
+    "lastPromptAt": 1787984937494,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787982990446,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-596df06a-243a-42cd-a31b-85395ae7da7a",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来帮我找一些好的skills安装",
+    "blank": false,
+    "lastPromptAt": 1790827755011,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790826583587,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-5e89c8f3-c774-4885-b24d-90908ba67b44",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787815302300,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787814064422,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-5eba01ed-ff8c-41a4-b345-da0f620ee81e",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787816189288,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787816027908,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-60c963d1-368f-403b-89b7-473df5236127",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787813648399,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787813643760,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-60d1014a-4bb4-42d7-bd17-6b6d5040bdfe",
+    "status": "seeded",
+    "existed": false,
+    "title": "证明诚信不是一种低效的品质",
+    "blank": false,
+    "lastPromptAt": 1790929539560,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790837132942,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "session-62359097-72bd-4335-95d7-0f6c5b99e4c2",
+    "status": "seeded",
+    "existed": false,
+    "title": "浏览器上网能力咨询",
+    "blank": false,
+    "lastPromptAt": 1787578419370,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787577997820,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 16
+  },
+  {
+    "id": "session-62fe0c29-56a8-4cb8-b3d9-53a8682bbb60",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": false,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790338866572,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-6681a115-87ea-4e41-9eea-366562dea185",
+    "status": "seeded",
+    "existed": false,
+    "title": "修复 node-pty 终端依赖加载失败问题",
+    "blank": false,
+    "lastPromptAt": 1787489500293,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787489150246,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-70f71073-571a-4484-bf19-8e0e9e321791",
+    "status": "seeded",
+    "existed": false,
+    "title": "ADB连接设备显示离线问题",
+    "blank": false,
+    "lastPromptAt": 1787580631815,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787579740546,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-720da1db-61ce-4b34-803f-b34a9044b476",
+    "status": "seeded",
+    "existed": false,
+    "title": "codex和dsh谁更强（同一个模型",
+    "blank": false,
+    "lastPromptAt": 1788150633944,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788098395260,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-778b8a29-67c1-41cb-a6f8-72fa2caeaece",
+    "status": "seeded",
+    "existed": false,
+    "title": "请调用 mcp__browser__browser_status",
+    "blank": false,
+    "lastPromptAt": 1787818587895,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787818174373,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-78587889-b604-4b4e-a3bd-f377e722f2f6",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787813347505,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787813344116,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-81db86ca-300d-4af1-a883-b9f55bbc6f0a",
+    "status": "seeded",
+    "existed": false,
+    "title": "A mod crashed on startup!",
+    "blank": false,
+    "lastPromptAt": 1787823951700,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787823822203,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-893d5a64-1802-40ba-ad23-65b4257cf9f0",
+    "status": "seeded",
+    "existed": false,
+    "title": "Running dsh web command with host configuration error",
+    "blank": false,
+    "lastPromptAt": 1787548616698,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787546531500,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 16
+  },
+  {
+    "id": "session-8a39aea6-1a41-401e-92f9-75bc1e9d115d",
+    "status": "seeded",
+    "existed": false,
+    "title": "介绍一下ptc模式",
+    "blank": false,
+    "lastPromptAt": 1790826445757,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790473428222,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 20
+  },
+  {
+    "id": "session-8c69deb3-bf4f-4507-805f-cc034e646b86",
+    "status": "seeded",
+    "existed": false,
+    "title": "介绍一下梁神模式",
+    "blank": false,
+    "lastPromptAt": 1790381958081,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790381874118,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-8d2cee4c-8034-49bf-a7ca-014366af293e",
+    "status": "seeded",
+    "existed": false,
+    "title": "优化开机启动速度",
+    "blank": false,
+    "lastPromptAt": 1787718283299,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787716945812,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 22
+  },
+  {
+    "id": "session-8da00681-0564-4a3f-ac1e-579358b4d305",
+    "status": "seeded",
+    "existed": false,
+    "title": "Adding UI plugin with pnpm issues",
+    "blank": false,
+    "lastPromptAt": 1787487975350,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787487200292,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-99d965e5-bd9e-47cc-81d3-4e662688a111",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787813925656,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787813923721,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-9d231a50-f2e2-400b-8c7d-99e3bb0c147d",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787815998213,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787815983669,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-9e7aed35-29af-43a5-9c61-44e2c508083f",
+    "status": "seeded",
+    "existed": false,
+    "title": "~  ffmpeg -f v4l2",
+    "blank": false,
+    "lastPromptAt": 1788068418663,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788055635462,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-a508e022-8224-420f-bf78-2a2a32b46685",
+    "status": "seeded",
+    "existed": false,
+    "title": "为什么电脑不能直接使用pnpm命令",
+    "blank": false,
+    "lastPromptAt": 1787566603897,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787566582663,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-bd53ebf1-ef2a-4d87-9258-f805a60c3cd6",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787813331701,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787806092068,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-c2330881-56f5-4753-a40f-40eea6bd30d9",
+    "status": "seeded",
+    "existed": false,
+    "title": "确认Web搜索工具数量",
+    "blank": false,
+    "lastPromptAt": 1790382225466,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790382016917,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 19
+  },
+  {
+    "id": "session-caa91484-7c40-4ed8-8ab4-2cfbf5bc56ee",
+    "status": "seeded",
+    "existed": false,
+    "title": "📱 手机访问 手机扫码打开的",
+    "blank": false,
+    "lastPromptAt": 1787493243137,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787489632466,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-cd143bb4-5f8e-4494-8f8b-83924ed7ee1f",
+    "status": "seeded",
+    "existed": false,
+    "title": "最近新闻搜索结果",
+    "blank": false,
+    "lastPromptAt": 1787488882875,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787488654715,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-cf4328ad-bdbb-47cf-b1b0-dcc7d34dbb10",
+    "status": "seeded",
+    "existed": false,
+    "title": "https://github.com/parth-sarthi-code/qui",
+    "blank": false,
+    "lastPromptAt": 1789264963038,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150656682,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-d24b967b-8ccd-4c4e-85e7-17edcf15a40f",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来测试一下我链接着的手机",
+    "blank": false,
+    "lastPromptAt": 1790412016257,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790411995212,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-d3fef467-0703-449d-b8f8-f2521009bed3",
+    "status": "seeded",
+    "existed": false,
+    "title": "0.8b的大模型可以干什么",
+    "blank": false,
+    "lastPromptAt": 1787999520191,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787989836071,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-d4d5d266-7444-4f2c-a69e-f563c9ab5cc6",
+    "status": "seeded",
+    "existed": false,
+    "title": "Check current environment",
+    "blank": false,
+    "lastPromptAt": 1787486484752,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787486463185,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 29
+  },
+  {
+    "id": "session-d76cc45c-3fb6-4553-82b9-a78c6d386313",
+    "status": "seeded",
+    "existed": false,
+    "title": "/agent-teams 总结一下最近的科技",
+    "blank": false,
+    "lastPromptAt": 1787981815889,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787981705524,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-d7cfe810-f57b-4f2d-bddb-6408f1b30bf2",
+    "status": "seeded",
+    "existed": false,
+    "title": "查看最近新闻",
+    "blank": false,
+    "lastPromptAt": 1790402326771,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790386276666,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 21
+  },
+  {
+    "id": "session-e40f4eab-1b94-4e97-9551-5c60eeea9448",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791028905684,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-e50da02b-81f7-4817-a026-98c492a0978f",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来帮我修改niri配置 让笔记",
+    "blank": false,
+    "lastPromptAt": 1790836696113,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790834909103,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-e9b9e4d4-7192-44a8-86d5-e7c1ff67668e",
+    "status": "seeded",
+    "existed": false,
+    "title": "dsh远程访问配置问题",
+    "blank": false,
+    "lastPromptAt": 1787549940132,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787549599331,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 19
+  },
+  {
+    "id": "session-ea26a164-eb06-4a93-8ad4-414e2ae9b547",
+    "status": "seeded",
+    "existed": false,
+    "title": "帮我打开ssh服务 我的root密码",
+    "blank": false,
+    "lastPromptAt": 1787834069545,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787833353901,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-ee5e6c68-52cf-40fd-9e2b-0827f17e50a4",
+    "status": "seeded",
+    "existed": false,
+    "title": "AI浏览器功能能力 queries",
+    "blank": false,
+    "lastPromptAt": 1787744607946,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787724309296,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-eff7efd1-7a60-4720-99c8-bd6fca6e465e",
+    "status": "seeded",
+    "existed": false,
+    "title": "Dsh连接telegram指南",
+    "blank": false,
+    "lastPromptAt": 1787550175180,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787550160880,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 17
+  },
+  {
+    "id": "session-f386b83e-1b86-4ad9-9e32-d0da9d9f796e",
+    "status": "seeded",
+    "existed": false,
+    "title": "我有一个用npm运行的项目 怎么",
+    "blank": false,
+    "lastPromptAt": 1788055152795,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787999392107,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-f6ca3a8d-aca1-4b2e-8df4-960d65113d35",
+    "status": "seeded",
+    "existed": false,
+    "title": "介绍一下梁神模式",
+    "blank": false,
+    "lastPromptAt": 1790381850721,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790381847789,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-fe6b73ce-0132-4041-b461-de6e44464d65",
+    "status": "seeded",
+    "existed": false,
+    "title": "查询当前时间运行命令",
+    "blank": false,
+    "lastPromptAt": 1790382935796,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790382255089,
+      "cwd": "/home/lancetfish",
+      "isSeeded": false
+    },
+    "seq": 72
+  },
+  {
+    "id": "session-00c12c3f-680c-4d6d-8b65-85f18aecf75f",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1790388085306,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790388073960,
+      "cwd": "/home/lancetfish/.codeartsdoer",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-0728f9e0-1747-47cd-8f0f-6b0ad266f6de",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790401093934,
+      "cwd": "/home/lancetfish/.codeartsdoer",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-107cf1f3-9342-42c0-90a5-b2d26146fbc6",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1790388667736,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790388513533,
+      "cwd": "/home/lancetfish/.codeartsdoer",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-c29c86df-4541-405f-83ff-e5aea454c9f9",
+    "status": "seeded",
+    "existed": false,
+    "title": "把 CodeArt 客户端包装成一个对",
+    "blank": false,
+    "lastPromptAt": 1790407305982,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790386292515,
+      "cwd": "/home/lancetfish/.codeartsdoer",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-148daa4b-2fc2-4f49-b62c-c6b64e889618",
+    "status": "seeded",
+    "existed": false,
+    "title": "codex和dsh谁更强（）同一个模",
+    "blank": false,
+    "lastPromptAt": 1788150367352,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150112806,
+      "cwd": "/home/lancetfish/.codex",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-e5d58c1f-fa18-4585-8259-337f58711825",
+    "status": "seeded",
+    "existed": false,
+    "title": "将 FreeLLMAPI 接入 Codex",
+    "blank": false,
+    "lastPromptAt": 1788146409600,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788144020121,
+      "cwd": "/home/lancetfish/.codex",
+      "isSeeded": false
+    },
+    "seq": 16
+  },
+  {
+    "id": "session-f4bcaca7-7ace-41a5-98c6-fb34f55d920b",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好 coding assistant session",
+    "blank": false,
+    "lastPromptAt": 1788149441971,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788149429747,
+      "cwd": "/home/lancetfish/.codex",
+      "isSeeded": false
+    },
+    "seq": 19
+  },
+  {
+    "id": "session-fefe5120-88c7-4329-82ef-3b2862ac5cb1",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150425722,
+      "cwd": "/home/lancetfish/.codex",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-004c83ff-0af2-4062-bd50-66361f780aab",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787805320288,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-04499a60-5001-4a59-b4f7-102cd1bd1989",
+    "status": "seeded",
+    "existed": false,
+    "title": "网站打包为安卓软件",
+    "blank": false,
+    "lastPromptAt": 1787636639064,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787582959475,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 29
+  },
+  {
+    "id": "session-31e6ad22-6608-4821-b55e-3e71781984e3",
+    "status": "seeded",
+    "existed": false,
+    "title": "AI assistant helping with web session startup issues",
+    "blank": false,
+    "lastPromptAt": 1787547179246,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787547139900,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-3de594ea-3c60-4857-90a7-b934a9f8fdd6",
+    "status": "seeded",
+    "existed": false,
+    "title": "**当前进度与问题分析** 经过",
+    "blank": false,
+    "lastPromptAt": 1787546546112,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787546542306,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-4044f8d6-ffed-4236-b916-1d9431366ccc",
+    "status": "seeded",
+    "existed": false,
+    "title": "帮我关机",
+    "blank": false,
+    "lastPromptAt": 1787834699861,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787833021122,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-74ee291a-008b-4f4d-97ba-3310a2fdb203",
+    "status": "seeded",
+    "existed": false,
+    "title": "Side: 你看看为什么我的dsh非常模糊",
+    "blank": false,
+    "lastPromptAt": 1787881216856,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787881201815,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": true,
+      "inheritedEventCount": 1063
+    },
+    "seq": 1070
+  },
+  {
+    "id": "session-79bdd655-b3c1-4d9e-9199-ba3cdff116db",
+    "status": "seeded",
+    "existed": false,
+    "title": "Openbox登录界面启动问题",
+    "blank": false,
+    "lastPromptAt": 1787748759250,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787668713712,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 16
+  },
+  {
+    "id": "session-8ff36e52-7c20-4d5f-88b8-f91a54262fe5",
+    "status": "seeded",
+    "existed": false,
+    "title": "帮我找一个安卓软件 可以让网",
+    "blank": false,
+    "lastPromptAt": 1787743736378,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787638018258,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-a399a5ed-4fac-411d-ba8f-2c1e79995ec3",
+    "status": "seeded",
+    "existed": false,
+    "title": "显卡能跑AI吗",
+    "blank": false,
+    "lastPromptAt": 1787651629931,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787644479488,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-d2b3d737-4318-4cbe-ae56-b792810ca7c8",
+    "status": "seeded",
+    "existed": false,
+    "title": "帮我关机",
+    "blank": false,
+    "lastPromptAt": 1787584456759,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787584337519,
+      "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+      "isSeeded": false
+    },
+    "seq": 18
+  },
+  {
+    "id": "session-1204a8b0-1f39-456e-9575-e4a9500d2aff",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791020725914,
+      "cwd": "/home/lancetfish/Documents",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-353cbef0-c1e4-449e-acac-d68330cf5182",
+    "status": "seeded",
+    "existed": false,
+    "title": "驳论文写法及引用资料建议",
+    "blank": false,
+    "lastPromptAt": 1790422976239,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790422789113,
+      "cwd": "/home/lancetfish/Documents",
+      "isSeeded": false
+    },
+    "seq": 65
+  },
+  {
+    "id": "session-6d9a0e88-d6ab-48d0-b798-bc6d42baa6a3",
+    "status": "seeded",
+    "existed": false,
+    "title": "继续执行文档目录操作任务",
+    "blank": false,
+    "lastPromptAt": 1791017149198,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790423936949,
+      "cwd": "/home/lancetfish/Documents",
+      "isSeeded": false
+    },
+    "seq": 34
+  },
+  {
+    "id": "session-fea0aeb9-0673-471f-ba4c-41c80ccd601d",
+    "status": "seeded",
+    "existed": false,
+    "title": "/agent-teams 写一篇议论文来论证",
+    "blank": false,
+    "lastPromptAt": 1790424930357,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790423889805,
+      "cwd": "/home/lancetfish/Documents",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-46fc65ba-fa78-4da4-9d9d-438403a31f2f",
+    "status": "skipped-existing",
+    "existed": true,
+    "title": null
+  },
+  {
+    "id": "session-9d4e8f5c-5cf3-4075-ba40-6ecd509d407e",
+    "status": "skipped-existing",
+    "existed": true,
+    "title": null
+  },
+  {
+    "id": "session-bbf79236-4721-46a9-b249-827945fd76de",
+    "status": "skipped-existing",
+    "existed": true,
+    "title": null
+  },
+  {
+    "id": "session-fd15b999-1976-4c00-abf5-da22bc42f852",
+    "status": "skipped-existing",
+    "existed": true,
+    "title": null
+  },
+  {
+    "id": "session-d20886b9-af46-41c8-825b-7bb940ab061b",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来看看最近的报错",
+    "blank": false,
+    "lastPromptAt": 1787990078193,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787989848198,
+      "cwd": "/home/lancetfish/appimage/HMCL",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-dab3caa2-003d-464d-b604-8574b3f116a2",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787998999128,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787998949173,
+      "cwd": "/home/lancetfish/appimage/HMCL",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-094c141b-78fe-4821-ad9f-61c098b473e6",
+    "status": "seeded",
+    "existed": false,
+    "title": "我已经clone下来了 /home/lancetfish",
+    "blank": false,
+    "lastPromptAt": 1790940636194,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790902039713,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 101
+  },
+  {
+    "id": "session-0c3945ef-7884-4eed-811c-1e807e07b1cf",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1790994324118,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790994274937,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-214458d1-a75c-4acc-b673-bde6f4d48e65",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来使用html来写一个绝对流畅",
+    "blank": false,
+    "lastPromptAt": 1790996271017,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790940872725,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-329931a3-45f0-4749-a123-7cc59743fd31",
+    "status": "seeded",
+    "existed": false,
+    "title": "你来使用html来写一个绝对流畅 (1)",
+    "blank": false,
+    "lastPromptAt": 1791015625371,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790996365105,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": true,
+      "inheritedEventCount": 926
+    },
+    "seq": 927
+  },
+  {
+    "id": "session-544f0507-95bf-4b3c-aef4-e7c9d0d918c8",
+    "status": "seeded",
+    "existed": false,
+    "title": "Set up phone-harness for me.",
+    "blank": false,
+    "lastPromptAt": 1791005717227,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790994395005,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-5ced23e5-cbb7-4e47-8688-5a801bf55c4d",
+    "status": "seeded",
+    "existed": false,
+    "title": "代码错误原因排查",
+    "blank": false,
+    "lastPromptAt": 1791016652808,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791006246300,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 18
+  },
+  {
+    "id": "session-70dc0014-4be4-4e3c-921f-a2cb9a304460",
+    "status": "seeded",
+    "existed": false,
+    "title": "我的手机打开了微信朋友圈 我",
+    "blank": false,
+    "lastPromptAt": 1791006210105,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791006136191,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "session-77072689-862d-4c94-b043-5d485a263a6f",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791033165808,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-9f354227-3a57-422c-aeff-d15d0b188ff6",
+    "status": "seeded",
+    "existed": false,
+    "title": "/goal 你是资深前端工程师。请",
+    "blank": false,
+    "lastPromptAt": 1790899886760,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790898661981,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-a32881d0-1bce-4cf3-a07d-2cf3b415fc26",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1790940702018,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790940497748,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-ac13aa83-5ec4-418a-99c6-118527f74f56",
+    "status": "seeded",
+    "existed": false,
+    "title": "使用任何你喜欢的语言来写一",
+    "blank": false,
+    "lastPromptAt": 1791029230296,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791028839127,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-be0cb7a1-642b-4b1a-9d69-dd4461ddc2ab",
+    "status": "seeded",
+    "existed": false,
+    "title": "不要使用tmp目录",
+    "blank": false,
+    "lastPromptAt": 1791028794999,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791016789100,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 223
+  },
+  {
+    "id": "session-d87b1548-3d02-46fe-b297-6cad53f82971",
+    "status": "seeded",
+    "existed": false,
+    "title": "你能看到吗 ![图片](/describe-imag",
+    "blank": false,
+    "lastPromptAt": 1791005261325,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791005240475,
+      "cwd": "/home/lancetfish/code",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "0963c757-7a5f-4b90-bf05-4890b4df5013",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788618994528,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788618994236,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "0eec9084-d87a-4681-aa96-9d49205206ff",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788154849375,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788152339936,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "1204a4dc-08b3-4850-acaf-b0231441b183",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788608388019,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788608387917,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "1ff794da-2bad-4c58-b744-029411128143",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788608388080,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788608387895,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "22dc7fd6-910a-4a29-a685-b303bfdd4346",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788601313008,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788601312763,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "39d271a9-8a6b-4e9e-ab60-e2d158ddcd26",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788152340076,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788152339893,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "6c1f4fc8-e51c-41bc-9dbf-9694e0662775",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788608388045,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788608387932,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "77eeaba6-e1e3-40be-a0a9-c72a7822c925",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788601312988,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788601312788,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "8aa82cd2-7720-4954-b5ad-120a42374e8b",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1789213059534,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789213059456,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "99a2ec61-e0ec-4bdf-b354-63241592c61a",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788601313020,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788601312803,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "ab7f6c0f-e910-4ed3-8c73-c69e65c357b7",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1789213956507,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789213956371,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "b21cb86d-ae0c-418b-b09b-9781bfe8ff17",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788152368170,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788152368090,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "bc1573ab-7313-4c4e-8291-b481efe0b9b8",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788618994450,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788618994310,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "bc3c3a52-15f3-47dc-aaca-1635caf9dc5b",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788152340061,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788152339923,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "c3904bb8-b619-4df4-ab37-7d4317530e52",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788618994514,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788618994299,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "cbba2deb-ce35-48a5-ba78-56b771dca3f1",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1789216319648,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789216319511,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "e42e4469-26dc-4415-8550-f9a9e482ba3c",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788652351139,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788618994269,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "ee45b364-7650-4123-997e-6632c0bd7335",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788152340048,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788152339912,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "f15086b6-58ad-4668-a8d1-297843086bc4",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788618994485,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788618994288,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "fc52d0c3-e3f8-417c-8ba3-a9e42e147519",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788606903433,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788601312816,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-8c07b8b7-42a6-430b-97a2-c12f71caef1f",
+    "status": "seeded",
+    "existed": false,
+    "title": "你是一个精通 Linux 和 Android GSI",
+    "blank": false,
+    "lastPromptAt": 1789803068576,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789799827657,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 9
+  },
+  {
+    "id": "session-9be76e97-57fb-4585-9906-10ec9a493762",
+    "status": "seeded",
+    "existed": false,
+    "title": "把怎么把包刷入手机的system分",
+    "blank": false,
+    "lastPromptAt": 1789799503118,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789264648558,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-a73453aa-e568-43fb-a6e0-c8ca60a167a7",
+    "status": "seeded",
+    "existed": false,
+    "title": "开发蓝牙WiFi快捷键工具",
+    "blank": false,
+    "lastPromptAt": 1789267335147,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788151987743,
+      "cwd": "/home/lancetfish/code/NiriMdSetting",
+      "isSeeded": false
+    },
+    "seq": 18
+  },
+  {
+    "id": "session-45417503-b1ce-45f4-85db-6558435a7320",
+    "status": "seeded",
+    "existed": false,
+    "title": "帮我安装这个包 要安装到.local",
+    "blank": false,
+    "lastPromptAt": 1791076698218,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791076668200,
+      "cwd": "/home/lancetfish/code/aiworkspace",
+      "isSeeded": false
+    },
+    "seq": 20
+  },
+  {
+    "id": "0c6f31ae-db68-4170-b58e-74ba7dac2563",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1791039753695,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791039753377,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "2179d8ad-daee-4999-af1a-060271f7dcd3",
+    "status": "seeded",
+    "existed": false,
+    "title": "你在一个 git 仓库里工作：`/hom",
+    "blank": false,
+    "lastPromptAt": 1791035562889,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791035559106,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "292b7950-2efa-447e-a4d7-dc25ec2bcc60",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1791039753739,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791039753416,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "8dd0aa1e-b70e-4d0f-910b-bc960192702c",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1791039753760,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791039753473,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "98210398-7b3e-47f5-8a73-6892bf5b6306",
+    "status": "seeded",
+    "existed": false,
+    "title": "你的任务：为一个安全研究项",
+    "blank": false,
+    "lastPromptAt": 1791037198564,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791037198454,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "a0c903ba-ccd0-4954-984e-560a5a5fe333",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1791039753723,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791039753444,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "a812a13e-9d2d-46eb-85b2-eaf8eac2dd8c",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1791039753816,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791039753503,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-16d9c87a-2537-4c0c-a920-c1615c6f7aea",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": false,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791033270372,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-2b748cd2-80b7-4619-ac0b-2a3c3a8d9de9",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791076279057,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-2ba88f74-a001-40f0-b570-eeebd3f44ea4",
+    "status": "seeded",
+    "existed": false,
+    "title": "git@github.com:YuKongA/ghostlock-app.git",
+    "blank": false,
+    "lastPromptAt": 1791074793620,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1791033322640,
+      "cwd": "/home/lancetfish/code/androot",
+      "isSeeded": false
+    },
+    "seq": 15
+  },
+  {
+    "id": "session-1d8f928f-cb3a-469f-b17c-b108eae43b49",
+    "status": "seeded",
+    "existed": false,
+    "title": "/gpal 继续",
+    "blank": false,
+    "lastPromptAt": 1790940941601,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790902167042,
+      "cwd": "/home/lancetfish/code/cla",
+      "isSeeded": false
+    },
+    "seq": 266
+  },
+  {
+    "id": "session-dea4d703-9102-4bff-ac94-41af1753c3ae",
+    "status": "seeded",
+    "existed": false,
+    "title": "你是谁",
+    "blank": false,
+    "lastPromptAt": 1790941214992,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790929436171,
+      "cwd": "/home/lancetfish/code/cla",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-dea8479d-4279-4989-b7a3-e49c16af8464",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790941692538,
+      "cwd": "/home/lancetfish/code/cla",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-e4ad8853-b1ec-414e-934f-4d27bbc5c93c",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": false,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790902068274,
+      "cwd": "/home/lancetfish/code/cla",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "645d7202-942f-4fcd-88bc-35bf1a61a1da",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788150815441,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150815343,
+      "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "b948c52d-943a-451f-876a-0826f34f9c43",
+    "status": "seeded",
+    "existed": false,
+    "title": "You have joined the team",
+    "blank": false,
+    "lastPromptAt": 1788150815463,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150815372,
+      "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-540c743c-4f0e-4851-b634-eff051c15ff2",
+    "status": "seeded",
+    "existed": false,
+    "title": "/agent-teams 你来检查一下这个安",
+    "blank": false,
+    "lastPromptAt": 1788151803571,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788150676413,
+      "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+      "isSeeded": false
+    },
+    "seq": 13
+  },
+  {
+    "id": "session-767a2ccc-4638-4558-b869-5e224c6b5039",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1788151922341,
+      "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-9a1df8b3-b13c-4356-8422-dd92341af782",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787905583371,
+      "cwd": "/home/lancetfish/code/gitclone/MCD-PE",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-e654b74f-5a57-4b3e-96b2-d28066faadea",
+    "status": "seeded",
+    "existed": false,
+    "title": "你先来看看这个项目",
+    "blank": false,
+    "lastPromptAt": 1787901650616,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787888400949,
+      "cwd": "/home/lancetfish/code/gitclone/MCD-PE",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-c6eff294-32cb-4ac3-b3ef-3baa317d2906",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787806129815,
+      "cwd": "/home/lancetfish/code/gitclone/freellmapi",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-b69ccd92-dee5-4d24-b702-40337efc54aa",
+    "status": "seeded",
+    "existed": false,
+    "title": "给这个项目增加中文选项 记得",
+    "blank": false,
+    "lastPromptAt": 1790845057393,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790837161391,
+      "cwd": "/home/lancetfish/code/gitclone/nirimod",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-d7528204-4e92-48b0-bd88-322e79dad824",
+    "status": "seeded",
+    "existed": false,
+    "title": "你是我的 Linux 代理助手。环境",
+    "blank": false,
+    "lastPromptAt": 1790482978769,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790473448391,
+      "cwd": "/home/lancetfish/code/web",
+      "isSeeded": false
+    },
+    "seq": 11
+  },
+  {
+    "id": "session-0f61af0b-ac7e-43db-91b1-099df1811adb",
+    "status": "seeded",
+    "existed": false,
+    "title": "纯聊天模式助手",
+    "blank": false,
+    "lastPromptAt": 1787551647481,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787551407726,
+      "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+      "isSeeded": false
+    },
+    "seq": 22
+  },
+  {
+    "id": "session-2eb17ddd-e35b-4034-8f2a-828826abe308",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787553802757,
+      "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-d4e2d210-1d29-4a3b-852d-1232ee1a3af8",
+    "status": "seeded",
+    "existed": false,
+    "title": "微信好友助手回复指南",
+    "blank": false,
+    "lastPromptAt": 1787578741823,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787578741703,
+      "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+      "isSeeded": false
+    },
+    "seq": 17
+  },
+  {
+    "id": "session-f8dbc127-1e20-4587-a56b-2242b7fa99f8",
+    "status": "seeded",
+    "existed": false,
+    "title": "你好",
+    "blank": false,
+    "lastPromptAt": 1787551372570,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787550652278,
+      "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+      "isSeeded": false
+    },
+    "seq": 12
+  },
+  {
+    "id": "session-effafaa0-f179-4489-ab08-e79731c60160",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789793236308,
+      "cwd": "/home/lancetfish/quick-settings-master",
+      "isSeeded": false
+    },
+    "seq": null
+  },
+  {
+    "id": "session-fde7517a-7533-40b9-a72d-7cf8f526d8da",
+    "status": "seeded",
+    "existed": false,
+    "title": "请直接修改当前项目 `~/quick-set",
+    "blank": false,
+    "lastPromptAt": 1789266857137,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1789265943692,
+      "cwd": "/home/lancetfish/quick-settings-master",
+      "isSeeded": false
+    },
+    "seq": 10
+  },
+  {
+    "id": "session-f60ee338-f7df-4184-a89e-468034615c24",
+    "status": "seeded",
+    "existed": false,
+    "title": null,
+    "blank": true,
+    "lastPromptAt": null,
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1787999413125,
+      "cwd": "/home/lancetfish/qwen3.5-gguf",
+      "isSeeded": false
+    },
+    "seq": null
+  }
+]

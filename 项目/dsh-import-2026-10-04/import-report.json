@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "1752b6d2-10f8-4253-8835-bc6596c5b3c1",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787548041357,
+    "origin": "subagent",
+    "rows": 54,
+    "events": 28,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/1752b6d2-10f8-4253-8835-bc6596c5b3c1/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "5fed9d75-d4d9-455e-9ec0-4973f12fed05",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787547986730,
+    "origin": "subagent",
+    "rows": 52,
+    "events": 28,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/5fed9d75-d4d9-455e-9ec0-4973f12fed05/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "74d4bc1b-8d76-4631-9500-d65798216790",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1791007047638,
+    "origin": "subagent",
+    "rows": 563,
+    "events": 175,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/74d4bc1b-8d76-4631-9500-d65798216790/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "911b79bc-65f5-438d-b5a0-10829097fd16",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787981846356,
+    "origin": "subagent",
+    "rows": 105,
+    "events": 53,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/911b79bc-65f5-438d-b5a0-10829097fd16/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "981c0fc8-0e73-4537-b9d3-4a26a3a205e8",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787548043390,
+    "origin": "subagent",
+    "rows": 197,
+    "events": 81,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/981c0fc8-0e73-4537-b9d3-4a26a3a205e8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "9bab75fe-9867-4875-9b34-af1aac8d1821",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1791007047652,
+    "origin": "subagent",
+    "rows": 638,
+    "events": 212,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/9bab75fe-9867-4875-9b34-af1aac8d1821/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "cf1cc4d9-5f50-409b-9dd2-aab67e62cf8f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787981846336,
+    "origin": "subagent",
+    "rows": 398,
+    "events": 167,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/cf1cc4d9-5f50-409b-9dd2-aab67e62cf8f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "d62dfd44-2bea-4a5c-ae99-bc05abeececf",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1791007047647,
+    "origin": "subagent",
+    "rows": 539,
+    "events": 135,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/d62dfd44-2bea-4a5c-ae99-bc05abeececf/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "d77ea687-e787-4fff-b85f-01602e6507b3",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787547970259,
+    "origin": "subagent",
+    "rows": 86,
+    "events": 42,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/d77ea687-e787-4fff-b85f-01602e6507b3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "f037ee0f-30d7-4583-a94e-4616198d47a2",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787548128569,
+    "origin": "subagent",
+    "rows": 64,
+    "events": 33,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/f037ee0f-30d7-4583-a94e-4616198d47a2/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-00a7fde9-b82b-4ca9-9067-5c61f697bde8",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787488865320,
+    "origin": "root",
+    "rows": 196,
+    "events": 69,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-00a7fde9-b82b-4ca9-9067-5c61f697bde8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-011c64af-4967-4f32-a9c7-437b0aae3a05",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787816932905,
+    "origin": "root",
+    "rows": 1598,
+    "events": 547,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-011c64af-4967-4f32-a9c7-437b0aae3a05/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-03d595cc-1859-48ba-852c-c7250647fff0",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787553671568,
+    "origin": "root",
+    "rows": 789,
+    "events": 335,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-03d595cc-1859-48ba-852c-c7250647fff0/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-06982f87-f58e-4300-92be-240e1b5f94a4",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787823908478,
+    "origin": "root",
+    "rows": 9717,
+    "events": 2892,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-06982f87-f58e-4300-92be-240e1b5f94a4/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-09568439-d82f-4834-96c3-6ec1fa1a554b",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787818929846,
+    "origin": "root",
+    "rows": 40,
+    "events": 20,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-09568439-d82f-4834-96c3-6ec1fa1a554b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-14c6debd-4db0-4907-bebd-f404f333442f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787490688760,
+    "origin": "root",
+    "rows": 4392,
+    "events": 1606,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-14c6debd-4db0-4907-bebd-f404f333442f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-22396091-d1de-453d-8cf2-a8d92dfca6a8",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787486640701,
+    "origin": "root",
+    "rows": 726,
+    "events": 213,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-22396091-d1de-453d-8cf2-a8d92dfca6a8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-3031fb30-1226-4f93-aca6-435fd2025216",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790381627229,
+    "origin": "root",
+    "rows": 52,
+    "events": 18,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-3031fb30-1226-4f93-aca6-435fd2025216/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-38d95255-56ec-4af8-94f6-67f12fe2001e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790422729499,
+    "origin": "root",
+    "rows": 1588,
+    "events": 627,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-38d95255-56ec-4af8-94f6-67f12fe2001e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-3e0c34ae-b851-42a2-8754-7351a13b3a11",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787554058121,
+    "origin": "root",
+    "rows": 211,
+    "events": 104,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-3e0c34ae-b851-42a2-8754-7351a13b3a11/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-3fd14c09-d7c1-4d55-a254-a91f0a0e567b",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787724106742,
+    "origin": "root",
+    "rows": 85,
+    "events": 30,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-3fd14c09-d7c1-4d55-a254-a91f0a0e567b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-466ec173-f20e-459b-9670-ad99a6bd9a45",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787728812482,
+    "origin": "root",
+    "rows": 1415,
+    "events": 456,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-466ec173-f20e-459b-9670-ad99a6bd9a45/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-46ccaab7-28cf-4f2d-979b-1c64b3f79c30",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790941701859,
+    "origin": "root",
+    "rows": 1903,
+    "events": 355,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-46ccaab7-28cf-4f2d-979b-1c64b3f79c30/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-47e854cc-f4b6-4f8f-97a3-b8270456aa36",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787581479610,
+    "origin": "root",
+    "rows": 2033,
+    "events": 200,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-47e854cc-f4b6-4f8f-97a3-b8270456aa36/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-498d9ffb-d244-4cce-b991-90d709719e86",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790946157449,
+    "origin": "root",
+    "rows": 2301,
+    "events": 497,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-498d9ffb-d244-4cce-b991-90d709719e86/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-4d494416-7949-4a78-bd33-afb994bf072e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787834784939,
+    "origin": "root",
+    "rows": 142,
+    "events": 58,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-4d494416-7949-4a78-bd33-afb994bf072e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-5621a09c-002e-4976-a443-d4648f904d0a",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1789819336937,
+    "origin": "root",
+    "rows": 50,
+    "events": 18,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-5621a09c-002e-4976-a443-d4648f904d0a/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-5730f07b-5235-413f-af99-07bf1cc49230",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787982990446,
+    "origin": "root",
+    "rows": 677,
+    "events": 244,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-5730f07b-5235-413f-af99-07bf1cc49230/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-596df06a-243a-42cd-a31b-85395ae7da7a",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790826583587,
+    "origin": "root",
+    "rows": 573,
+    "events": 242,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-596df06a-243a-42cd-a31b-85395ae7da7a/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-5e89c8f3-c774-4885-b24d-90908ba67b44",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787814064422,
+    "origin": "root",
+    "rows": 1309,
+    "events": 141,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-5e89c8f3-c774-4885-b24d-90908ba67b44/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-5eba01ed-ff8c-41a4-b345-da0f620ee81e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787816027908,
+    "origin": "root",
+    "rows": 102,
+    "events": 49,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-5eba01ed-ff8c-41a4-b345-da0f620ee81e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-60c963d1-368f-403b-89b7-473df5236127",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787813643760,
+    "origin": "root",
+    "rows": 16,
+    "events": 18,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-60c963d1-368f-403b-89b7-473df5236127/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-60d1014a-4bb4-42d7-bd17-6b6d5040bdfe",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790837132942,
+    "origin": "root",
+    "rows": 128,
+    "events": 28,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-60d1014a-4bb4-42d7-bd17-6b6d5040bdfe/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-62359097-72bd-4335-95d7-0f6c5b99e4c2",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787577997820,
+    "origin": "root",
+    "rows": 412,
+    "events": 143,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-62359097-72bd-4335-95d7-0f6c5b99e4c2/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-62fe0c29-56a8-4cb8-b3d9-53a8682bbb60",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790338866572,
+    "origin": "root",
+    "rows": 355,
+    "events": 136,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-62fe0c29-56a8-4cb8-b3d9-53a8682bbb60/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-6681a115-87ea-4e41-9eea-366562dea185",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787489150246,
+    "origin": "root",
+    "rows": 149,
+    "events": 43,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-6681a115-87ea-4e41-9eea-366562dea185/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-70f71073-571a-4484-bf19-8e0e9e321791",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787579740546,
+    "origin": "root",
+    "rows": 719,
+    "events": 238,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-70f71073-571a-4484-bf19-8e0e9e321791/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-720da1db-61ce-4b34-803f-b34a9044b476",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1788098395260,
+    "origin": "root",
+    "rows": 226,
+    "events": 35,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-720da1db-61ce-4b34-803f-b34a9044b476/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-778b8a29-67c1-41cb-a6f8-72fa2caeaece",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787818174373,
+    "origin": "root",
+    "rows": 300,
+    "events": 103,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-778b8a29-67c1-41cb-a6f8-72fa2caeaece/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-78587889-b604-4b4e-a3bd-f377e722f2f6",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787813344116,
+    "origin": "root",
+    "rows": 20,
+    "events": 21,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-78587889-b604-4b4e-a3bd-f377e722f2f6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-81db86ca-300d-4af1-a883-b9f55bbc6f0a",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787823822203,
+    "origin": "root",
+    "rows": 148,
+    "events": 45,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-81db86ca-300d-4af1-a883-b9f55bbc6f0a/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-893d5a64-1802-40ba-ad23-65b4257cf9f0",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787546531500,
+    "origin": "root",
+    "rows": 2046,
+    "events": 710,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-893d5a64-1802-40ba-ad23-65b4257cf9f0/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8a39aea6-1a41-401e-92f9-75bc1e9d115d",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790473428222,
+    "origin": "root",
+    "rows": 213,
+    "events": 82,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-8a39aea6-1a41-401e-92f9-75bc1e9d115d/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8c69deb3-bf4f-4507-805f-cc034e646b86",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790381874118,
+    "origin": "root",
+    "rows": 253,
+    "events": 84,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-8c69deb3-bf4f-4507-805f-cc034e646b86/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8d2cee4c-8034-49bf-a7ca-014366af293e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787716945812,
+    "origin": "root",
+    "rows": 974,
+    "events": 268,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-8d2cee4c-8034-49bf-a7ca-014366af293e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8da00681-0564-4a3f-ac1e-579358b4d305",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787487200292,
+    "origin": "root",
+    "rows": 79,
+    "events": 24,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-8da00681-0564-4a3f-ac1e-579358b4d305/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-99d965e5-bd9e-47cc-81d3-4e662688a111",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787813923721,
+    "origin": "root",
+    "rows": 16,
+    "events": 18,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-99d965e5-bd9e-47cc-81d3-4e662688a111/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-9d231a50-f2e2-400b-8c7d-99e3bb0c147d",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787815983669,
+    "origin": "root",
+    "rows": 22,
+    "events": 22,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-9d231a50-f2e2-400b-8c7d-99e3bb0c147d/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-9e7aed35-29af-43a5-9c61-44e2c508083f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1788055635462,
+    "origin": "root",
+    "rows": 702,
+    "events": 283,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-9e7aed35-29af-43a5-9c61-44e2c508083f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-a508e022-8224-420f-bf78-2a2a32b46685",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787566582663,
+    "origin": "root",
+    "rows": 313,
+    "events": 75,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-a508e022-8224-420f-bf78-2a2a32b46685/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-bd53ebf1-ef2a-4d87-9258-f805a60c3cd6",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787806092068,
+    "origin": "root",
+    "rows": 42,
+    "events": 41,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-bd53ebf1-ef2a-4d87-9258-f805a60c3cd6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-c2330881-56f5-4753-a40f-40eea6bd30d9",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790382016917,
+    "origin": "root",
+    "rows": 284,
+    "events": 121,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-c2330881-56f5-4753-a40f-40eea6bd30d9/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-caa91484-7c40-4ed8-8ab4-2cfbf5bc56ee",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787489632466,
+    "origin": "root",
+    "rows": 2353,
+    "events": 709,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-caa91484-7c40-4ed8-8ab4-2cfbf5bc56ee/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-cd143bb4-5f8e-4494-8f8b-83924ed7ee1f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787488654715,
+    "origin": "root",
+    "rows": 218,
+    "events": 71,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-cd143bb4-5f8e-4494-8f8b-83924ed7ee1f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-cf4328ad-bdbb-47cf-b1b0-dcc7d34dbb10",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1788150656682,
+    "origin": "root",
+    "rows": 562,
+    "events": 201,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-cf4328ad-bdbb-47cf-b1b0-dcc7d34dbb10/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d24b967b-8ccd-4c4e-85e7-17edcf15a40f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790411995212,
+    "origin": "root",
+    "rows": 178,
+    "events": 94,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-d24b967b-8ccd-4c4e-85e7-17edcf15a40f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d3fef467-0703-449d-b8f8-f2521009bed3",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787989836071,
+    "origin": "root",
+    "rows": 115,
+    "events": 33,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-d3fef467-0703-449d-b8f8-f2521009bed3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d4d5d266-7444-4f2c-a69e-f563c9ab5cc6",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787486463185,
+    "origin": "root",
+    "rows": 134,
+    "events": 49,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-d4d5d266-7444-4f2c-a69e-f563c9ab5cc6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d76cc45c-3fb6-4553-82b9-a78c6d386313",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787981705524,
+    "origin": "root",
+    "rows": 319,
+    "events": 139,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-d76cc45c-3fb6-4553-82b9-a78c6d386313/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d7cfe810-f57b-4f2d-bddb-6408f1b30bf2",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790386276666,
+    "origin": "root",
+    "rows": 157,
+    "events": 110,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-d7cfe810-f57b-4f2d-bddb-6408f1b30bf2/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e40f4eab-1b94-4e97-9551-5c60eeea9448",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1791028905684,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-e40f4eab-1b94-4e97-9551-5c60eeea9448/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e50da02b-81f7-4817-a026-98c492a0978f",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790834909103,
+    "origin": "root",
+    "rows": 462,
+    "events": 163,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-e50da02b-81f7-4817-a026-98c492a0978f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e9b9e4d4-7192-44a8-86d5-e7c1ff67668e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787549599331,
+    "origin": "root",
+    "rows": 517,
+    "events": 209,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-e9b9e4d4-7192-44a8-86d5-e7c1ff67668e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-ea26a164-eb06-4a93-8ad4-414e2ae9b547",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787833353901,
+    "origin": "root",
+    "rows": 2200,
+    "events": 661,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-ea26a164-eb06-4a93-8ad4-414e2ae9b547/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-ee5e6c68-52cf-40fd-9e2b-0827f17e50a4",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787724309296,
+    "origin": "root",
+    "rows": 2737,
+    "events": 1005,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-ee5e6c68-52cf-40fd-9e2b-0827f17e50a4/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-eff7efd1-7a60-4720-99c8-bd6fca6e465e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787550160880,
+    "origin": "root",
+    "rows": 71,
+    "events": 39,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-eff7efd1-7a60-4720-99c8-bd6fca6e465e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-f386b83e-1b86-4ad9-9e32-d0da9d9f796e",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1787999392107,
+    "origin": "root",
+    "rows": 548,
+    "events": 256,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-f386b83e-1b86-4ad9-9e32-d0da9d9f796e/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-f6ca3a8d-aca1-4b2e-8df4-960d65113d35",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790381847789,
+    "origin": "root",
+    "rows": 60,
+    "events": 27,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-f6ca3a8d-aca1-4b2e-8df4-960d65113d35/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-fe6b73ce-0132-4041-b461-de6e44464d65",
+    "proj": "--home-lancetfish--",
+    "cwd": "/home/lancetfish",
+    "createdAt": 1790382255089,
+    "origin": "root",
+    "rows": 399,
+    "events": 145,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish--/session-fe6b73ce-0132-4041-b461-de6e44464d65/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-00c12c3f-680c-4d6d-8b65-85f18aecf75f",
+    "proj": "--home-lancetfish-.codeartsdoer--",
+    "cwd": "/home/lancetfish/.codeartsdoer",
+    "createdAt": 1790388073960,
+    "origin": "root",
+    "rows": 19,
+    "events": 20,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codeartsdoer--/session-00c12c3f-680c-4d6d-8b65-85f18aecf75f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-0728f9e0-1747-47cd-8f0f-6b0ad266f6de",
+    "proj": "--home-lancetfish-.codeartsdoer--",
+    "cwd": "/home/lancetfish/.codeartsdoer",
+    "createdAt": 1790401093934,
+    "origin": "root",
+    "rows": 4,
+    "events": 4,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codeartsdoer--/session-0728f9e0-1747-47cd-8f0f-6b0ad266f6de/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-107cf1f3-9342-42c0-90a5-b2d26146fbc6",
+    "proj": "--home-lancetfish-.codeartsdoer--",
+    "cwd": "/home/lancetfish/.codeartsdoer",
+    "createdAt": 1790388513533,
+    "origin": "root",
+    "rows": 45,
+    "events": 37,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codeartsdoer--/session-107cf1f3-9342-42c0-90a5-b2d26146fbc6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-c29c86df-4541-405f-83ff-e5aea454c9f9",
+    "proj": "--home-lancetfish-.codeartsdoer--",
+    "cwd": "/home/lancetfish/.codeartsdoer",
+    "createdAt": 1790386292515,
+    "origin": "root",
+    "rows": 2952,
+    "events": 1204,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codeartsdoer--/session-c29c86df-4541-405f-83ff-e5aea454c9f9/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-148daa4b-2fc2-4f49-b62c-c6b64e889618",
+    "proj": "--home-lancetfish-.codex--",
+    "cwd": "/home/lancetfish/.codex",
+    "createdAt": 1788150112806,
+    "origin": "root",
+    "rows": 104,
+    "events": 43,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codex--/session-148daa4b-2fc2-4f49-b62c-c6b64e889618/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e5d58c1f-fa18-4585-8259-337f58711825",
+    "proj": "--home-lancetfish-.codex--",
+    "cwd": "/home/lancetfish/.codex",
+    "createdAt": 1788144020121,
+    "origin": "root",
+    "rows": 1355,
+    "events": 406,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codex--/session-e5d58c1f-fa18-4585-8259-337f58711825/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-f4bcaca7-7ace-41a5-98c6-fb34f55d920b",
+    "proj": "--home-lancetfish-.codex--",
+    "cwd": "/home/lancetfish/.codex",
+    "createdAt": 1788149429747,
+    "origin": "root",
+    "rows": 26,
+    "events": 20,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codex--/session-f4bcaca7-7ace-41a5-98c6-fb34f55d920b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-fefe5120-88c7-4329-82ef-3b2862ac5cb1",
+    "proj": "--home-lancetfish-.codex--",
+    "cwd": "/home/lancetfish/.codex",
+    "createdAt": 1788150425722,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-.codex--/session-fefe5120-88c7-4329-82ef-3b2862ac5cb1/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-004c83ff-0af2-4062-bd50-66361f780aab",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787805320288,
+    "origin": "root",
+    "rows": 4,
+    "events": 4,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-004c83ff-0af2-4062-bd50-66361f780aab/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-04499a60-5001-4a59-b4f7-102cd1bd1989",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787582959475,
+    "origin": "root",
+    "rows": 2889,
+    "events": 1063,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-04499a60-5001-4a59-b4f7-102cd1bd1989/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-31e6ad22-6608-4821-b55e-3e71781984e3",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787547139900,
+    "origin": "root",
+    "rows": 107,
+    "events": 47,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-31e6ad22-6608-4821-b55e-3e71781984e3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-3de594ea-3c60-4857-90a7-b934a9f8fdd6",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787546542306,
+    "origin": "root",
+    "rows": 437,
+    "events": 171,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-3de594ea-3c60-4857-90a7-b934a9f8fdd6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-4044f8d6-ffed-4236-b916-1d9431366ccc",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787833021122,
+    "origin": "root",
+    "rows": 314,
+    "events": 90,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-4044f8d6-ffed-4236-b916-1d9431366ccc/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-74ee291a-008b-4f4d-97ba-3310a2fdb203",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787881201815,
+    "origin": "subagent",
+    "rows": 2650,
+    "events": 1081,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-74ee291a-008b-4f4d-97ba-3310a2fdb203/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-79bdd655-b3c1-4d9e-9199-ba3cdff116db",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787668713712,
+    "origin": "root",
+    "rows": 551,
+    "events": 196,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-79bdd655-b3c1-4d9e-9199-ba3cdff116db/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8ff36e52-7c20-4d5f-88b8-f91a54262fe5",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787638018258,
+    "origin": "root",
+    "rows": 5435,
+    "events": 2567,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-8ff36e52-7c20-4d5f-88b8-f91a54262fe5/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-a399a5ed-4fac-411d-ba8f-2c1e79995ec3",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787644479488,
+    "origin": "root",
+    "rows": 2767,
+    "events": 797,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-a399a5ed-4fac-411d-ba8f-2c1e79995ec3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d2b3d737-4318-4cbe-ae56-b792810ca7c8",
+    "proj": "--home-lancetfish-AndroidStudioProjects-MyApplication--",
+    "cwd": "/home/lancetfish/AndroidStudioProjects/MyApplication",
+    "createdAt": 1787584337519,
+    "origin": "root",
+    "rows": 127,
+    "events": 58,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-AndroidStudioProjects-MyApplication--/session-d2b3d737-4318-4cbe-ae56-b792810ca7c8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-1204a8b0-1f39-456e-9575-e4a9500d2aff",
+    "proj": "--home-lancetfish-Documents--",
+    "cwd": "/home/lancetfish/Documents",
+    "createdAt": 1791020725914,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-Documents--/session-1204a8b0-1f39-456e-9575-e4a9500d2aff/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-353cbef0-c1e4-449e-acac-d68330cf5182",
+    "proj": "--home-lancetfish-Documents--",
+    "cwd": "/home/lancetfish/Documents",
+    "createdAt": 1790422789113,
+    "origin": "root",
+    "rows": 180,
+    "events": 95,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-Documents--/session-353cbef0-c1e4-449e-acac-d68330cf5182/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-6d9a0e88-d6ab-48d0-b798-bc6d42baa6a3",
+    "proj": "--home-lancetfish-Documents--",
+    "cwd": "/home/lancetfish/Documents",
+    "createdAt": 1790423936949,
+    "origin": "root",
+    "rows": 2516,
+    "events": 792,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-Documents--/session-6d9a0e88-d6ab-48d0-b798-bc6d42baa6a3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-fea0aeb9-0673-471f-ba4c-41c80ccd601d",
+    "proj": "--home-lancetfish-Documents--",
+    "cwd": "/home/lancetfish/Documents",
+    "createdAt": 1790423889805,
+    "origin": "root",
+    "rows": 254,
+    "events": 97,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-Documents--/session-fea0aeb9-0673-471f-ba4c-41c80ccd601d/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d20886b9-af46-41c8-825b-7bb940ab061b",
+    "proj": "--home-lancetfish-appimage-HMCL--",
+    "cwd": "/home/lancetfish/appimage/HMCL",
+    "createdAt": 1787989848198,
+    "origin": "root",
+    "rows": 149,
+    "events": 56,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-appimage-HMCL--/session-d20886b9-af46-41c8-825b-7bb940ab061b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-dab3caa2-003d-464d-b604-8574b3f116a2",
+    "proj": "--home-lancetfish-appimage-HMCL--",
+    "cwd": "/home/lancetfish/appimage/HMCL",
+    "createdAt": 1787998949173,
+    "origin": "root",
+    "rows": 22,
+    "events": 24,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-appimage-HMCL--/session-dab3caa2-003d-464d-b604-8574b3f116a2/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-094c141b-78fe-4821-ad9f-61c098b473e6",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790902039713,
+    "origin": "root",
+    "rows": 1361,
+    "events": 456,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-094c141b-78fe-4821-ad9f-61c098b473e6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-0c3945ef-7884-4eed-811c-1e807e07b1cf",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790994274937,
+    "origin": "root",
+    "rows": 41,
+    "events": 27,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-0c3945ef-7884-4eed-811c-1e807e07b1cf/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-214458d1-a75c-4acc-b673-bde6f4d48e65",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790940872725,
+    "origin": "root",
+    "rows": 9268,
+    "events": 933,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-214458d1-a75c-4acc-b673-bde6f4d48e65/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-329931a3-45f0-4749-a123-7cc59743fd31",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790996365105,
+    "origin": "root",
+    "rows": 6875,
+    "events": 1923,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-329931a3-45f0-4749-a123-7cc59743fd31/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-544f0507-95bf-4b3c-aef4-e7c9d0d918c8",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790994395005,
+    "origin": "root",
+    "rows": 4619,
+    "events": 1271,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-544f0507-95bf-4b3c-aef4-e7c9d0d918c8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-5ced23e5-cbb7-4e47-8688-5a801bf55c4d",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791006246300,
+    "origin": "root",
+    "rows": 310,
+    "events": 89,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-5ced23e5-cbb7-4e47-8688-5a801bf55c4d/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-70dc0014-4be4-4e3c-921f-a2cb9a304460",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791006136191,
+    "origin": "root",
+    "rows": 815,
+    "events": 214,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-70dc0014-4be4-4e3c-921f-a2cb9a304460/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-77072689-862d-4c94-b043-5d485a263a6f",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791033165808,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-77072689-862d-4c94-b043-5d485a263a6f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-9f354227-3a57-422c-aeff-d15d0b188ff6",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790898661981,
+    "origin": "root",
+    "rows": 144,
+    "events": 82,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-9f354227-3a57-422c-aeff-d15d0b188ff6/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-a32881d0-1bce-4cf3-a07d-2cf3b415fc26",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1790940497748,
+    "origin": "root",
+    "rows": 126,
+    "events": 74,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-a32881d0-1bce-4cf3-a07d-2cf3b415fc26/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-ac13aa83-5ec4-418a-99c6-118527f74f56",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791028839127,
+    "origin": "root",
+    "rows": 6741,
+    "events": 1192,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-ac13aa83-5ec4-418a-99c6-118527f74f56/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-be0cb7a1-642b-4b1a-9d69-dd4461ddc2ab",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791016789100,
+    "origin": "root",
+    "rows": 6836,
+    "events": 1635,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-be0cb7a1-642b-4b1a-9d69-dd4461ddc2ab/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d87b1548-3d02-46fe-b297-6cad53f82971",
+    "proj": "--home-lancetfish-code--",
+    "cwd": "/home/lancetfish/code",
+    "createdAt": 1791005240475,
+    "origin": "root",
+    "rows": 56,
+    "events": 25,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code--/session-d87b1548-3d02-46fe-b297-6cad53f82971/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "0963c757-7a5f-4b90-bf05-4890b4df5013",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788618994236,
+    "origin": "subagent",
+    "rows": 1797,
+    "events": 668,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/0963c757-7a5f-4b90-bf05-4890b4df5013/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "0eec9084-d87a-4681-aa96-9d49205206ff",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788152339936,
+    "origin": "subagent",
+    "rows": 326,
+    "events": 184,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/0eec9084-d87a-4681-aa96-9d49205206ff/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "1204a4dc-08b3-4850-acaf-b0231441b183",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788608387917,
+    "origin": "subagent",
+    "rows": 2867,
+    "events": 1114,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/1204a4dc-08b3-4850-acaf-b0231441b183/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "1ff794da-2bad-4c58-b744-029411128143",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788608387895,
+    "origin": "subagent",
+    "rows": 642,
+    "events": 240,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/1ff794da-2bad-4c58-b744-029411128143/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "22dc7fd6-910a-4a29-a685-b303bfdd4346",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788601312763,
+    "origin": "subagent",
+    "rows": 322,
+    "events": 150,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/22dc7fd6-910a-4a29-a685-b303bfdd4346/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "39d271a9-8a6b-4e9e-ab60-e2d158ddcd26",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788152339893,
+    "origin": "subagent",
+    "rows": 61,
+    "events": 37,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/39d271a9-8a6b-4e9e-ab60-e2d158ddcd26/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "6c1f4fc8-e51c-41bc-9dbf-9694e0662775",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788608387932,
+    "origin": "subagent",
+    "rows": 1394,
+    "events": 584,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/6c1f4fc8-e51c-41bc-9dbf-9694e0662775/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "77eeaba6-e1e3-40be-a0a9-c72a7822c925",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788601312788,
+    "origin": "subagent",
+    "rows": 1465,
+    "events": 560,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/77eeaba6-e1e3-40be-a0a9-c72a7822c925/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "8aa82cd2-7720-4954-b5ad-120a42374e8b",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1789213059456,
+    "origin": "subagent",
+    "rows": 1998,
+    "events": 729,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/8aa82cd2-7720-4954-b5ad-120a42374e8b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "99a2ec61-e0ec-4bdf-b354-63241592c61a",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788601312803,
+    "origin": "subagent",
+    "rows": 209,
+    "events": 101,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/99a2ec61-e0ec-4bdf-b354-63241592c61a/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "ab7f6c0f-e910-4ed3-8c73-c69e65c357b7",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1789213956371,
+    "origin": "subagent",
+    "rows": 1032,
+    "events": 405,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/ab7f6c0f-e910-4ed3-8c73-c69e65c357b7/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "b21cb86d-ae0c-418b-b09b-9781bfe8ff17",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788152368090,
+    "origin": "subagent",
+    "rows": 400,
+    "events": 161,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/b21cb86d-ae0c-418b-b09b-9781bfe8ff17/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "bc1573ab-7313-4c4e-8291-b481efe0b9b8",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788618994310,
+    "origin": "subagent",
+    "rows": 634,
+    "events": 243,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/bc1573ab-7313-4c4e-8291-b481efe0b9b8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "bc3c3a52-15f3-47dc-aaca-1635caf9dc5b",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788152339923,
+    "origin": "subagent",
+    "rows": 1395,
+    "events": 532,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/bc3c3a52-15f3-47dc-aaca-1635caf9dc5b/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "c3904bb8-b619-4df4-ab37-7d4317530e52",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788618994299,
+    "origin": "subagent",
+    "rows": 1918,
+    "events": 688,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/c3904bb8-b619-4df4-ab37-7d4317530e52/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "cbba2deb-ce35-48a5-ba78-56b771dca3f1",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1789216319511,
+    "origin": "subagent",
+    "rows": 45,
+    "events": 28,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/cbba2deb-ce35-48a5-ba78-56b771dca3f1/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "e42e4469-26dc-4415-8550-f9a9e482ba3c",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788618994269,
+    "origin": "subagent",
+    "rows": 3328,
+    "events": 1266,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/e42e4469-26dc-4415-8550-f9a9e482ba3c/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "ee45b364-7650-4123-997e-6632c0bd7335",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788152339912,
+    "origin": "subagent",
+    "rows": 299,
+    "events": 124,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/ee45b364-7650-4123-997e-6632c0bd7335/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "f15086b6-58ad-4668-a8d1-297843086bc4",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788618994288,
+    "origin": "subagent",
+    "rows": 520,
+    "events": 211,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/f15086b6-58ad-4668-a8d1-297843086bc4/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "fc52d0c3-e3f8-417c-8ba3-a9e42e147519",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788601312816,
+    "origin": "subagent",
+    "rows": 886,
+    "events": 369,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/fc52d0c3-e3f8-417c-8ba3-a9e42e147519/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-8c07b8b7-42a6-430b-97a2-c12f71caef1f",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1789799827657,
+    "origin": "root",
+    "rows": 2485,
+    "events": 809,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/session-8c07b8b7-42a6-430b-97a2-c12f71caef1f/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-9be76e97-57fb-4585-9906-10ec9a493762",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1789264648558,
+    "origin": "root",
+    "rows": 945,
+    "events": 151,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/session-9be76e97-57fb-4585-9906-10ec9a493762/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-a73453aa-e568-43fb-a6e0-c8ca60a167a7",
+    "proj": "--home-lancetfish-code-NiriMdSetting--",
+    "cwd": "/home/lancetfish/code/NiriMdSetting",
+    "createdAt": 1788151987743,
+    "origin": "root",
+    "rows": 18349,
+    "events": 6584,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-NiriMdSetting--/session-a73453aa-e568-43fb-a6e0-c8ca60a167a7/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-45417503-b1ce-45f4-85db-6558435a7320",
+    "proj": "--home-lancetfish-code-aiworkspace--",
+    "cwd": "/home/lancetfish/code/aiworkspace",
+    "createdAt": 1791076668200,
+    "origin": "root",
+    "rows": 500,
+    "events": 127,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-aiworkspace--/session-45417503-b1ce-45f4-85db-6558435a7320/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "0c6f31ae-db68-4170-b58e-74ba7dac2563",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791039753377,
+    "origin": "subagent",
+    "rows": 2112,
+    "events": 684,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/0c6f31ae-db68-4170-b58e-74ba7dac2563/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "2179d8ad-daee-4999-af1a-060271f7dcd3",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791035559106,
+    "origin": "subagent",
+    "rows": 3407,
+    "events": 556,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/2179d8ad-daee-4999-af1a-060271f7dcd3/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "292b7950-2efa-447e-a4d7-dc25ec2bcc60",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791039753416,
+    "origin": "subagent",
+    "rows": 1327,
+    "events": 322,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/292b7950-2efa-447e-a4d7-dc25ec2bcc60/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "8dd0aa1e-b70e-4d0f-910b-bc960192702c",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791039753473,
+    "origin": "subagent",
+    "rows": 3849,
+    "events": 1021,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/8dd0aa1e-b70e-4d0f-910b-bc960192702c/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "98210398-7b3e-47f5-8a73-6892bf5b6306",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791037198454,
+    "origin": "subagent",
+    "rows": 2503,
+    "events": 427,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/98210398-7b3e-47f5-8a73-6892bf5b6306/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "a0c903ba-ccd0-4954-984e-560a5a5fe333",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791039753444,
+    "origin": "subagent",
+    "rows": 5019,
+    "events": 1544,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/a0c903ba-ccd0-4954-984e-560a5a5fe333/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "a812a13e-9d2d-46eb-85b2-eaf8eac2dd8c",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791039753503,
+    "origin": "subagent",
+    "rows": 3415,
+    "events": 1092,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/a812a13e-9d2d-46eb-85b2-eaf8eac2dd8c/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-16d9c87a-2537-4c0c-a920-c1615c6f7aea",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791033270372,
+    "origin": "root",
+    "rows": 43,
+    "events": 28,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/session-16d9c87a-2537-4c0c-a920-c1615c6f7aea/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-2b748cd2-80b7-4619-ac0b-2a3c3a8d9de9",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791076279057,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/session-2b748cd2-80b7-4619-ac0b-2a3c3a8d9de9/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-2ba88f74-a001-40f0-b570-eeebd3f44ea4",
+    "proj": "--home-lancetfish-code-androot--",
+    "cwd": "/home/lancetfish/code/androot",
+    "createdAt": 1791033322640,
+    "origin": "root",
+    "rows": 8134,
+    "events": 1922,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-androot--/session-2ba88f74-a001-40f0-b570-eeebd3f44ea4/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-1d8f928f-cb3a-469f-b17c-b108eae43b49",
+    "proj": "--home-lancetfish-code-cla--",
+    "cwd": "/home/lancetfish/code/cla",
+    "createdAt": 1790902167042,
+    "origin": "root",
+    "rows": 5865,
+    "events": 2196,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-cla--/session-1d8f928f-cb3a-469f-b17c-b108eae43b49/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-dea4d703-9102-4bff-ac94-41af1753c3ae",
+    "proj": "--home-lancetfish-code-cla--",
+    "cwd": "/home/lancetfish/code/cla",
+    "createdAt": 1790929436171,
+    "origin": "root",
+    "rows": 39,
+    "events": 26,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-cla--/session-dea4d703-9102-4bff-ac94-41af1753c3ae/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-dea8479d-4279-4989-b7a3-e49c16af8464",
+    "proj": "--home-lancetfish-code-cla--",
+    "cwd": "/home/lancetfish/code/cla",
+    "createdAt": 1790941692538,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-cla--/session-dea8479d-4279-4989-b7a3-e49c16af8464/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e4ad8853-b1ec-414e-934f-4d27bbc5c93c",
+    "proj": "--home-lancetfish-code-cla--",
+    "cwd": "/home/lancetfish/code/cla",
+    "createdAt": 1790902068274,
+    "origin": "root",
+    "rows": 17,
+    "events": 19,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-cla--/session-e4ad8853-b1ec-414e-934f-4d27bbc5c93c/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "645d7202-942f-4fcd-88bc-35bf1a61a1da",
+    "proj": "--home-lancetfish-code-config-lancetfish-niri-fedora--",
+    "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+    "createdAt": 1788150815343,
+    "origin": "subagent",
+    "rows": 120,
+    "events": 62,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-config-lancetfish-niri-fedora--/645d7202-942f-4fcd-88bc-35bf1a61a1da/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "b948c52d-943a-451f-876a-0826f34f9c43",
+    "proj": "--home-lancetfish-code-config-lancetfish-niri-fedora--",
+    "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+    "createdAt": 1788150815372,
+    "origin": "subagent",
+    "rows": 110,
+    "events": 48,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-config-lancetfish-niri-fedora--/b948c52d-943a-451f-876a-0826f34f9c43/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-540c743c-4f0e-4851-b634-eff051c15ff2",
+    "proj": "--home-lancetfish-code-config-lancetfish-niri-fedora--",
+    "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+    "createdAt": 1788150676413,
+    "origin": "root",
+    "rows": 1225,
+    "events": 362,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-config-lancetfish-niri-fedora--/session-540c743c-4f0e-4851-b634-eff051c15ff2/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-767a2ccc-4638-4558-b869-5e224c6b5039",
+    "proj": "--home-lancetfish-code-config-lancetfish-niri-fedora--",
+    "cwd": "/home/lancetfish/code/config/lancetfish-niri-fedora",
+    "createdAt": 1788151922341,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-config-lancetfish-niri-fedora--/session-767a2ccc-4638-4558-b869-5e224c6b5039/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-9a1df8b3-b13c-4356-8422-dd92341af782",
+    "proj": "--home-lancetfish-code-gitclone-MCD-PE--",
+    "cwd": "/home/lancetfish/code/gitclone/MCD-PE",
+    "createdAt": 1787905583371,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-gitclone-MCD-PE--/session-9a1df8b3-b13c-4356-8422-dd92341af782/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-e654b74f-5a57-4b3e-96b2-d28066faadea",
+    "proj": "--home-lancetfish-code-gitclone-MCD-PE--",
+    "cwd": "/home/lancetfish/code/gitclone/MCD-PE",
+    "createdAt": 1787888400949,
+    "origin": "root",
+    "rows": 1782,
+    "events": 519,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-gitclone-MCD-PE--/session-e654b74f-5a57-4b3e-96b2-d28066faadea/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-c6eff294-32cb-4ac3-b3ef-3baa317d2906",
+    "proj": "--home-lancetfish-code-gitclone-freellmapi--",
+    "cwd": "/home/lancetfish/code/gitclone/freellmapi",
+    "createdAt": 1787806129815,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-gitclone-freellmapi--/session-c6eff294-32cb-4ac3-b3ef-3baa317d2906/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-b69ccd92-dee5-4d24-b702-40337efc54aa",
+    "proj": "--home-lancetfish-code-gitclone-nirimod--",
+    "cwd": "/home/lancetfish/code/gitclone/nirimod",
+    "createdAt": 1790837161391,
+    "origin": "root",
+    "rows": 3602,
+    "events": 1297,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-gitclone-nirimod--/session-b69ccd92-dee5-4d24-b702-40337efc54aa/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d7528204-4e92-48b0-bd88-322e79dad824",
+    "proj": "--home-lancetfish-code-web--",
+    "cwd": "/home/lancetfish/code/web",
+    "createdAt": 1790473448391,
+    "origin": "root",
+    "rows": 5909,
+    "events": 2315,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-code-web--/session-d7528204-4e92-48b0-bd88-322e79dad824/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-0f61af0b-ac7e-43db-91b1-099df1811adb",
+    "proj": "--home-lancetfish-deepseek-harness-apps-cli-src--",
+    "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+    "createdAt": 1787551407726,
+    "origin": "root",
+    "rows": 1549,
+    "events": 575,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-deepseek-harness-apps-cli-src--/session-0f61af0b-ac7e-43db-91b1-099df1811adb/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-2eb17ddd-e35b-4034-8f2a-828826abe308",
+    "proj": "--home-lancetfish-deepseek-harness-apps-cli-src--",
+    "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+    "createdAt": 1787553802757,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-deepseek-harness-apps-cli-src--/session-2eb17ddd-e35b-4034-8f2a-828826abe308/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-d4e2d210-1d29-4a3b-852d-1232ee1a3af8",
+    "proj": "--home-lancetfish-deepseek-harness-apps-cli-src--",
+    "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+    "createdAt": 1787578741703,
+    "origin": "root",
+    "rows": 27,
+    "events": 22,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-deepseek-harness-apps-cli-src--/session-d4e2d210-1d29-4a3b-852d-1232ee1a3af8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-f8dbc127-1e20-4587-a56b-2242b7fa99f8",
+    "proj": "--home-lancetfish-deepseek-harness-apps-cli-src--",
+    "cwd": "/home/lancetfish/deepseek-harness/apps/cli/src",
+    "createdAt": 1787550652278,
+    "origin": "root",
+    "rows": 824,
+    "events": 291,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-deepseek-harness-apps-cli-src--/session-f8dbc127-1e20-4587-a56b-2242b7fa99f8/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-effafaa0-f179-4489-ab08-e79731c60160",
+    "proj": "--home-lancetfish-quick-settings-master--",
+    "cwd": "/home/lancetfish/quick-settings-master",
+    "createdAt": 1789793236308,
+    "origin": "root",
+    "rows": 4,
+    "events": 4,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-quick-settings-master--/session-effafaa0-f179-4489-ab08-e79731c60160/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-fde7517a-7533-40b9-a72d-7cf8f526d8da",
+    "proj": "--home-lancetfish-quick-settings-master--",
+    "cwd": "/home/lancetfish/quick-settings-master",
+    "createdAt": 1789265943692,
+    "origin": "root",
+    "rows": 5626,
+    "events": 2032,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-quick-settings-master--/session-fde7517a-7533-40b9-a72d-7cf8f526d8da/session.jsonl.zstd",
+      "frames": 2
+    }
+  },
+  {
+    "id": "session-f60ee338-f7df-4184-a89e-468034615c24",
+    "proj": "--home-lancetfish-qwen3.5-gguf--",
+    "cwd": "/home/lancetfish/qwen3.5-gguf",
+    "createdAt": 1787999413125,
+    "origin": "root",
+    "rows": 3,
+    "events": 3,
+    "status": "imported",
+    "error": null,
+    "written": {
+      "path": "/home/lancetfish/.dsh/sessions/--home-lancetfish-qwen3.5-gguf--/session-f60ee338-f7df-4184-a89e-468034615c24/session.jsonl.zstd",
+      "frames": 2
+    }
+  }
+]

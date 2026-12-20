@@ -1,0 +1,18 @@
+{
+  "root": "/home/lancetfish/.dsh/sessions",
+  "logsFound": 164,
+  "shapeErrors": [],
+  "migrated": 164,
+  "failed": 0,
+  "totalEvents": 67496,
+  "parentsWithChildren": [
+    "session-498d9ffb-d244-4cce-b991-90d709719e86 (3 children)",
+    "session-893d5a64-1802-40ba-ad23-65b4257cf9f0 (5 children)",
+    "session-d76cc45c-3fb6-4553-82b9-a78c6d386313 (2 children)",
+    "session-04499a60-5001-4a59-b4f7-102cd1bd1989 (1 children)",
+    "session-a73453aa-e568-43fb-a6e0-c8ca60a167a7 (20 children)",
+    "session-2ba88f74-a001-40f0-b570-eeebd3f44ea4 (7 children)",
+    "session-540c743c-4f0e-4851-b634-eff051c15ff2 (2 children)"
+  ],
+  "failures": []
+}

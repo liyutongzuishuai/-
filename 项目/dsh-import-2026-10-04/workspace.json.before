@@ -1,0 +1,31 @@
+{
+  "unit": {
+    "name": "workspace",
+    "version": 2
+  },
+  "global": {
+    "initialized": true,
+    "workspaceIds": [
+      "c9fe3ae3-33a0-44ca-89ad-d13c73fbd2ff"
+    ],
+    "archivedSessionIds": [],
+    "pinnedSessionIds": [],
+    "defaultWorkspaceId": "c9fe3ae3-33a0-44ca-89ad-d13c73fbd2ff"
+  },
+  "tables": {
+    "workspaces": {
+      "c9fe3ae3-33a0-44ca-89ad-d13c73fbd2ff": {
+        "path": "/home/lancetfish/Documents/deepseek-harness/default-workspace",
+        "title": "default-workspace",
+        "sessionIds": [
+          "session-fd15b999-1976-4c00-abf5-da22bc42f852",
+          "session-9d4e8f5c-5cf3-4075-ba40-6ecd509d407e",
+          "session-bbf79236-4721-46a9-b249-827945fd76de",
+          "session-46fc65ba-fa78-4da4-9d9d-438403a31f2f"
+        ],
+        "createdAt": "2026-10-04T06:03:36.462Z",
+        "updatedAt": "2026-10-04T06:36:19.346Z"
+      }
+    }
+  }
+}
