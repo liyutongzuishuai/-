@@ -1,0 +1,47 @@
+{
+  "$schema": "内部配置：专属常驻 Chrome（CDP）",
+  "name": "agent-chrome",
+  "port": 9222,
+  "bind": "127.0.0.1",
+  "binary": "google-chrome",
+  "profileDir": ".chrome-agent/profile",
+  "logFile": ".chrome-agent/chrome.log",
+  "stateFile": ".chrome-agent/active-target",
+
+  "window": {
+    "width": 1280,
+    "height": 900,
+    "x": 80,
+    "y": 60,
+    "titleBarHint": "AGENT — 这个窗口归 AI 用，别放主力账号"
+  },
+
+  "startupTabs": [
+    "about:blank"
+  ],
+
+  "flags": [
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-session-crashed-bubble",
+    "--disable-features=Translate,MediaRouter",
+    "--disable-background-networking"
+  ],
+
+  "allowlist": {
+    "enabled": false,
+    "comment": "开启后 nav/goto 只允许这些域名。登录敏感站点时建议打开。",
+    "domains": [
+      "example.com",
+      "localhost",
+      "127.0.0.1"
+    ]
+  },
+
+  "policy": {
+    "controllerNeverStartsBrowser": true,
+    "comment": "控制器只连接；启动只由 serve（受管后台作业）负责。这样浏览器永不随单条命令结束而被杀。",
+    "stopCommand": "只有 stop 会真正关闭浏览器",
+    "idleTimeoutMinutes": 0
+  }
+}
