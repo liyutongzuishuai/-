@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- No permissions are required: the system sends the PendingIntent and resolves the
+         active assistant. The app never queries or launches a hardcoded assistant package. -->
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_system_assistant"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <!-- Quick Settings tile. SystemUI binds services declaring the QS_TILE action and
+             BIND_QUICK_SETTINGS_TILE. The service is exported so cross-process SystemUI builds
+             (notably EMUI/HarmonyOS, which bind from a separate uid) can bind it; the signature-
+             level BIND_QUICK_SETTINGS_TILE permission is the actual access control. -->
+        <service
+            android:name=".SystemAssistantTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_system_assistant"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="true" />
+        </service>
+
+        <!-- Transparent trampoline Activity. It becomes the focused Activity and asks the
+             framework to show the currently active VoiceInteractionSession. Kept exported so
+             SystemUI can start it from the tile's PendingIntent; it accepts no external data. -->
+        <activity
+            android:name=".AssistantLaunchActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleTask"
+            android:noHistory="true"
+            android:theme="@style/TrampolineTheme" />
+
+        <!-- A small launcher Activity lets the user open the app once; its only actions are
+             status display and the platform API 33 "add tile" request. Optional for tile use. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">系统助手</string>
+    <string name="tile_label">系统助手</string>
+    <string name="assistant_not_available">未找到系统默认数字助理</string>
+    <string name="tile_subtitle">点击唤起默认助理</string>
+</resources>

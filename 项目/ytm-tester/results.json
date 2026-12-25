@@ -1,0 +1,18 @@
+[
+ {
+  "ip": "104.18.54.229",
+  "exit_error": "Expecting value: line 1 column 1 (char 0)",
+  "ytm_error": "ws close frame",
+  "ytm_ok": false,
+  "gemini_error": "ws close frame",
+  "gemini_ok": false
+ },
+ {
+  "ip": "104.18.62.73",
+  "exit_error": "Expecting value: line 1 column 1 (char 0)",
+  "ytm_error": "ws close frame",
+  "ytm_ok": false,
+  "gemini_error": "ws close frame",
+  "gemini_ok": false
+ }
+]

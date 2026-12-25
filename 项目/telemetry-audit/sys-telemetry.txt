@@ -1,0 +1,140 @@
+===== com.huawei.android.chr =====
+    versionCode=1 minSdk=30 targetSdk=30
+    versionName=14.0.0.047
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=6364 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.hiview =====
+    versionCode=1600330 minSdk=24 targetSdk=28
+    versionName=16.0.0.330
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=6323 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.hiviewtunnel =====
+    versionCode=1600300 minSdk=29 targetSdk=31
+    versionName=16.0.0.300
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=6649 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10095
+===== com.huawei.hwdiagnosis =====
+    versionCode=120585750 minSdk=28 targetSdk=31
+    versionName=14.4.3.750
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    User 0: ceDataInode=6532 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10042
+===== com.huawei.hwdetectrepair =====
+    versionCode=160100402 minSdk=28 targetSdk=28
+    versionName=16.0.0.402
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=7576 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.iaware =====
+    versionCode=0 minSdk=28 targetSdk=29
+    versionName=4.0.0.135
+    flags=[ SYSTEM HAS_CODE ]
+    User 0: ceDataInode=6339 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.nb.service =====
+    versionCode=120000028 minSdk=28 targetSdk=29
+    versionName=12.0.0.028
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=7003 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.profile =====
+    versionCode=400000340 minSdk=28 targetSdk=28
+    versionName=4.0.0.340
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=6865 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=5516
+===== com.huawei.msdp =====
+    versionCode=20000026 minSdk=28 targetSdk=28
+    versionName=11.0.0.28
+    flags=[ SYSTEM HAS_CODE ]
+    User 0: ceDataInode=6775 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.dmsdp =====
+    versionCode=400321 minSdk=28 targetSdk=33
+    versionName=4.0.0.321
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=6923 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.gateway =====
+    versionCode=100000000 minSdk=31 targetSdk=31
+    versionName=1.0.0.0
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=6931 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.hwddmp =====
+    versionCode=1200000030 minSdk=29 targetSdk=31
+    versionName=12.0.0.030
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=6332 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.hff =====
+    versionCode=100002300 minSdk=18 targetSdk=31
+    versionName=10.0.2.300
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    User 0: ceDataInode=7642 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10089
+===== com.huawei.hms5gkit.agentservice =====
+    versionCode=204 minSdk=26 targetSdk=31
+    versionName=2.0.4
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=6607 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10090
+===== com.huawei.systemmanager =====
+    versionCode=140000730 minSdk=31 targetSdk=31
+    versionName=14.0.0.730
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    User 0: ceDataInode=6998 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.powergenie =====
+    versionCode=1400025010 minSdk=29 targetSdk=31
+    versionName=14.0.25.10
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=7333 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=1000
+===== com.huawei.health =====
+    versionCode=1700008320 minSdk=26 targetSdk=35
+    versionName=17.0.8.320
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP LARGE_HEAP ]
+    User 0: ceDataInode=53407 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10397
+===== com.huawei.hwid =====
+    versionCode=61604362 minSdk=21 targetSdk=31
+    versionName=6.16.4.362
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    User 0: ceDataInode=6771 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10103
+===== com.google.android.gms =====
+    versionCode=263332029 minSdk=31 targetSdk=37
+    versionName=26.33.32 (190400-974685114)
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=414526 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+-- uid --
+userId=10409
+===== com.google.android.gsf =====
+    flags=0x0
+    flags=0x0
+    flags=0x0
+    flags=0x0
+-- uid --
+userId=10409

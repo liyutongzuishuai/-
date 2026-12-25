@@ -1,0 +1,15 @@
+首次使用：请粘贴订阅链接（sing-box/clash/vless 均可）: [uuid] 直连下载订阅并解析 UUID...
+[uuid] 已解析并缓存 UUID: a6fc...
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://testingcf.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/anglesgirl/cf-preferred-ips@main/cf-ips.txt: 原始 10，CF网段内 10
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/anglesgirl/cf-preferred-ips@main/cf-ips.txt: 原始 10，CF网段内 10
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/svip-s/cloudflare_ip@main/full_ips.txt: 原始 264，CF网段内 0
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/svip-s/cloudflare_ip@main/full_ips.txt: 原始 264，CF网段内 0
+[候选] 候选 IP 数：30
+[测试] 开始测 1 个候选，并发 1 ...
+[ ] 162.159.82.11  5456ms  ytm=usable:登录 gem=unknown
+
+=== YTM + Gemini 双通 IP（按延迟排序，直接粘贴） ===
+=== 共 0 个 / 已测 1 个候选 ===

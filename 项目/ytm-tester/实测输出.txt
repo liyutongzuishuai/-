@@ -1,0 +1,47 @@
+[uuid] 使用已缓存 UUID（a6fc...）
+[自检] 先用 2 个已知可用 IP 检查隧道: ['104.18.54.229', '104.18.62.73']
+[自检] 通过: ['104.18.54.229', '104.18.62.73']
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://testingcf.jsdelivr.net/gh/susu972866749/cf-ip@main/ip.txt: 原始 27，CF网段内 20
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/anglesgirl/cf-preferred-ips@main/cf-ips.txt: 原始 10，CF网段内 10
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/anglesgirl/cf-preferred-ips@main/cf-ips.txt: 原始 10，CF网段内 10
+[候选] 直连下载 https://cdn.jsdelivr.net/gh/svip-s/cloudflare_ip@main/full_ips.txt: 原始 264，CF网段内 0
+[候选] 直连下载 https://fastly.jsdelivr.net/gh/svip-s/cloudflare_ip@main/full_ips.txt: 原始 264，CF网段内 0
+[候选] 候选 IP 数：30
+[测试] 开始测 30 个候选，并发 8 ...
+[ ] 162.159.160.111  1558ms  ytm=unknown gem=skip(ytm fail)
+[ ] 162.159.82.168  2058ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 104.26.3.255  2094ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 104.17.128.1  4404ms  ytm=usable:登录 gem=unknown
+[ ] 162.159.82.136  4459ms  ytm=usable:登录 gem=unknown
+[ ] 162.159.82.7  4706ms  ytm=usable:登录 gem=unknown
+[ ] 162.159.82.11  4774ms  ytm=usable:登录 gem=unknown
+[ ] 162.159.137.101  4852ms  ytm=usable:登录 gem=unknown
+[ ] 172.67.67.186  4990ms  ytm=usable:登录 gem=unknown
+[ ] 172.67.68.79  4842ms  ytm=usable:登录 gem=unknown
+[ ] 172.67.72.218  1991ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 172.67.70.99  4963ms  ytm=usable:登录 gem=unknown
+[ ] 104.17.148.63  4821ms  ytm=usable:登录 gem=unknown
+[ ] 104.20.30.165  5283ms  ytm=usable:登录 gem=unknown
+[ ] 104.21.35.125  5656ms  ytm=usable:登录 gem=unknown
+[ ] 162.159.158.90  5278ms  ytm=usable:登录 gem=unknown
+[ ] 104.19.220.125  9038ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 104.21.73.218  9575ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 104.19.61.144  8200ms  ytm=error:_ssl.c:1069: The handshake operation timed out gem=skip(ytm fail)
+[ ] 104.19.147.204  8262ms  ytm=error:_ssl.c:1069: The handshake operation timed out gem=skip(ytm fail)
+[ ] 104.17.158.170  5627ms  ytm=usable:登录 gem=unknown
+[ ] 104.25.124.156  20011ms  ytm=unknown gem=skip(ytm fail)
+[ ] 104.16.240.98  10488ms  ytm=error:The read operation timed out gem=skip(ytm fail)
+[ ] 104.17.177.20  13712ms  ytm=blocked:在你所在区域无法使用 gem=skip(ytm fail)
+[ ] 104.17.20.167  8584ms  ytm=error:_ssl.c:1069: The handshake operation timed out gem=skip(ytm fail)
+[ ] 104.17.174.138  30477ms  ytm=usable:signin gem=error:The read operation timed out
+[ ] 104.17.113.3  28298ms  ytm=usable:signin gem=error:_ssl.c:1069: The handshake operation timed out
+[ ] 104.17.179.148  28320ms  ytm=usable:登录 gem=error:_ssl.c:1069: The handshake operation timed out
+[✓] 104.24.233.98  40527ms  usable:登录 / usable:sign in
+[✓] 104.18.40.107  44611ms  usable:登录 / usable:sign in
+
+=== YTM + Gemini 双通 IP（按延迟排序，直接粘贴） ===
+104.24.233.98:443#YTM-Gemini-40527ms
+104.18.40.107:443#YTM-Gemini-44611ms
+=== 共 2 个 / 已测 30 个候选 ===
