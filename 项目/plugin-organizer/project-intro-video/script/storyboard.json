@@ -1,0 +1,969 @@
+{
+  "meta": {
+    "project": "插件设置收纳 (dsh-plugin-organizer)",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "totalMs": 145090,
+    "totalSeconds": 145.09,
+    "totalFrames": 4353,
+    "codec": "h264 (libopenh264, profile high)",
+    "audioCodec": "aac",
+    "voice": {
+      "engine": "piper-tts",
+      "version": "1.8.0",
+      "model": "zh_CN-huayan-medium",
+      "sampleRate": 22050,
+      "locale": "zh-CN",
+      "lengthScale": 0.95
+    },
+    "subtitle": {
+      "file": "subtitles/narration.srt",
+      "count": 64,
+      "align": "silencedetect-anchored clause split"
+    },
+    "timelineSource": "真实合成音频时长 (audio/meta.json)，非字数估算"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "开场",
+      "startMs": 0,
+      "endMs": 9402,
+      "durationMs": 9402,
+      "leadInMs": 520,
+      "audioMs": 8182,
+      "tailMs": 700,
+      "narration": "插件设置收纳，一个写给网页版工作台的界面插件。它只做一件小事，却让设置导航井井有条。",
+      "narrationChars": 42,
+      "audio": "audio/narration/s01.wav",
+      "viz": "Icon 三横条汇聚 + 项目名 + 英文副标题 + 光晕",
+      "subtitleAlignedBy": "silencedetect-partial 1/3",
+      "subtitles": [
+        {
+          "index": 1,
+          "startMs": 520,
+          "endMs": 1884,
+          "text": "插件设置收纳，"
+        },
+        {
+          "index": 2,
+          "startMs": 1884,
+          "endMs": 4767,
+          "text": "一个写给网页版工作台的界面插件。"
+        },
+        {
+          "index": 3,
+          "startMs": 4767,
+          "endMs": 6559,
+          "text": "它只做一件小事，"
+        },
+        {
+          "index": 4,
+          "startMs": 6559,
+          "endMs": 8702,
+          "text": "却让设置导航井井有条。"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "问题",
+      "startMs": 9402,
+      "endMs": 26676,
+      "durationMs": 17274,
+      "leadInMs": 380,
+      "audioMs": 16274,
+      "tailMs": 620,
+      "narration": "插件越装越多，设置导航里的项目也越堆越满。真实的一份清单里，十五项设置只有五项是官方自带，其余十项都来自插件，它们按注册顺序交织在一起。问题不在于功能缺失，而在于没有分组。",
+      "narrationChars": 86,
+      "audio": "audio/narration/s02.wav",
+      "viz": "真实注册清单 15 行交织滚动，官方/插件来源标记，5 与 10 计数",
+      "subtitleAlignedBy": "silencedetect-partial 3/7",
+      "subtitles": [
+        {
+          "index": 5,
+          "startMs": 9782,
+          "endMs": 11107,
+          "text": "插件越装越多，"
+        },
+        {
+          "index": 6,
+          "startMs": 11107,
+          "endMs": 13975,
+          "text": "设置导航里的项目也越堆越满。"
+        },
+        {
+          "index": 7,
+          "startMs": 13975,
+          "endMs": 16044,
+          "text": "真实的一份清单里，"
+        },
+        {
+          "index": 8,
+          "startMs": 16044,
+          "endMs": 18297,
+          "text": "十五项设置只有五项是官方自带，"
+        },
+        {
+          "index": 9,
+          "startMs": 18297,
+          "endMs": 20190,
+          "text": "其余十项都来自插件，"
+        },
+        {
+          "index": 10,
+          "startMs": 20190,
+          "endMs": 22556,
+          "text": "它们按注册顺序交织在一起。"
+        },
+        {
+          "index": 11,
+          "startMs": 22556,
+          "endMs": 24542,
+          "text": "问题不在于功能缺失，"
+        },
+        {
+          "index": 12,
+          "startMs": 24542,
+          "endMs": 26056,
+          "text": "而在于没有分组。"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "方案",
+      "startMs": 26676,
+      "endMs": 40248,
+      "durationMs": 13572,
+      "leadInMs": 380,
+      "audioMs": 12552,
+      "tailMs": 640,
+      "narration": "它的做法很克制。不改动宿主结构，不改写设置面板。只在导航容器上追加一份样式表，把插件提供的条目整体下移，再画出一条带数量的分割线。",
+      "narrationChars": 65,
+      "audio": "audio/narration/s03.wav",
+      "viz": "前后对比：插件行整体下移，分割线绘制并浮现计数标题",
+      "subtitleAlignedBy": "silencedetect-partial 4/5",
+      "subtitles": [
+        {
+          "index": 13,
+          "startMs": 27056,
+          "endMs": 28799,
+          "text": "它的做法很克制。"
+        },
+        {
+          "index": 14,
+          "startMs": 28799,
+          "endMs": 30245,
+          "text": "不改动宿主结构，"
+        },
+        {
+          "index": 15,
+          "startMs": 30245,
+          "endMs": 31767,
+          "text": "不改写设置面板。"
+        },
+        {
+          "index": 16,
+          "startMs": 31767,
+          "endMs": 34457,
+          "text": "只在导航容器上追加一份样式表，"
+        },
+        {
+          "index": 17,
+          "startMs": 34457,
+          "endMs": 37098,
+          "text": "把插件提供的条目整体下移，"
+        },
+        {
+          "index": 18,
+          "startMs": 37098,
+          "endMs": 39608,
+          "text": "再画出一条带数量的分割线。"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "架构",
+      "startMs": 40248,
+      "endMs": 56664,
+      "durationMs": 16416,
+      "leadInMs": 380,
+      "audioMs": 15336,
+      "tailMs": 700,
+      "narration": "整个插件由两半组成。宿主侧只是一段占位代码，负责被加载器识别。浏览器侧是一个自注册模块，声明依赖插槽和多语言两个服务，装配时注册字典、注入样式、订阅变化。",
+      "narrationChars": 77,
+      "audio": "audio/narration/s04.wav",
+      "viz": "架构图：清单文件、插入行、宿主占位、浏览器模块、插槽与多语言服务",
+      "subtitleAlignedBy": "silencedetect-partial 3/7",
+      "subtitles": [
+        {
+          "index": 19,
+          "startMs": 40628,
+          "endMs": 42953,
+          "text": "整个插件由两半组成。"
+        },
+        {
+          "index": 20,
+          "startMs": 42953,
+          "endMs": 45010,
+          "text": "宿主侧只是一段占位代码，"
+        },
+        {
+          "index": 21,
+          "startMs": 45010,
+          "endMs": 46995,
+          "text": "负责被加载器识别。"
+        },
+        {
+          "index": 22,
+          "startMs": 46995,
+          "endMs": 49391,
+          "text": "浏览器侧是一个自注册模块，"
+        },
+        {
+          "index": 23,
+          "startMs": 49391,
+          "endMs": 52379,
+          "text": "声明依赖插槽和多语言两个服务，"
+        },
+        {
+          "index": 24,
+          "startMs": 52379,
+          "endMs": 53762,
+          "text": "装配时注册字典、"
+        },
+        {
+          "index": 25,
+          "startMs": 53762,
+          "endMs": 54968,
+          "text": "注入样式、"
+        },
+        {
+          "index": 26,
+          "startMs": 54968,
+          "endMs": 55964,
+          "text": "订阅变化。"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "来源判定",
+      "startMs": 56664,
+      "endMs": 70665,
+      "durationMs": 14001,
+      "leadInMs": 380,
+      "audioMs": 13001,
+      "tailMs": 620,
+      "narration": "第一步，判定来源。每条分区注册都带着注册包名。以官方命名空间开头的，就是发行自带；其余都是用户安装。老宿主没有这个字段，就回退到一张固定名单。",
+      "narrationChars": 71,
+      "audio": "audio/narration/s05.wav",
+      "viz": "isThirdParty 代码高亮 + 判定树：注册包名、官方命名空间、其余、白名单回退",
+      "subtitleAlignedBy": "silencedetect-partial 3/7",
+      "subtitles": [
+        {
+          "index": 27,
+          "startMs": 57044,
+          "endMs": 58684,
+          "text": "第一步，判定来源。"
+        },
+        {
+          "index": 28,
+          "startMs": 58684,
+          "endMs": 61305,
+          "text": "每条分区注册都带着注册包名。"
+        },
+        {
+          "index": 29,
+          "startMs": 61305,
+          "endMs": 63270,
+          "text": "以官方命名空间开头的，"
+        },
+        {
+          "index": 30,
+          "startMs": 63270,
+          "endMs": 64552,
+          "text": "就是发行自带；"
+        },
+        {
+          "index": 31,
+          "startMs": 64552,
+          "endMs": 66073,
+          "text": "其余都是用户安装。"
+        },
+        {
+          "index": 32,
+          "startMs": 66073,
+          "endMs": 68031,
+          "text": "老宿主没有这个字段，"
+        },
+        {
+          "index": 33,
+          "startMs": 68031,
+          "endMs": 70045,
+          "text": "就回退到一张固定名单。"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "位次计算",
+      "startMs": 70665,
+      "endMs": 86342,
+      "durationMs": 15677,
+      "leadInMs": 380,
+      "audioMs": 14677,
+      "tailMs": 620,
+      "narration": "第二步，计算位次。插件把整份注册清单按声明顺序稳定排序，算出每一项真正的渲染位置。官方条目排在第一集团，插件条目排在第二集团，靠的是纵向弹性布局的排序属性。",
+      "narrationChars": 78,
+      "audio": "audio/narration/s06.wav",
+      "viz": "planNav 代码高亮 + 行序重排动画，nth-child 位次逐行点亮",
+      "subtitleAlignedBy": "silencedetect-partial 3/6",
+      "subtitles": [
+        {
+          "index": 34,
+          "startMs": 71045,
+          "endMs": 72601,
+          "text": "第二步，计算位次。"
+        },
+        {
+          "index": 35,
+          "startMs": 72601,
+          "endMs": 76314,
+          "text": "插件把整份注册清单按声明顺序稳定排序，"
+        },
+        {
+          "index": 36,
+          "startMs": 76314,
+          "endMs": 78569,
+          "text": "算出每一项真正的渲染位置。"
+        },
+        {
+          "index": 37,
+          "startMs": 78569,
+          "endMs": 80830,
+          "text": "官方条目排在第一集团，"
+        },
+        {
+          "index": 38,
+          "startMs": 80830,
+          "endMs": 83372,
+          "text": "插件条目排在第二集团，"
+        },
+        {
+          "index": 39,
+          "startMs": 83372,
+          "endMs": 85722,
+          "text": "靠的是纵向弹性布局的排序属性。"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "引擎细节",
+      "startMs": 86342,
+      "endMs": 104215,
+      "durationMs": 17873,
+      "leadInMs": 380,
+      "audioMs": 16713,
+      "tailMs": 780,
+      "narration": "这里有个必须绕开的细节。浏览器会忽略容器伪元素上的排序属性。所以分割线不能做成独立的伪元素项，必须画在第一条插件条目上，再用绝对定位把标题抬高。这是全项目最见功力的一处。",
+      "narrationChars": 85,
+      "audio": "audio/narration/s07.wav",
+      "viz": "buildCss 代码高亮；伪元素方案被划掉；分割线锚定首条插件行并放大标注",
+      "subtitleAlignedBy": "silencedetect-partial 4/5",
+      "subtitles": [
+        {
+          "index": 40,
+          "startMs": 86722,
+          "endMs": 89241,
+          "text": "这里有个必须绕开的细节。"
+        },
+        {
+          "index": 41,
+          "startMs": 89241,
+          "endMs": 93108,
+          "text": "浏览器会忽略容器伪元素上的排序属性。"
+        },
+        {
+          "index": 42,
+          "startMs": 93108,
+          "endMs": 95442,
+          "text": "所以分割线不能做成独立的伪元素项，"
+        },
+        {
+          "index": 43,
+          "startMs": 95442,
+          "endMs": 98519,
+          "text": "必须画在第一条插件条目上，"
+        },
+        {
+          "index": 44,
+          "startMs": 98519,
+          "endMs": 100633,
+          "text": "再用绝对定位把标题抬高。"
+        },
+        {
+          "index": 45,
+          "startMs": 100633,
+          "endMs": 103435,
+          "text": "这是全项目最见功力的一处。"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "实时与双语",
+      "startMs": 104215,
+      "endMs": 120726,
+      "durationMs": 16511,
+      "leadInMs": 380,
+      "audioMs": 15511,
+      "tailMs": 620,
+      "narration": "装配之后，插件订阅注册清单和语言变化。装或卸插件时，数量立刻更新，无需刷新页面。分割线标题跟随界面语言，在中英文之间自动切换。组件卸载时，样式和订阅一并清理。",
+      "narrationChars": 79,
+      "audio": "audio/narration/s08.wav",
+      "viz": "订阅链路图；计数 10 变 11；中英文标题切换；卸载清理三件事",
+      "subtitleAlignedBy": "silencedetect-partial 6/8",
+      "subtitles": [
+        {
+          "index": 46,
+          "startMs": 104595,
+          "endMs": 105577,
+          "text": "装配之后，"
+        },
+        {
+          "index": 47,
+          "startMs": 105577,
+          "endMs": 108288,
+          "text": "插件订阅注册清单和语言变化。"
+        },
+        {
+          "index": 48,
+          "startMs": 108288,
+          "endMs": 109898,
+          "text": "装或卸插件时，"
+        },
+        {
+          "index": 49,
+          "startMs": 109898,
+          "endMs": 111074,
+          "text": "数量立刻更新，"
+        },
+        {
+          "index": 50,
+          "startMs": 111074,
+          "endMs": 112194,
+          "text": "无需刷新页面。"
+        },
+        {
+          "index": 51,
+          "startMs": 112194,
+          "endMs": 115112,
+          "text": "分割线标题跟随界面语言，"
+        },
+        {
+          "index": 52,
+          "startMs": 115112,
+          "endMs": 116852,
+          "text": "在中英文之间自动切换。"
+        },
+        {
+          "index": 53,
+          "startMs": 116852,
+          "endMs": 118164,
+          "text": "组件卸载时，"
+        },
+        {
+          "index": 54,
+          "startMs": 118164,
+          "endMs": 120106,
+          "text": "样式和订阅一并清理。"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "质量",
+      "startMs": 120726,
+      "endMs": 133879,
+      "durationMs": 13153,
+      "leadInMs": 380,
+      "audioMs": 12133,
+      "tailMs": 640,
+      "narration": "项目附带一份离线测试，用真实的注册数据核对来源判定、位次计算和样式内容，三十四条断言全部通过。它证明的不是运气，而是可复现的边界。",
+      "narrationChars": 65,
+      "audio": "audio/narration/s09.wav",
+      "viz": "终端演示 34 条断言通过 + 覆盖项胶囊",
+      "subtitleAlignedBy": "silencedetect-partial 1/5",
+      "subtitles": [
+        {
+          "index": 55,
+          "startMs": 121106,
+          "endMs": 123159,
+          "text": "项目附带一份离线测试，"
+        },
+        {
+          "index": 56,
+          "startMs": 123159,
+          "endMs": 125959,
+          "text": "用真实的注册数据核对来源判定、"
+        },
+        {
+          "index": 57,
+          "startMs": 125959,
+          "endMs": 127826,
+          "text": "位次计算和样式内容，"
+        },
+        {
+          "index": 58,
+          "startMs": 127826,
+          "endMs": 129715,
+          "text": "三十四条断言全部通过。"
+        },
+        {
+          "index": 59,
+          "startMs": 129715,
+          "endMs": 131559,
+          "text": "它证明的不是运气，"
+        },
+        {
+          "index": 60,
+          "startMs": 131559,
+          "endMs": 133239,
+          "text": "而是可复现的边界。"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "结尾",
+      "startMs": 133879,
+      "endMs": 145090,
+      "durationMs": 11211,
+      "leadInMs": 380,
+      "audioMs": 8931,
+      "tailMs": 1900,
+      "narration": "代码以宽松的开源许可发布，仓库地址就留在屏幕上。把复杂度留在样式表里，把简单留给用户。",
+      "narrationChars": 43,
+      "audio": "audio/narration/s10.wav",
+      "viz": "项目名收束、开源地址、许可标识、结束动画",
+      "subtitleAlignedBy": "silencedetect-partial 1/3",
+      "subtitles": [
+        {
+          "index": 61,
+          "startMs": 134259,
+          "endMs": 136959,
+          "text": "代码以宽松的开源许可发布，"
+        },
+        {
+          "index": 62,
+          "startMs": 136959,
+          "endMs": 139093,
+          "text": "仓库地址就留在屏幕上。"
+        },
+        {
+          "index": 63,
+          "startMs": 139093,
+          "endMs": 141528,
+          "text": "把复杂度留在样式表里，"
+        },
+        {
+          "index": 64,
+          "startMs": 141528,
+          "endMs": 143190,
+          "text": "把简单留给用户。"
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "startMs": 520,
+      "endMs": 1884,
+      "text": "插件设置收纳，"
+    },
+    {
+      "index": 2,
+      "startMs": 1884,
+      "endMs": 4767,
+      "text": "一个写给网页版工作台的界面插件。"
+    },
+    {
+      "index": 3,
+      "startMs": 4767,
+      "endMs": 6559,
+      "text": "它只做一件小事，"
+    },
+    {
+      "index": 4,
+      "startMs": 6559,
+      "endMs": 8702,
+      "text": "却让设置导航井井有条。"
+    },
+    {
+      "index": 5,
+      "startMs": 9782,
+      "endMs": 11107,
+      "text": "插件越装越多，"
+    },
+    {
+      "index": 6,
+      "startMs": 11107,
+      "endMs": 13975,
+      "text": "设置导航里的项目也越堆越满。"
+    },
+    {
+      "index": 7,
+      "startMs": 13975,
+      "endMs": 16044,
+      "text": "真实的一份清单里，"
+    },
+    {
+      "index": 8,
+      "startMs": 16044,
+      "endMs": 18297,
+      "text": "十五项设置只有五项是官方自带，"
+    },
+    {
+      "index": 9,
+      "startMs": 18297,
+      "endMs": 20190,
+      "text": "其余十项都来自插件，"
+    },
+    {
+      "index": 10,
+      "startMs": 20190,
+      "endMs": 22556,
+      "text": "它们按注册顺序交织在一起。"
+    },
+    {
+      "index": 11,
+      "startMs": 22556,
+      "endMs": 24542,
+      "text": "问题不在于功能缺失，"
+    },
+    {
+      "index": 12,
+      "startMs": 24542,
+      "endMs": 26056,
+      "text": "而在于没有分组。"
+    },
+    {
+      "index": 13,
+      "startMs": 27056,
+      "endMs": 28799,
+      "text": "它的做法很克制。"
+    },
+    {
+      "index": 14,
+      "startMs": 28799,
+      "endMs": 30245,
+      "text": "不改动宿主结构，"
+    },
+    {
+      "index": 15,
+      "startMs": 30245,
+      "endMs": 31767,
+      "text": "不改写设置面板。"
+    },
+    {
+      "index": 16,
+      "startMs": 31767,
+      "endMs": 34457,
+      "text": "只在导航容器上追加一份样式表，"
+    },
+    {
+      "index": 17,
+      "startMs": 34457,
+      "endMs": 37098,
+      "text": "把插件提供的条目整体下移，"
+    },
+    {
+      "index": 18,
+      "startMs": 37098,
+      "endMs": 39608,
+      "text": "再画出一条带数量的分割线。"
+    },
+    {
+      "index": 19,
+      "startMs": 40628,
+      "endMs": 42953,
+      "text": "整个插件由两半组成。"
+    },
+    {
+      "index": 20,
+      "startMs": 42953,
+      "endMs": 45010,
+      "text": "宿主侧只是一段占位代码，"
+    },
+    {
+      "index": 21,
+      "startMs": 45010,
+      "endMs": 46995,
+      "text": "负责被加载器识别。"
+    },
+    {
+      "index": 22,
+      "startMs": 46995,
+      "endMs": 49391,
+      "text": "浏览器侧是一个自注册模块，"
+    },
+    {
+      "index": 23,
+      "startMs": 49391,
+      "endMs": 52379,
+      "text": "声明依赖插槽和多语言两个服务，"
+    },
+    {
+      "index": 24,
+      "startMs": 52379,
+      "endMs": 53762,
+      "text": "装配时注册字典、"
+    },
+    {
+      "index": 25,
+      "startMs": 53762,
+      "endMs": 54968,
+      "text": "注入样式、"
+    },
+    {
+      "index": 26,
+      "startMs": 54968,
+      "endMs": 55964,
+      "text": "订阅变化。"
+    },
+    {
+      "index": 27,
+      "startMs": 57044,
+      "endMs": 58684,
+      "text": "第一步，判定来源。"
+    },
+    {
+      "index": 28,
+      "startMs": 58684,
+      "endMs": 61305,
+      "text": "每条分区注册都带着注册包名。"
+    },
+    {
+      "index": 29,
+      "startMs": 61305,
+      "endMs": 63270,
+      "text": "以官方命名空间开头的，"
+    },
+    {
+      "index": 30,
+      "startMs": 63270,
+      "endMs": 64552,
+      "text": "就是发行自带；"
+    },
+    {
+      "index": 31,
+      "startMs": 64552,
+      "endMs": 66073,
+      "text": "其余都是用户安装。"
+    },
+    {
+      "index": 32,
+      "startMs": 66073,
+      "endMs": 68031,
+      "text": "老宿主没有这个字段，"
+    },
+    {
+      "index": 33,
+      "startMs": 68031,
+      "endMs": 70045,
+      "text": "就回退到一张固定名单。"
+    },
+    {
+      "index": 34,
+      "startMs": 71045,
+      "endMs": 72601,
+      "text": "第二步，计算位次。"
+    },
+    {
+      "index": 35,
+      "startMs": 72601,
+      "endMs": 76314,
+      "text": "插件把整份注册清单按声明顺序稳定排序，"
+    },
+    {
+      "index": 36,
+      "startMs": 76314,
+      "endMs": 78569,
+      "text": "算出每一项真正的渲染位置。"
+    },
+    {
+      "index": 37,
+      "startMs": 78569,
+      "endMs": 80830,
+      "text": "官方条目排在第一集团，"
+    },
+    {
+      "index": 38,
+      "startMs": 80830,
+      "endMs": 83372,
+      "text": "插件条目排在第二集团，"
+    },
+    {
+      "index": 39,
+      "startMs": 83372,
+      "endMs": 85722,
+      "text": "靠的是纵向弹性布局的排序属性。"
+    },
+    {
+      "index": 40,
+      "startMs": 86722,
+      "endMs": 89241,
+      "text": "这里有个必须绕开的细节。"
+    },
+    {
+      "index": 41,
+      "startMs": 89241,
+      "endMs": 93108,
+      "text": "浏览器会忽略容器伪元素上的排序属性。"
+    },
+    {
+      "index": 42,
+      "startMs": 93108,
+      "endMs": 95442,
+      "text": "所以分割线不能做成独立的伪元素项，"
+    },
+    {
+      "index": 43,
+      "startMs": 95442,
+      "endMs": 98519,
+      "text": "必须画在第一条插件条目上，"
+    },
+    {
+      "index": 44,
+      "startMs": 98519,
+      "endMs": 100633,
+      "text": "再用绝对定位把标题抬高。"
+    },
+    {
+      "index": 45,
+      "startMs": 100633,
+      "endMs": 103435,
+      "text": "这是全项目最见功力的一处。"
+    },
+    {
+      "index": 46,
+      "startMs": 104595,
+      "endMs": 105577,
+      "text": "装配之后，"
+    },
+    {
+      "index": 47,
+      "startMs": 105577,
+      "endMs": 108288,
+      "text": "插件订阅注册清单和语言变化。"
+    },
+    {
+      "index": 48,
+      "startMs": 108288,
+      "endMs": 109898,
+      "text": "装或卸插件时，"
+    },
+    {
+      "index": 49,
+      "startMs": 109898,
+      "endMs": 111074,
+      "text": "数量立刻更新，"
+    },
+    {
+      "index": 50,
+      "startMs": 111074,
+      "endMs": 112194,
+      "text": "无需刷新页面。"
+    },
+    {
+      "index": 51,
+      "startMs": 112194,
+      "endMs": 115112,
+      "text": "分割线标题跟随界面语言，"
+    },
+    {
+      "index": 52,
+      "startMs": 115112,
+      "endMs": 116852,
+      "text": "在中英文之间自动切换。"
+    },
+    {
+      "index": 53,
+      "startMs": 116852,
+      "endMs": 118164,
+      "text": "组件卸载时，"
+    },
+    {
+      "index": 54,
+      "startMs": 118164,
+      "endMs": 120106,
+      "text": "样式和订阅一并清理。"
+    },
+    {
+      "index": 55,
+      "startMs": 121106,
+      "endMs": 123159,
+      "text": "项目附带一份离线测试，"
+    },
+    {
+      "index": 56,
+      "startMs": 123159,
+      "endMs": 125959,
+      "text": "用真实的注册数据核对来源判定、"
+    },
+    {
+      "index": 57,
+      "startMs": 125959,
+      "endMs": 127826,
+      "text": "位次计算和样式内容，"
+    },
+    {
+      "index": 58,
+      "startMs": 127826,
+      "endMs": 129715,
+      "text": "三十四条断言全部通过。"
+    },
+    {
+      "index": 59,
+      "startMs": 129715,
+      "endMs": 131559,
+      "text": "它证明的不是运气，"
+    },
+    {
+      "index": 60,
+      "startMs": 131559,
+      "endMs": 133239,
+      "text": "而是可复现的边界。"
+    },
+    {
+      "index": 61,
+      "startMs": 134259,
+      "endMs": 136959,
+      "text": "代码以宽松的开源许可发布，"
+    },
+    {
+      "index": 62,
+      "startMs": 136959,
+      "endMs": 139093,
+      "text": "仓库地址就留在屏幕上。"
+    },
+    {
+      "index": 63,
+      "startMs": 139093,
+      "endMs": 141528,
+      "text": "把复杂度留在样式表里，"
+    },
+    {
+      "index": 64,
+      "startMs": 141528,
+      "endMs": 143190,
+      "text": "把简单留给用户。"
+    }
+  ]
+}

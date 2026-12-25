@@ -1,0 +1,125 @@
+/* B 站封面 · 1146×717（上传后按 16:9 裁切 → 可视 1146×645，上下各丢 36px）
+   安全区：上 36 / 下 36 内不放关键信息；右下角 190×62 留给时长标签。 */
+
+@font-face{
+  font-family:"InterD";
+  src:url("./assets/fonts/InterDisplay-Bold.woff2") format("woff2");
+  font-weight:700; font-display:block;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+
+html,body{width:1146px;height:717px;overflow:hidden;background:#050507;}
+body{
+  font-family:"Noto Sans CJK SC","InterD",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+#cover{
+  position:relative;width:1146px;height:717px;overflow:hidden;
+  color:#fff;isolation:isolate;background:#050507;
+}
+
+#bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(78% 70% at 88% 74%, rgba(22,20,48,.9) 0%, rgba(5,5,7,0) 60%),
+    linear-gradient(160deg,#08080e 0%,#040407 50%,#0b0b14 100%);
+}
+
+#blobs{position:absolute;inset:0;mix-blend-mode:screen;}
+#blobs i{position:absolute;display:block;border-radius:50%;transform:translate(-50%,-50%);}
+#blobs .b1{
+  left:14%;top:88%;width:720px;height:720px;filter:blur(70px);opacity:.66;
+  background:radial-gradient(circle,rgba(124,92,255,.95) 0%,rgba(124,92,255,0) 64%);
+}
+#blobs .b2{
+  left:78%;top:16%;width:640px;height:640px;filter:blur(76px);opacity:.50;
+  background:radial-gradient(circle,rgba(0,164,255,.88) 0%,rgba(0,164,255,0) 66%);
+}
+#blobs .b3{
+  left:52%;top:104%;width:560px;height:560px;filter:blur(68px);opacity:.36;
+  background:radial-gradient(circle,rgba(255,86,150,.78) 0%,rgba(255,86,150,0) 68%);
+}
+
+/* ---------- 产品实拍：S4 帧里的整块毛玻璃面板 ---------- */
+#panelGlow{
+  position:absolute;left:596px;top:92px;width:700px;height:600px;
+  background:radial-gradient(closest-side,rgba(120,130,255,.34),rgba(120,130,255,0) 72%);
+  filter:blur(28px);
+}
+#panelShot{
+  position:absolute;left:600px;top:96px;
+  width:664px;height:568px;
+  border-radius:30px;overflow:hidden;
+  box-shadow:
+    0 40px 96px rgba(0,0,0,.72),
+    0 0 0 1px rgba(255,255,255,.20);
+}
+#panelShot img{
+  display:block;width:1651px;height:929px;
+  margin-left:-494px;margin-top:-181px;
+}
+
+/* ---------- 压暗只管左侧文字区，面板保持亮度 ---------- */
+#scrim{
+  position:absolute;inset:0;
+  background:linear-gradient(96deg,
+    rgba(4,4,8,.96) 0%,
+    rgba(4,4,8,.90) 26%,
+    rgba(4,4,8,.52) 44%,
+    rgba(4,4,8,.10) 56%,
+    rgba(4,4,8,0) 64%);
+}
+
+/* ---------- 文字 ---------- */
+.badge{
+  position:absolute;left:60px;top:44px;
+  display:flex;align-items:center;gap:11px;
+  padding:9px 18px 9px 15px;border-radius:999px;
+  font-size:17px;font-weight:500;letter-spacing:.10em;
+  color:rgba(240,244,255,.90);
+  background:rgba(255,255,255,.085);
+  -webkit-backdrop-filter:blur(24px) saturate(180%);
+          backdrop-filter:blur(24px) saturate(180%);
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.30);
+}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:#3FA9FF;box-shadow:0 0 12px rgba(63,169,255,.95);}
+
+h1{
+  position:absolute;left:56px;top:108px;
+  font-size:158px;font-weight:900;line-height:0.98;
+  letter-spacing:-.045em;white-space:nowrap;
+  text-shadow:0 18px 56px rgba(0,0,0,.8);
+}
+h1 .hl{display:block;margin-top:6px;}
+h1 .hl span{
+  background:linear-gradient(94deg,#5FC0FF 0%,#B6DEFF 46%,#EEF8FF 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 0 30px rgba(80,175,255,.5));
+}
+
+.rule{
+  position:absolute;left:62px;top:442px;
+  width:104px;height:5px;border-radius:3px;
+  background:linear-gradient(90deg,#3FA9FF,rgba(63,169,255,0));
+}
+
+.sub{
+  position:absolute;left:62px;top:470px;
+  font-size:32px;font-weight:400;letter-spacing:.005em;
+  color:rgba(236,242,255,.80);
+  text-shadow:0 6px 22px rgba(0,0,0,.7);
+}
+.sub b{font-weight:700;color:#fff;}
+
+.stamp{
+  position:absolute;left:60px;top:548px;
+  padding:8px 16px;border-radius:10px;
+  font-size:19px;font-weight:500;letter-spacing:.06em;
+  color:rgba(226,236,255,.78);
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.16);
+}

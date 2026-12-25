@@ -1,0 +1,17 @@
+[server] http://127.0.0.1:45677/index.html root=/home/lancetfish/Documents/deepseek-harness/default-workspace/plugin-organizer/project-intro-video/html
+[page0] console-err: Failed to load resource: the server responded with a status of 404 (Not Found)
+[assert] page __duration = [145090,145090,145090] | expected 145090
+[assert] served timings.json content-type = application/json;charset=utf-8
+[plan] w0:0..1450  w1:1451..2901  w2:2902..4352
+[w0] 400/1451 captured, 2.2 fps, 185.7s
+[w1] 400/1451 captured, 2.1 fps, 187.0s
+[w2] 400/1451 captured, 2.1 fps, 188.2s
+[w1] 800/1451 captured, 1.9 fps, 411.8s
+[w0] 800/1451 captured, 1.9 fps, 412.3s
+[w2] 800/1451 captured, 1.9 fps, 414.0s
+[w1] 1200/1451 captured, 2.1 fps, 562.4s
+[w0] 1200/1451 captured, 2.1 fps, 565.0s
+[w2] 1200/1451 captured, 2.1 fps, 566.3s
+[done] captured=4353 skipped=0 elapsed=669.4s workers=3
+[per-worker] [{"worker":0,"range":"0-1450","captured":1451,"skipped":0,"ms":669034},{"worker":1,"range":"1451-2901","captured":1451,"skipped":0,"ms":668105},{"worker":2,"range":"2902-4352","captured":1451,"skipped":0,"ms":669373}]
+[SUMMARY] {"workers":3,"captured":4353,"elapsedMs":669374,"durationAssert":[145090,145090,145090]}

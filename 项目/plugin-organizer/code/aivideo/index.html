@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>插件设置收纳 · 快节奏版</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="a169">
+
+<div id="stage">
+  <div id="bg"></div>
+  <div id="blobs"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <div id="grids"></div>
+  <div id="vignette"></div>
+  <div id="noise"></div>
+
+  <!-- 每个 .cut 是一个硬切镜头：只在自己的时间窗内可见，无交叉淡入 -->
+  <section class="cut" id="c1">
+    <div class="logo"><i></i><i></i><i></i></div>
+    <div class="c1text">插件设置收纳</div>
+  </section>
+
+  <section class="cut" id="c2">
+    <div class="eyebrow">BEFORE</div>
+    <div id="fastPanel" class="glass">
+      <div class="pHead"><span>设置</span><b>13 项</b></div>
+      <div id="fastRows"></div>
+    </div>
+    <div class="huge" id="hugeMess">乱</div>
+  </section>
+
+  <section class="cut" id="c3">
+    <div class="flashline"></div>
+    <div class="huge center" id="hugeTitle">该分组了。</div>
+  </section>
+
+  <section class="cut" id="c4">
+    <div class="eyebrow">AFTER</div>
+    <div id="groupPanel" class="glass">
+      <div class="pHead"><span>设置</span><b>13 项</b></div>
+      <div id="groupRows"></div>
+      <div class="gDivider"><span class="gTag">插件提供 · <b id="gCount">0</b></span></div>
+    </div>
+    <div class="countNum" id="countNum">8</div>
+  </section>
+
+  <section class="cut" id="c5">
+    <div class="eyebrow">GLASS</div>
+    <div class="gSpots"><i></i><i></i><i></i></div>
+    <div class="gCard glass" id="gCard">
+      <div class="gTop"><span class="gDot"></span><span class="gBar"></span></div>
+      <div class="gLine"></div>
+      <div class="gLine short"></div>
+      <div class="gLine"></div>
+      <div class="gRule"></div>
+      <div class="gLine dim"></div>
+      <div class="gLine dim short"></div>
+      <i class="sheen" id="sheen"></i>
+    </div>
+  </section>
+
+  <section class="cut" id="c6">
+    <div class="kw" id="kw1">零侵入</div>
+    <div class="kw" id="kw2">自动计数</div>
+    <div class="kw" id="kw3">跟随语言</div>
+  </section>
+
+  <section class="cut" id="c7">
+    <div class="finale" id="finale">插件设置收纳</div>
+    <div class="finaleSub" id="finaleSub">PLUGIN-ORGANIZER</div>
+  </section>
+
+  <section class="cut" id="c8">
+    <div class="endMark"><i></i><i></i><i></i></div>
+    <div class="endUrl" id="endUrl">github.com/liyutongzuishuai/plugin-organizer</div>
+  </section>
+
+  <!-- 卡点闪白 + 字幕 -->
+  <div id="punch"></div>
+  <div id="subs"><div class="sub" id="sub"></div></div>
+  <div id="fade"></div>
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>

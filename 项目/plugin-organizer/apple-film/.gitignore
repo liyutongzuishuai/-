@@ -1,0 +1,16 @@
+# 渲染中间产物与本地音频（可随时由 run.sh 重建）
+# 注意：交付封面在 output/cover/，不要把它加进忽略
+../.tmp/
+.tmp/
+frames16x9/
+frames9x16/
+audio/mix.wav
+audio/*.wav
+# 旧的中间预览目录（交付封面在 output/cover/，不能忽略）
+/cover/
+/cover916/
+/cover-out/
+render/still-*.png
+render/glass-on.png
+render/glass-off.png
+.nogfx.html

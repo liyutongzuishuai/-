@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox','--disable-dev-shm-usage','--font-render-hinting=none'] });
+const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+await p.setContent('<html><body style="margin:0;background:#05070d;color:#fff;font-family:\'Noto Sans CJK SC\';display:flex;align-items:center;justify-content:center;height:100vh;font-size:64px">插件设置收纳 · 探针 Probe ✓</body></html>');
+await p.waitForTimeout(300);
+const buf = await p.screenshot({ type: 'png' });
+console.log('screenshot bytes', buf.length);
+const fontsOk = await p.evaluate(() => document.fonts.check('64px "Noto Sans CJK SC"'));
+console.log('cjk font available:', fontsOk);
+await b.close();

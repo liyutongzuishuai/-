@@ -1,0 +1,115 @@
+{
+  "model": "zh_CN-huayan-medium",
+  "piper_version": "1.8.0",
+  "sample_rate": 22050,
+  "length_scale": 0.95,
+  "channels": 1,
+  "sample_format": "pcm_s16le",
+  "peak_target_dbfs": -3.0,
+  "silence": {
+    "lead_s": 0.12,
+    "tail_s": 0.25
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "file": "audio/narration/s01.wav",
+      "duration": 8.182,
+      "peak_db": -3.0,
+      "rms_db": -19.2,
+      "chars": 38
+    },
+    {
+      "id": "s02",
+      "file": "audio/narration/s02.wav",
+      "duration": 16.274,
+      "peak_db": -3.0,
+      "rms_db": -18.3,
+      "chars": 78
+    },
+    {
+      "id": "s03",
+      "file": "audio/narration/s03.wav",
+      "duration": 12.552,
+      "peak_db": -3.0,
+      "rms_db": -19.5,
+      "chars": 59
+    },
+    {
+      "id": "s04",
+      "file": "audio/narration/s04.wav",
+      "duration": 15.336,
+      "peak_db": -3.0,
+      "rms_db": -20.0,
+      "chars": 69
+    },
+    {
+      "id": "s05",
+      "file": "audio/narration/s05.wav",
+      "duration": 13.001,
+      "peak_db": -3.0,
+      "rms_db": -19.1,
+      "chars": 63
+    },
+    {
+      "id": "s06",
+      "file": "audio/narration/s06.wav",
+      "duration": 14.677,
+      "peak_db": -3.0,
+      "rms_db": -20.4,
+      "chars": 71
+    },
+    {
+      "id": "s07",
+      "file": "audio/narration/s07.wav",
+      "duration": 16.713,
+      "peak_db": -3.0,
+      "rms_db": -19.3,
+      "chars": 79
+    },
+    {
+      "id": "s08",
+      "file": "audio/narration/s08.wav",
+      "duration": 15.511,
+      "peak_db": -3.0,
+      "rms_db": -19.1,
+      "chars": 70
+    },
+    {
+      "id": "s09",
+      "file": "audio/narration/s09.wav",
+      "duration": 12.133,
+      "peak_db": -3.0,
+      "rms_db": -20.2,
+      "chars": 59
+    },
+    {
+      "id": "s10",
+      "file": "audio/narration/s10.wav",
+      "duration": 8.931,
+      "peak_db": -3.0,
+      "rms_db": -19.8,
+      "chars": 39
+    }
+  ],
+  "total_duration": 133.31,
+  "total_chars": 625,
+  "seconds_per_char": 0.213,
+  "total_wall_seconds": 46.0,
+  "synthesis_wall_seconds": 41.3,
+  "per_segment_wall_seconds": {
+    "s01": 3.91,
+    "s02": 4.47,
+    "s03": 4.25,
+    "s04": 3.83,
+    "s05": 4.1,
+    "s06": 3.98,
+    "s07": 4.27,
+    "s08": 4.3,
+    "s09": 4.27,
+    "s10": 3.92
+  },
+  "reproducibility_note": "piper VITS duration predictor is stochastic (noise_w_scale); re-running shifts segment durations by up to ~0.4 s. meta.json durations always come from the WAVs on disk.",
+  "offline_verified": true,
+  "offline_note": "unshare -Urn test: net namespace differed (host net:[4026531833] -> isolated net:[4026532759]); TCP and UDP to 8.8.8.8:53 both failed with ENETUNREACH, yet piper synthesised a valid 12.098 s / 22050 Hz mono WAV inside that namespace in 3.45 s. Model weights are the local 63 MB .onnx; G2P uses piper-bundled espeak-ng-data (20 MB under venv/.../piper/espeak-ng-data, voice cmn). Nothing is downloaded at synthesis time."
+}

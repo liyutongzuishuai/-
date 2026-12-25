@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>插件设置收纳 · Apple 风短片</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="a169">
+
+<div id="stage">
+
+  <!-- ---------- 氛围层 ---------- -->
+  <div id="bg"></div>
+  <div id="blobs">
+    <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+  </div>
+  <div id="grids"></div>
+  <div id="vignette"></div>
+  <div id="noise"></div>
+
+  <!-- ---------- S1 · logo 装配 ---------- -->
+  <section id="s1" class="scene">
+    <div class="logoWrap" id="logoWrap">
+      <i class="bar" id="bar1"></i>
+      <i class="bar" id="bar2"></i>
+      <i class="bar" id="bar3"></i>
+      <span class="baseline" id="baseline"></span>
+    </div>
+  </section>
+
+  <!-- ---------- 面板层（贯穿 S2 / S3 / S4） ---------- -->
+  <div id="panelLayer">
+    <div class="pEyebrow" id="pEyebrow">
+      <span class="k">SETTINGS</span><span class="d">/</span><span class="v" id="ebState">BEFORE</span>
+    </div>
+
+    <div id="panel" class="glass">
+      <div class="pHead">
+        <span class="pTitle">设置</span>
+        <span class="pMeta"><b id="metaCount">13</b> 项</span>
+      </div>
+      <div class="pRows" id="pRows"></div>
+      <div class="pDivider" id="pDivider">
+        <span class="pTag" id="pTag">插件提供 · <b id="pCount">0</b></span>
+      </div>
+      <div class="pFoot" id="pFoot"><i class="tick"></i><span>已分组</span></div>
+    </div>
+
+    <div class="bigTitle" id="bigTitle"></div>
+  </div>
+
+  <!-- ---------- S5 · 玻璃特写 ---------- -->
+  <div id="glassLayer">
+    <i class="gBlob gb1" id="gb1"></i>
+    <i class="gBlob gb2" id="gb2"></i>
+    <i class="gBlob gb3" id="gb3"></i>
+    <div class="gCard glass" id="gCard">
+      <div class="gTop"><span class="gDot"></span><span class="gLine w40"></span></div>
+      <div class="gBody">
+        <div class="gRow"><span class="gIcon"></span><span class="gText">账号与余额</span><span class="gChev"></span></div>
+        <div class="gRow dim"><span class="gIcon"></span><span class="gText">通用设置</span><span class="gChev"></span></div>
+        <div class="gRow dim"><span class="gIcon"></span><span class="gText">模型</span><span class="gChev"></span></div>
+        <div class="gRule"></div>
+        <div class="gRow dim"><span class="gIcon"></span><span class="gText">WorkBuddy</span><span class="gChev"></span></div>
+        <div class="gRow dim"><span class="gIcon"></span><span class="gText">视觉模型</span><span class="gChev"></span></div>
+      </div>
+      <i class="sheen" id="sheen"></i>
+    </div>
+  </div>
+
+  <!-- ---------- S6 · 产品名 ---------- -->
+  <section id="s6" class="scene">
+    <div class="pmark" id="pmark"><i></i><i></i><i></i></div>
+    <div class="pname" id="pname"></div>
+    <div class="pcode" id="pcode">PLUGIN&#8202;-&#8202;ORGANIZER</div>
+  </section>
+
+  <!-- ---------- S7 · 关键词与落款 ---------- -->
+  <section id="s7" class="scene">
+    <div class="kwRow" id="kwRow">
+      <span class="kw" id="kw1">跟随语言</span><i class="dot"></i>
+      <span class="kw" id="kw2">自动计数</span><i class="dot"></i>
+      <span class="kw" id="kw3">零侵入</span>
+    </div>
+    <div class="tail" id="tail">
+      <svg class="tmark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="6" y="16" width="52" height="13" rx="6.5" fill="currentColor"></rect>
+        <rect x="6" y="34" width="34" height="11" rx="5.5" fill="currentColor" opacity=".62"></rect>
+        <rect x="6" y="50" width="22" height="9" rx="4.5" fill="currentColor" opacity=".34"></rect>
+      </svg>
+      <span class="ttext">github.com/liyutongzuishuai/plugin-organizer</span>
+    </div>
+  </section>
+
+  <!-- ---------- 字幕 · 转场 ---------- -->
+  <div id="subs">
+    <div class="sub" id="sub0"></div>
+  </div>
+  <div id="wipe"><i></i></div>
+  <div id="fade"></div>
+
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
