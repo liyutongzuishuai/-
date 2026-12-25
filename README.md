@@ -1,6 +1,6 @@
 # 工作区备份
 
-`default-workspace` 里值得留档的内容，整理于 2026-12-20。
+`default-workspace` 里值得留档的内容，整理于 2026-12-20，补全上传于 2026-12-25。
 原始工作区未删除任何文件，这里是一份可单独拉走的副本。
 
 ## 目录
@@ -32,12 +32,13 @@
 
 - **凭据与登录态**：Karing 备份（含订阅 token/UUID）、Chrome/Firefox 的浏览器 profile、
   unischool 抓包脚本里的 accessToken 与学号、ytm-tester 旧脚本中的硬编码 UUID。
-- **大二进制**：`phone-unbrick/images/system.raw.img`（2.0 G）、各 APK（微信、B 站、校园 App 等）、
-  NDK 包与解包、tun2socks 预编译二进制。
+- **大二进制**：`phone-unbrick/images/system.raw.img`（2.0 G）、第三方 App 的 APK（微信、B 站、校园 App 等）、
+  NDK 包与解包、waydroid 镜像、tun2socks 预编译二进制。
 - **可重建的中间产物**：`plugin-organizer/project-intro-video/render/frames`（8.3 G）、
   QA 帧目录、TTS venv 与模型权重（每个 260 M 左右）、node_modules、Gradle build、
   原始 logcat 与抓包 HTML（含设备/Wi-Fi 痕迹）。
 - **工具状态**：`.agent-teams/`、`.ph-home/`、`.phone-harness/`、`.pylibs/`、`_archive/`。
+- **调试截图**：`素材/截图/`（浏览器调试截图与 `.shots/` 旧稿，约 52 M）。
 - **已单独维护的 git 仓库**：`plugin-organizer`、`WowType`、`waydroid_script`、`phone-unbrick/edl`
   仍各自有远端，只把其下的视频/笔记类成果收进了本备份。
 
